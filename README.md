@@ -103,7 +103,7 @@ YouTube videos (`videos_1/`): [Bolivia: FLEXSPEED for Side-Entry Valves](https:/
 |---|---|---|
 | `ws6_1_bottle_ids` | `videos/14_43_*`, `videos/14_55_*` + xlsx; detector from WS4 | `data/ws6_tracks/<s>_<camera>_tracks.csv`, `_chains.csv`; `results/ws6/bottles_<s>.csv`, `bottle_map_<s>.csv`, `bottle_gt_<s>.csv`, `ws6_bottle_ids.png`, `summary_ws6_1.json` |
 | `ws6_2_ocr_on_videos` | outputs of `ws6_1`, videos | `data/ws6_crops/`; `results/ws6/ws6_crop_manifest.csv`, `ws6_ocr_per_crop.csv` (raw OCR text), `ws6_bottle_results_<s>.csv` (tare / year per bottle vs xlsx), `link_check_<s>.png/.csv`, `summary_ws6_2.json` |
-| `ws6_3_ocr_benchmark_and_summary` | `data/ocr_benchmark/`, `summary_ws6_1.json`, `summary_ws6_2.json` | `results/ws6/ws6_benchmark_ocr.csv`, `ws6_all_results.json` |
+| `ws6_3_ocr_benchmark_and_summary` | `data/ocr_benchmark/`, `summary_ws6_1.json`, `summary_ws6_2.json` | `results/ws6/ws6_benchmark_ocr.csv`, `ws6_all_results.json`, demo videos **`results/ws6/demo_bottle_ids_14_43.mp4`**, **`demo_bottle_ids_14_55.mp4`** (3 cameras side by side, every bottle labelled with its lector id, xlsx tare and OCR tare) |
 
 **Results**
 
@@ -127,7 +127,7 @@ YouTube videos (`videos_1/`): [Bolivia: FLEXSPEED for Side-Entry Valves](https:/
 
 | Notebook | Inputs | Outputs |
 |---|---|---|
-| `ws8_1_full_pipeline` | `videos/13_44_*` + `videos/13_44_ground_truth_ai_app.xlsx`; detector (WS4); `models/ok_nok_cls.pt` (WS5); for tuning `results/ws6/bottle_gt_<s>.csv`, `bottle_map_<s>.csv`, `ws6_bottle_results_<s>.csv`, `data/ws6_tracks/` (s = 14_43, 14_55) | `data/ws8_tracks/`, `data/ws8_crops/`, `data/ws8_full_crops/`; `results/ws8/bottle_gt_13_44.csv`, `bottle_map_13_44.csv`, `bottles_13_44.csv`, `ocr_crop_manifest.csv`, `ocr_per_crop.csv`, `ocr_bottle_results_13_44.csv`, `classifier_per_crop_<s>.csv`, **`results_13_44.xlsx`** (one row per bottle in the lector's format), **`summary_ws8.json`** |
+| `ws8_1_full_pipeline` | `videos/13_44_*` + `videos/13_44_ground_truth_ai_app.xlsx`; detector (WS4); `models/ok_nok_cls.pt` (WS5); for tuning `results/ws6/bottle_gt_<s>.csv`, `bottle_map_<s>.csv`, `ws6_bottle_results_<s>.csv`, `data/ws6_tracks/` (s = 14_43, 14_55) | `data/ws8_tracks/`, `data/ws8_crops/`, `data/ws8_full_crops/`; `results/ws8/bottle_gt_13_44.csv`, `bottle_map_13_44.csv`, `bottles_13_44.csv`, `ocr_crop_manifest.csv`, `ocr_per_crop.csv`, `ocr_bottle_results_13_44.csv`, `classifier_per_crop_<s>.csv`, **`results_13_44.xlsx`** (one row per bottle in the lector's format), **`summary_ws8.json`**, demo video **`demo_decisions_13_44.mp4`** (every bottle with its lector id, AI push/fill and operator push/fill) |
 
 **Results on 13_44 (156 bottles, 7 pushed by the operator)**
 - Bottle IDs: 153 of 156 bottles given the lector's id; hidden colours 94.9 % correct (chance 79.2 %, because 13_44 has only 19 cyan bottles).

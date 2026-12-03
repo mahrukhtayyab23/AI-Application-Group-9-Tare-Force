@@ -1,0 +1,461 @@
+GASS - Primagaz gas-bottle sorting
+AI Applications, Group 9 (Mahrukh Tayyab, Angela Kje Sin Thu Ya)
+Process, notebooks, inputs, outputs, results, and what changed after the feedback
+Status: all notebooks run on CPU, 2-3 December 2026
+=====================================================================================
+
+CONTENTS
+  0. Project layout and recordings
+  1. Check of the whole project (3 Dec 2026)
+  2. WS1  Strategy
+  3. WS2  Detection and tracking
+  4. WS3  CNN (personal assignment)
+  5. WS4  Own detector and tracking over 3 cameras
+  6. WS5  OK/NOK classifier and first OCR test
+  7. WS6  OCR of tare and year on the videos
+  8. WS7  Metrics and ranking score
+  9. WS8  Full application on 13_44 and benchmark
+ 10. What is still open
+
+
+-------------------------------------------------------------------------------------
+0. PROJECT LAYOUT AND RECORDINGS
+-------------------------------------------------------------------------------------
+Project folder: primagaz-yolo/
+  notebooks/<workshop folder>/   one folder per workshop, run the notebooks by number
+  notebooks/primagaz_utils.py    shared code: bottle IDs, OCR parser, voting, decision rules, metrics
+  videos/                        Primagaz recordings (3 cameras) + ground-truth xlsx per session
+  videos_1/                      YouTube filling-plant videos (WS2 labelling)
+  videos_2/                      compressed 14_43 / 14_55 videos (WS2 tracking, WS4 demos)
+  datasets/                      CVAT labels (cvat_batch_1a, 1b, 2) and public Roboflow datasets
+  data/                          frames, crops, caches made by the notebooks
+  models/                        pretrained and trained weights
+  results/                       outputs per workshop
+  README.md                      short version of this file
+  _to_remove/                    old or regenerated files, to delete by hand
+
+Recordings
+  14_43  168 bottles in the video   used in WS2-WS6, and in WS8 to tune the rules
+  14_55  112 bottles in the video   used in WS2-WS6, and in WS8 to tune the rules
+  13_44  156 bottles in the video   WS8 benchmark only (never used for training or tuning)
+  13_32  test video                 not used yet
+  Video files: videos/<session>_<camera>_cropped.mp4, camera = front, back_left, back_right
+  Ground truth: videos/<session>_ground_truth_ai_app.xlsx
+                (columns used: id, color, tarra, year, classification, Primagaz_status, Pr_tare_gram)
+
+Rule: a workshop only uses project data and outputs of earlier workshops. WS2-WS6 only use 14_43 and 14_55.
+
+
+-------------------------------------------------------------------------------------
+1. CHECK OF THE WHOLE PROJECT (3 Dec 2026)
+-------------------------------------------------------------------------------------
+- All 13 notebooks ran to the end without errors.
+- One small thing to do: in ws5_2_classifier, re-run the last cells (learning curves and summary).
+  I corrected the "best epoch" label after your run; with RETRAIN = False it takes about a minute.
+- All expected output files exist in results/ws5, results/ws6, results/ws8.
+- Check against the lecturer's feedback on WS6 and WS8 (details in sections 7 and 9):
+    WS6 "give each bottle a unique id through detect, track, synchronise"   DONE (ws6_1)
+    WS6 "how did you link the seq nr with your images?"                     DONE (order + colour, checked)
+    WS6 "test OCR alone on 20-50 labelled images"                           DONE (50 crops), but only 6 show text
+    WS6 "very low number of numbers read"                                    NOT SOLVED: still 9 of 258 bottles
+    WS6 "do not focus on colour", "report far too long"                      to do in the report
+    WS8 "this is basically always push"                                      NOT SOLVED: F3 0.326 vs 0.320
+    WS8 "main point of improvement is the OCR"                               measured: what-if table shows it
+    WS8 "certainty of your algorithm needs work"                             safety gates added, still 1 bad fill
+    WS8 "urls would have been convenient"                                    to do in the report
+  The method problems the lecturer pointed at are fixed. The OCR still reads far too few values,
+  so the final benchmark is still close to "always push".
+
+
+-------------------------------------------------------------------------------------
+2. WS1  STRATEGY (report only)
+-------------------------------------------------------------------------------------
+What we did: plan in two steps - detection / classification of the bottle (damage, brand),
+then OCR of the stamped tare and year. Tools: YOLO / ResNet, EasyOCR / Tesseract / PaddleOCR.
+Feedback: good idea to work in steps; "can you pick a more original name?" -> GASS.
+No notebook.
+
+
+-------------------------------------------------------------------------------------
+3. WS2  DETECTION AND TRACKING        notebooks/ws2_detection_tracking/
+-------------------------------------------------------------------------------------
+Goal: detect and track gas bottles with YOLO; label our own images in CVAT.
+
+Process
+  1. Extract sharp frames from the 14_43 / 14_55 videos and from YouTube videos.
+  2. Label the frames in CVAT (local Docker install), export in YOLO format.
+  3. Test pretrained YOLO11n (COCO) on our images.
+  4. Compare two trackers (ByteTrack, BoT-SORT) on the videos.
+  5. Fine-tune YOLO11n on two public gas-bottle datasets and evaluate them.
+
+Notebooks
+  ws2_1_extract_frames
+    in : videos/14_43_*_cropped.mp4, videos/14_55_*_cropped.mp4
+         videos_1/ (YouTube):
+           https://www.youtube.com/watch?v=PtKnRpGvPM4  (Bolivia: FLEXSPEED for Side-Entry Valves)
+           https://www.youtube.com/watch?v=UH-u0g3B8Pw  (Portugal: Petrogal LPG filling plant)
+           https://www.youtube.com/shorts/sdo9Pg50GNY   (Automatic LPG cylinder filling plant)
+           https://www.youtube.com/shorts/dvBFjJub6rE   (LPG cylinder filling carousel)
+           https://www.youtube.com/watch?v=TIVIFfRqbgU  (LPG cylinder robotic loading)
+           filling_plant_bolivia.mp4
+    out: data/<video name>/ (80 frames per Primagaz video), data/frames_1/ (YouTube frames)
+         labelled in CVAT ->
+           datasets/cvat_batch_1a  111 photos taken at the Primagaz plant
+           datasets/cvat_batch_1b  210 frames of 14_55 (70 per camera)
+           datasets/cvat_batch_2   72 YouTube frames
+  ws2_2_baseline_pretrained_yolo
+    in : data/all_images/ (321 images = cvat_batch_1a + 1b), models/yolo11n.pt
+    out: results/gas_bottle_baseline/annotated/
+  ws2_3_tracker_comparison
+    in : videos_2/optimized_<session>_<camera>_cropped.mp4 (first 60 s), models/yolo11n.pt
+    out: results/tracking/frames/<video>/<tracker>/
+  ws2_4_finetune_public_datasets
+    in : datasets/gas_bottles/ (Roboflow, 18,137 train images), datasets/gas_cylinder/ (80 train images)
+    out: results/gas_bottle_training/yolo11n_<dataset>/weights/best.pt  (kept, RETRAIN = False)
+  ws2_5_evaluate_public_models
+    in : the two best.pt files + datasets
+    out: results/gas_bottle_evaluation/ (metrics per split, annotated images)
+
+Results
+  - Pretrained YOLO11n has no gas-bottle class: an object in 247 of 321 images, but the bottles
+    are called "vase" (128), "person" (97), "chair" (32), "bottle" (30).
+  - Trackers, 6 videos x 60 s: ByteTrack 21.1 fps, 53.8 IDs per video;
+                                BoT-SORT  15.5 fps, 56.8 IDs per video.  ByteTrack chosen.
+  - Fine-tuned YOLO11n, test split:
+      gas_bottles : precision 0.963, recall 0.902, mAP50 0.986, mAP50-95 0.946
+      gas_cylinder: precision 0.194, recall 0.247, mAP50 0.177 (only 80 training images)
+    54 validation images of gas_bottles have broken labels and are skipped.
+
+First time vs now
+  - Report said 248 images with a detection; the re-run gives 247.
+  - Report gave precision 93.2 %, recall 68.5 %, mAP50 89.5 %, mAP50-95 85.5 % from an older
+    training run. The current weights give the numbers above: update them in the report.
+  - Feedback: "LGP?" (typo, should be LPG); "did you find more recent models?"; "local CVAT?" (yes,
+    Docker); "insert a link to a demo video in the report". These are report fixes.
+
+
+-------------------------------------------------------------------------------------
+4. WS3  CNN
+-------------------------------------------------------------------------------------
+Personal assignment, not in this project.
+
+
+-------------------------------------------------------------------------------------
+5. WS4  OWN DETECTOR AND TRACKING OVER 3 CAMERAS     notebooks/ws4_sync_tracking/
+-------------------------------------------------------------------------------------
+Goal: a detector trained on our own labels; one ID per bottle across the 3 cameras.
+
+Process
+  1. Merge the 3 CVAT batches (only images with labels: 366 images).
+  2. Split train / validation by scene (video or photo day).
+  3. Train YOLO11n (416 px, 25 epochs, early stopping).
+  4. Track each camera with ByteTrack and give the bottles one shared (global) ID list.
+
+Notebooks
+  ws4_1_cvat_dataset_training
+    in : datasets/cvat_batch_1a, cvat_batch_1b, cvat_batch_2, models/yolo11n.pt
+    out: data/cvat_merged/, data/cvat_split/ (+ data.yaml)
+         detector results/cvat_training/yolo11n_cvat_all/weights/best.pt (kept, RETRAIN = False)
+         results/cvat_training/val/, results/cvat_training/annotated/
+  ws4_2_synchronised_tracking
+    in : videos_2/ (first 60 s per video), the detector above
+    out: results/synchronised_tracking/demos/sync_optimized_<session>_<camera>_cropped.mp4
+
+Results
+  - Detector on the validation scenes (234 images, 405 bottles):
+      precision 0.831, recall 0.677, mAP50 0.734, mAP50-95 0.532  (same as the WS4 report)
+  - Synchronised tracking: 67 global IDs over the 6 one-minute clips; demo videos saved.
+
+Known limitation (not changed)
+  - The split put 234 images in validation and only 132 in training, because all 192 labelled
+    14_55 frames count as one scene. Fixing it means retraining the detector and redoing the
+    WS6/WS8 tracking and OCR.
+  - The global registry matches bottles by box size and position. It was not validated; the
+    validated cross-camera link is ws6_1.
+
+
+-------------------------------------------------------------------------------------
+6. WS5  OK/NOK CLASSIFIER AND FIRST OCR TEST     notebooks/ws5_classification_ocr/
+-------------------------------------------------------------------------------------
+Goal 1: classify a bottle OK / NOK (damage, heavy dirt, other or old brand).
+Goal 2: start reading tare and year.
+
+What we did the first time
+  - Teachable Machine model; 87.5 % accuracy, 19 of 20 NOK found on 40 test images.
+  - Its training set (data/ai_applications_set_1) also held 13_44 and 13_32 crops: 13_44 is the
+    WS8 benchmark, so the benchmark leaked into training.
+  - Training went on after the model started to overfit.
+  - The report suggested that the classifier looks at the text; two confusion matrices
+    (40 images vs 81 OK / 43 NOK) were not explained.
+  - OCR test on 12 Colab screenshots: year 5 of 9, tare 1 of 8.
+  - The Teachable Machine model needs TensorFlow, which is not in our environment.
+
+Lecturer feedback
+  - "the data provided to train the classifier did not look at text yet"
+  - "I do not understand the difference with the confusion matrix further below"
+  - "you could have stopped training already after a few epochs. Later on the model was overfitting"
+  - "much better performance by reading text on multiple images from the same bottle; use regexp"
+
+What changed
+  - New classifier YOLO11n-cls, trained in the notebook, only on 14_43, 14_55 and the plant photos
+    (13_32, 13_44, 14_32 left out).
+  - Train / validation split by bottle (tracker id or photo series), so the same bottle's images
+    are not in both sets.
+  - NOK images repeated 5x in train against the class imbalance.
+  - Early stopping (patience 10), learning curves, one confusion matrix, AUROC.
+  - OCR test on the same 50 labelled crops as WS6 (the Colab screenshots are not in the project).
+  - Multi-image voting and the regex parser are in WS6.
+
+Process
+  ws5_1: OCR on 50 labelled crops -> parse with the regex -> compare with the labels.
+  ws5_2: collect images -> group per bottle -> 75/25 split by group -> train -> evaluate.
+
+Notebooks
+  ws5_1_ocr_first_test
+    in : data/ocr_benchmark/*.jpg (50 crops of the stamped line, 14_43 + 14_55)
+         data/ocr_benchmark/benchmark_labels.csv (tare and year read by eye, x = not visible)
+    out: printed reads and score
+  ws5_2_classifier
+    in : data/ai_applications_set_1/ok/, nok/ (only 14_43, 14_55, plant photos), models/yolo11n-cls.pt
+    out: data/ws5_classifier/train|val/ok|nok/
+         results/ws5/classifier/ (training run, weights/best.pt)
+         models/ok_nok_cls.pt (used in WS8)
+         results/ws5/learning_curves.png, confusion_matrix.png, false_alarms.png, summary_ws5.json
+
+Results
+  - OCR alone on 50 crops (only 5 show a tare and 1 a year): 1 of 5 tares correct, 0 of 1 year.
+  - Classifier, 884 train / 275 validation images (44 NOK, 231 OK in validation):
+      per image : recall NOK 0.909, precision 0.909, accuracy 0.971, AUROC 0.990
+                  confusion matrix: 40 NOK found, 4 NOK missed, 4 false alarms, 227 OK correct
+      per bottle: recall NOK 0.875 (14 of 16), precision 1.000, accuracy 0.978, AUROC 0.997
+  - Stopped after 21 epochs; best.pt = epoch 11 (highest validation accuracy 0.971).
+    Training loss 0.35 -> 0.06, validation loss 0.10 -> 0.19: mild overfitting.
+  - These numbers are optimistic (validation also picks the epoch; one bottle seen by two cameras
+    can be in both sets). On real video crops the classifier is much weaker - see WS8.
+
+
+-------------------------------------------------------------------------------------
+7. WS6  OCR OF TARE AND YEAR ON THE VIDEOS     notebooks/ws6_ocr/
+-------------------------------------------------------------------------------------
+Goal: read tare and re-certification year from the videos and report performance in numbers
+against the xlsx.
+
+What we did the first time (WS6 report)
+  - Bottle identity came from the xlsx clock: frame = (Time - video start) x fps, assuming all
+    3 cameras start together.
+  - One crop per camera at that one second, EasyOCR, regex, weighted vote per bottle.
+  - Result: 3 of 182 tares exact (1.6 %), 0 of 182 years.
+  - We concluded that 178 of 182 crops showed the wrong bottle, using the OCR result itself to
+    decide (circular), while also writing that the 3-camera sync worked (contradiction).
+  - "OCR 75 % correct" was measured on only 4 bottles.
+  - Long analysis of black vs cyan bottles; report far too long.
+  - Asked Primagaz for per-camera start times and a close-range camera.
+
+Lecturer feedback
+  - "focus on ensuring that each bounding box gets a unique bottle id through the detect, track
+     and synchronise mechanisms... then the synchronisation with the xls becomes easy and error proof"
+  - "How did you link the seq nr with your images?" (wrong labels found in our images)
+  - "you are on the wrong path here"; Primagaz cannot provide start times; no new camera:
+    "you will have to do it with the movies you have"
+  - "This is a very low number of actual numbers read"
+  - "4 bottles is not a lot... shoot for 20 to 50 labelled images in my OCR test set"
+  - "first focus on OCR alone, on a single image... only then integrate it and vote over
+     multiple images of a single bottle"
+  - "synchronisation should not be part of the OCR task"; "I would not focus on the colour"
+  - "This report is far too long"
+
+What changed
+  1. Bottle identity without the clock (ws6_1):
+     - detect + track every camera (YOLO from WS4 + ByteTrack, every 3rd frame);
+     - link the detections into one chain per passing bottle (position and speed);
+     - find the delay between the cameras from the cyan bottles (cross-correlation), merge the
+       3 cameras into one bottle list;
+     - align the ORDER of the bottles and their black / cyan colour with the xlsx rows
+       (dynamic programming) -> every bottle gets the lector's id;
+     - check: hide 30 % of the xlsx colours and predict them, compared with shuffled colours (chance).
+  2. OCR on many crops per bottle (ws6_2):
+     - up to 3 crops per bottle and camera, from the bottle's own track, sharpest and largest boxes;
+     - crop band 35-75 % of the box on black bottles, 5-75 % on cyan bottles;
+     - EasyOCR on the inverted image at 1200 px; raw text saved per crop;
+     - tolerant regex parser (comma / dot, KG read as K6 / KC / 16, boxes out of order,
+       letters inside numbers), checked with 35 unit tests;
+     - vote over all crops of a bottle; tare correct within 0.15 kg, year must be exact;
+     - 20 random bottles per session with their crops next to the xlsx row, for a check by eye.
+  3. OCR alone on 50 labelled crops (ws6_3), comparing image versions and EasyOCR settings.
+
+Process
+  ws6_1 -> ws6_2 -> ws6_3
+
+Notebooks
+  ws6_1_bottle_ids
+    in : videos/14_43_*, videos/14_55_* + their xlsx; detector from WS4
+    out: data/ws6_tracks/<s>_<camera>_tracks.csv (detections, cache), <s>_<camera>_chains.csv
+         results/ws6/bottles_<s>.csv, bottle_map_<s>.csv, bottle_gt_<s>.csv
+         results/ws6/ws6_bottle_ids.png (colour order video vs xlsx), summary_ws6_1.json
+  ws6_2_ocr_on_videos
+    in : outputs of ws6_1, the videos
+    out: data/ws6_crops/ (crops), results/ws6/ws6_crop_manifest.csv
+         results/ws6/ws6_ocr_per_crop.csv (raw OCR text per crop, cache)
+         results/ws6/ws6_bottle_results_<s>.csv (tare / year per bottle vs xlsx)
+         results/ws6/link_check_<s>.png + .csv (by-eye check sheet), summary_ws6_2.json
+  ws6_3_ocr_benchmark_and_summary
+    in : data/ocr_benchmark/ (50 crops + benchmark_labels.csv), summary_ws6_1.json, summary_ws6_2.json
+    out: results/ws6/ws6_benchmark_ocr.csv, results/ws6/ws6_all_results.json
+         results/ws6/demo_bottle_ids_14_43.mp4, demo_bottle_ids_14_55.mp4 (45 s, 3 cameras side by side,
+         every bottle labelled with its lector id, xlsx tare and OCR tare)
+
+Results
+                                                        14_43          14_55
+  bottles in the video / given the lector's id          168 / 161      112 / 107
+  hidden colours correct (chance)                       99.1 % (62.3)  96.5 % (67.1)
+  cyan bottles matched to cyan                          35 of 35       20 of 21
+  crops read by OCR                                     763            495
+  tare read / correct within 0.15 kg                    3 of 158 / 3   6 of 100 / 6
+  year read / exact                                     3 of 128 / 3   4 of 68 / 4
+
+  - Parser unit tests: 35 of 35 pass.
+  - OCR alone on 50 crops: best setting reads 1 of 5 visible tares (correct), 0 of 1 year.
+    Inverted image or tuned EasyOCR settings do not read more.
+  - Link check with legible plates: all 9 tares read on 14_43 / 14_55 match the linked xlsx row,
+    and on 13_44 (WS8) 4 of 5 do. So 13 of 14 bottles with a legible plate are linked to the
+    right row. (Only bottles with legible text can be checked this way.)
+  - Conclusion: the link between video and xlsx now works, and every value read on 14_43 / 14_55
+    is right, but the stamped line is legible on very few bottles at this video resolution.
+
+Not done
+  - The link_check sheets (20 bottles per session) are not filled in by eye. Most crops show no
+    readable text, so the colour check and the legible plates above are the link measurement.
+  - The labelled OCR set has 50 crops but only 6 with visible text (taken at random).
+
+
+-------------------------------------------------------------------------------------
+8. WS7  METRICS AND RANKING SCORE
+-------------------------------------------------------------------------------------
+Implemented in notebooks/primagaz_utils.py (ws8_metrics), used in WS8:
+  - dangerous overfills: bottle filled with an AI tare more than 0.5 kg above the real tare;
+  - push F3: F-score with beta = 3, push = positive class (missing a push costs more);
+  - RMS deviation of the filled net gas weight (= tare error on the bottles we fill).
+The WS6 report's ranking (detection coverage, multi-camera coverage, "lines of code") was
+questioned by the lecturer ("????") and is no longer used.
+
+
+-------------------------------------------------------------------------------------
+9. WS8  FULL APPLICATION ON 13_44 AND BENCHMARK     notebooks/ws8_benchmark/
+-------------------------------------------------------------------------------------
+Goal: run the whole application on 13_44 and report the 3 benchmark numbers.
+
+What we did the first time (WS8 report)
+  - Bottles linked to the xlsx by clock time; camera offsets rounded to +1 s.
+  - Teachable Machine classifier (with 13_44 crops in its training set), "NOK on any camera".
+  - Push if NOK, no tare, or no / expired year.
+  - 149 bottles counted (the 13_44 xlsx has 156 in the video).
+  - Result: 0 dangerous overfills, F3 0.332 (recall 7/7, precision 4.7 %), tare RMSE 100 g on
+    1 bottle. 148 of 149 bottles pushed, because OCR read 1 tare. The classifier called 41
+    bottles NOK against 7 operator pushes.
+
+Lecturer feedback
+  - "This is basically like having a very simple algorithm which says always push!
+     Main point of improvement is the OCR to get something workable."
+  - "Push when unsure is acceptable, but the certainty of your algorithm still needs a lot of
+     work. Your algorithm can't be unsure of everything."
+  - "There seems to be quite a lot of ground to be covered to get to a decent solution."
+  - "urls would have been convenient for us"
+
+What changed
+  - The full pipeline runs inside ws8_1 on 13_44 with exactly the WS6 method: bottle IDs by
+    order + colour, many crops per bottle, voting OCR.
+  - New classifier from WS5 (no 13_44 data in training); per bottle a vote over the cameras
+    (k of n cameras) or the mean P(NOK).
+  - Decision: push if classifier NOK, if no tare is read (or the tare evidence is below the
+    gates), or if a year below 2025 is read. An unreadable year alone is no longer a push reason.
+    Otherwise fill to tare + 15 kg.
+  - Safety gates: minimum vote score of the tare and minimum share of agreeing reads.
+  - Classifier vote and gates tuned on 14_43 + 14_55 only (first no dangerous fill, then highest F3).
+  - All 156 bottles in the video counted (unidentified bottles are pushed).
+  - "Always push" F3 printed next to ours; what-if table (perfect OCR / perfect classifier);
+    classifier evaluated on its own against the lector's classification (recall, precision, AUROC).
+
+Process (ws8_1)
+  1. Bottle IDs on 13_44 (detect, track, link, merge cameras, align with the xlsx).
+  2. OCR on 13_44 (crops, EasyOCR, parser, vote).
+  3. Classifier P(NOK): one full-bottle crop per bottle and camera, for 14_43, 14_55 and 13_44.
+  4. Build the table in the lector's format.
+  5. Tune the classifier vote and the tare gates on 14_43 + 14_55.
+  6. Benchmark on 13_44; old WS8 rules for comparison.
+  7. What-if: perfect OCR / perfect classifier.
+  8. Classifier alone vs the lector's classification.
+  9. Summary.
+
+Notebook
+  ws8_1_full_pipeline
+    in : videos/13_44_*_cropped.mp4, videos/13_44_ground_truth_ai_app.xlsx
+         detector results/cvat_training/yolo11n_cvat_all/weights/best.pt (WS4)
+         classifier models/ok_nok_cls.pt (WS5)
+         for tuning only: results/ws6/bottle_gt_<s>.csv, bottle_map_<s>.csv,
+         ws6_bottle_results_<s>.csv, data/ws6_tracks/ (s = 14_43, 14_55)
+    out: data/ws8_tracks/, data/ws8_crops/, data/ws8_full_crops/
+         results/ws8/bottle_gt_13_44.csv, bottle_map_13_44.csv, bottles_13_44.csv
+         results/ws8/ocr_crop_manifest.csv, ocr_per_crop.csv, ocr_bottle_results_13_44.csv
+         results/ws8/classifier_per_crop_<s>.csv
+         results/ws8/results_13_44.xlsx   one row per bottle in the lector's format
+         results/ws8/summary_ws8.json     all numbers
+         results/ws8/demo_decisions_13_44.mp4  45 s demo: lector id, AI push/fill and operator push/fill per bottle
+
+Results on 13_44 (156 bottles, 7 pushed by the operator)
+  Bottle IDs : 153 of 156 identified; hidden colours 94.9 % correct (chance 79.2 %, only 19 cyan)
+  OCR        : 689 crops; tare read on 5 of 150 bottles (1 within 0.15 kg); year 3 of 123 (2 exact)
+  Chosen rule (on 14_43 + 14_55): NOK if any camera P(NOK) >= 0.5; fill after one tare read
+
+  THE 3 BENCHMARK NUMBERS                      first time (WS8)      now
+  1. dangerously overfilled bottles            0 of 149              1 of 156 (0.64 %)
+  2. push F3 (always push = 0.320)             0.332                 0.326 (recall 1.00, precision 0.046)
+  3. RMS deviation of filled net gas           100 g on 1 bottle     2,564 g on 4 filled bottles
+  Bottles pushed                               148 of 149            152 of 156
+
+  The 4 filled bottles, crops checked by eye:
+    542031  plate 10,6 kg  AI 11.6  OCR read the 0 as "l"           -> 1 kg overfill (the dangerous one)
+    542064  plate 10,9 kg  AI 10.9  OCR right, but linked 2 rows too far (that row has tare 15.9)
+    541990  plate 10,8 kg  AI 10.6  OCR read 8 as 6
+    542044  plate 10,7 kg  AI 10.2  OCR read 7 as "Z", which the parser turns into 2
+
+  Why bottles were pushed (vs the operator):
+    classifier NOK 48 (4 real pushes), no tare read 101 (3), not identified 3 (0)
+
+  What-if on 13_44                        dangerous   F3      pushes
+    real system                           1           0.326   152
+    perfect OCR + our classifier          0           0.397    63
+    our OCR + perfect classifier          1           0.327   151
+    perfect OCR + perfect classifier      0           0.568    25
+    always push                           0           0.320   156
+  Old WS8 rules on the same data: 0 dangerous, F3 0.321, 155 pushes.
+
+  Classifier alone vs the lector's classification (per bottle)
+    session  bottles  NOK  predicted NOK  recall  precision  AUROC
+    14_43    161      4    22             0.50    0.09       0.70
+    14_55    107      6    15             0.50    0.20       0.85
+    13_44    153      2    48             1.00    0.04       0.86
+
+Conclusions
+  - The bottle <-> xlsx link, the original WS6 problem, now works on the benchmark too
+    (153 of 156, colour check far above chance). One bottle was linked 2 places off.
+  - OCR is the bottleneck: 101 bottles are pushed only because no tare was read.
+    With perfect OCR, F3 rises from 0.326 to 0.397 and pushes drop from 152 to 63.
+  - One read is not safe enough. On 14_43 / 14_55 every read was right, so tuning kept the
+    weakest gate (fill after one read). On 13_44 3 of 4 filled bottles had a misread digit.
+  - The classifier does not transfer to video crops: 48 NOK predictions on 13_44 against 2 real
+    NOK (AUROC 0.70-0.86 on video vs 0.99 on its validation set).
+  - Compared with the first WS8: same F3 level, one dangerous fill instead of none, but now
+    measured honestly (no benchmark data in training, all bottles counted, n next to every number).
+
+
+-------------------------------------------------------------------------------------
+10. WHAT IS STILL OPEN
+-------------------------------------------------------------------------------------
+  - OCR coverage: 5-6 % of bottles get a tare. Ideas: more frames per bottle, upscaling the crop,
+    another OCR engine tested on the labelled set.
+  - Safety: require two agreeing tare reads before filling, and stop turning "Z" into 2.
+    Decide this on 14_43 / 14_55 and check it on 13_32, not on 13_44.
+  - Classifier: add video crops (labels from the classification column) to training; tune the
+    threshold on a recording not used for training.
+  - WS4 split: retrain the detector with a fairer train / validation split.
+  - Reports: one page, URLs, n next to every number, "LPG" typo, demo-video links.

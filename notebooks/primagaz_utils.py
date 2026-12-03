@@ -1091,3 +1091,113 @@ def classify_crops(crops: pd.DataFrame, root: Path, model_path: Path) -> pd.Data
         r = model.predict(str(rel(root, c)), verbose=False)[0]
         p.append(round(float(r.probs.data[nok]), 4))
     return crops.assign(p_nok=p)
+
+
+# ----------------------------------------------------------------------------
+# demo video: the 3 cameras side by side, every bottle labelled with the lector's id
+# ----------------------------------------------------------------------------
+def busiest_window(bottles: pd.DataFrame, dur_s=45.0, min_cams=2) -> float:
+    """Start time (s) of the window with the most bottles seen by >= min_cams cameras."""
+    t = np.sort(bottles.loc[(bottles.bottle_no >= 1) & (bottles.n_cams >= min_cams), "t"].to_numpy())
+    if len(t) == 0:
+        return 0.0
+    counts = [np.sum((t >= s) & (t < s + dur_s)) for s in t]
+    return float(max(0.0, t[int(np.argmax(counts))] - 2.0))
+
+
+def render_bottle_video(session: str, root: Path, bottle_map_csv: Path, track_dir: Path, labels: dict, out_path: Path,
+                        start_s=60.0, dur_s=45.0, cam_w=640, hold=3, title="", crf=30):
+    """Write an mp4 with front | back_left | back_right side by side. Boxes come from the cached chains;
+    labels = {Sequence: (text, (b, g, r))}. Chains that are not linked to a bottle are drawn thin and grey."""
+    import shutil, subprocess
+    root, out_path = Path(root), Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    bm = pd.read_csv(bottle_map_csv)
+    caps, boxes, fps = {}, {}, 23.0
+    for cam in CAMS:
+        seq_of = {int(c): int(r.Sequence) for r in bm[bm.cam == cam].itertuples() for c in str(r.chains).split(",")}
+        trk = pd.read_csv(Path(track_dir) / f"{session}_{cam}_chains.csv")
+        cap = cv2.VideoCapture(str(find_session_file(session, "video", root, cam)))
+        fps = cap.get(cv2.CAP_PROP_FPS) or fps
+        f0, f1 = int(start_s * fps), int((start_s + dur_s) * fps)
+        cap.set(cv2.CAP_PROP_POS_FRAMES, f0)
+        caps[cam] = cap
+        t = trk[(trk.frame_idx >= f0 - hold) & (trk.frame_idx <= f1)]
+        boxes[cam] = {f: [(int(r.x1), int(r.y1), int(r.x2), int(r.y2), seq_of.get(int(r.chain))) for r in g.itertuples()]
+                      for f, g in t.groupby("frame_idx")}
+    W0, H0 = int(caps["front"].get(3)), int(caps["front"].get(4))
+    s = cam_w / W0
+    cam_h = int(round(H0 * s / 2) * 2)
+    bar = 36
+    size = (cam_w * len(CAMS), cam_h + bar)
+    ff = shutil.which("ffmpeg")
+    if not ff:
+        try:                                                    # pip install imageio-ffmpeg: ffmpeg bundled with Python
+            import imageio_ffmpeg
+            ff = imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            ff = None
+    if ff:
+        proc = subprocess.Popen([ff, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{size[0]}x{size[1]}",
+                                 "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
+                                 "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(out_path)], stdin=subprocess.PIPE)
+        write = lambda img: proc.stdin.write(img.tobytes())
+    else:                                                       # no ffmpeg: mp4v (plays in VLC, not in a browser)
+        vw = cv2.VideoWriter(str(out_path), cv2.VideoWriter_fourcc(*"mp4v"), fps, size)
+        write = vw.write
+    font = cv2.FONT_HERSHEY_SIMPLEX
+    for f in range(f0, f1):
+        tiles = []
+        for cam in CAMS:
+            ok, frame = caps[cam].read()
+            img = cv2.resize(frame, (cam_w, cam_h)) if ok else np.zeros((cam_h, cam_w, 3), np.uint8)
+            last = next((g for g in range(f, f - hold, -1) if g in boxes[cam]), None)
+            for x1, y1, x2, y2, seq in (boxes[cam].get(last, []) if last is not None else []):
+                p1, p2 = (int(x1 * s), int(y1 * s)), (int(x2 * s), int(y2 * s))
+                if seq is None or seq not in labels:
+                    cv2.rectangle(img, p1, p2, (150, 150, 150), 1)
+                    continue
+                text, col = labels[seq]
+                cv2.rectangle(img, p1, p2, col, 2)
+                for k, line in enumerate(text.split("\n")):
+                    y = max(14, p1[1] - 6) + 15 * k
+                    cv2.putText(img, line, (p1[0] + 3, y), font, 0.45, (0, 0, 0), 3, cv2.LINE_AA)
+                    cv2.putText(img, line, (p1[0] + 3, y), font, 0.45, col, 1, cv2.LINE_AA)
+            cv2.putText(img, cam, (8, cam_h - 10), font, 0.6, (255, 255, 255), 2, cv2.LINE_AA)
+            tiles.append(img)
+        top = np.zeros((bar, size[0], 3), np.uint8)
+        cv2.putText(top, f"{title}   t = {f / fps:6.1f} s", (10, 25), font, 0.65, (255, 255, 255), 1, cv2.LINE_AA)
+        write(np.vstack([top, np.hstack(tiles)]))
+    for c in caps.values():
+        c.release()
+    if ff:
+        proc.stdin.close(); proc.wait()
+    else:
+        vw.release()
+    return out_path
+
+
+def _fmt(x, nd=1):
+    return "-" if x is None or (isinstance(x, float) and np.isnan(x)) else f"{x:.{nd}f}"
+
+
+def ws6_video_labels(bottle_results: pd.DataFrame) -> dict:
+    """WS6 label: lector id, colour, xlsx tare and OCR tare. Green = OCR read the right tare, yellow = linked, no read."""
+    out = {}
+    for r in bottle_results.itertuples():
+        read = not pd.isna(r.tare)
+        ok = read and not pd.isna(r.gt_tare) and abs(r.tare - r.gt_tare) <= 0.15
+        col = (0, 220, 0) if ok else ((0, 0, 255) if read else (0, 220, 255))
+        out[int(r.Sequence)] = (f"id {int(r.Sequence)} {r.color}\nxlsx {_fmt(r.gt_tare)} OCR {_fmt(r.tare)}", col)
+    return out
+
+
+def ws8_video_labels(results: pd.DataFrame) -> dict:
+    """WS8 label: lector id, AI decision and operator decision. Green = same as operator, orange = extra push, red = AI fills an operator push."""
+    out = {}
+    for r in results.itertuples():
+        ai, op = r.AI_push_or_fill, r.PR_push_or_fill
+        col = (0, 220, 0) if ai == op else ((0, 0, 255) if ai == "fill" else (0, 165, 255))
+        tare = f" tare {_fmt(r.AI_tarra)}" if not pd.isna(r.AI_tarra) else ""
+        out[int(r.Sequence)] = (f"id {int(r.Sequence)}\nAI {ai}{tare} | op {op}", col)
+    return out
