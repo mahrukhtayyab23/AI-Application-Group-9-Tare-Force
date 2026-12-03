@@ -1,0 +1,8 @@
+,3 crops per camera (current),10 crops per camera
+crops,183.0,386.0
+tare_n_gt,38.0,38.0
+tare_n_read,4.0,3.0
+tare_correct_within_0.15kg_of_read,1.0,1.0
+year_n_gt,29.0,29.0
+year_n_read,1.0,1.0
+year_exact_of_read,1.0,1.0

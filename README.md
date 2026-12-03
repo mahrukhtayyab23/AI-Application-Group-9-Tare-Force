@@ -123,13 +123,30 @@ YouTube videos (`videos_1/`): [Bolivia: FLEXSPEED for Side-Entry Valves](https:/
 
 ## WS8 · Full application on 13_44 and benchmark — `notebooks/ws8_benchmark/`
 
-**Process:** on 13_44, run the same steps as WS6 (bottle IDs, OCR) → P(NOK) per bottle and camera with the WS5 classifier → push / fill decision → compare with the operator. The decision rules are tuned on 14_43 + 14_55 only. Decision per bottle: push if the classifier says NOK, if no tare is read, or if a year below 2025 is read; otherwise fill to tare + 15 kg.
+**Process:** on 13_44, run the same steps as WS6 (bottle IDs, OCR) → P(NOK) per bottle and camera with the WS5 classifier → push / fill decision → compare with the operator. The decision rules are tuned on 14_43 + 14_55 only. **Strict policy: fill only what we can fully check.** Missing an OK bottle is acceptable, filling a NOK bottle is not. A bottle is filled (to tare + 15 kg) only if the classifier says OK (low P(NOK) threshold), the tare is read and the year is read and ≥ 2025; otherwise it is pushed. Tuning order on 14_43 + 14_55: no operator push filled → no NOK filled → no dangerous overfill → most correct fills → stricter setting on a tie.
 
 | Notebook | Inputs | Outputs |
 |---|---|---|
 | `ws8_1_full_pipeline` | `videos/13_44_*` + `videos/13_44_ground_truth_ai_app.xlsx`; detector (WS4); `models/ok_nok_cls.pt` (WS5); for tuning `results/ws6/bottle_gt_<s>.csv`, `bottle_map_<s>.csv`, `ws6_bottle_results_<s>.csv`, `data/ws6_tracks/` (s = 14_43, 14_55) | `data/ws8_tracks/`, `data/ws8_crops/`, `data/ws8_full_crops/`; `results/ws8/bottle_gt_13_44.csv`, `bottle_map_13_44.csv`, `bottles_13_44.csv`, `ocr_crop_manifest.csv`, `ocr_per_crop.csv`, `ocr_bottle_results_13_44.csv`, `classifier_per_crop_<s>.csv`, **`results_13_44.xlsx`** (one row per bottle in the lector's format), **`summary_ws8.json`**, demo video **`demo_decisions_13_44.mp4`** (every bottle with its lector id, AI push/fill and operator push/fill) |
+| `ws8_2_ocr_experiments` | from WS6: `results/ws6/ws6_ocr_per_crop.csv`, `bottle_gt_<s>.csv`, `bottle_map_<s>.csv`, `data/ws6_crops/`, `data/ws6_tracks/`; `videos/14_55_*` | `results/ws8/ocr_experiments/` (visible-text test set, OCR versions compared, more frames per bottle), `data/ws8_crops_more/` |
 
 **Results on 13_44 (156 bottles, 7 pushed by the operator)**
+
+**Strict policy (current), 13_44:**
+
+| Check | Result |
+|---|---|
+| Operator pushes filled by the AI | **0** of 7 |
+| NOK bottles (lector) filled | **0** of 2 |
+| Filled bottles with tare and year read | **1** of 1 |
+| 1. Dangerously overfilled bottles | **0** of 156 |
+| 2. Push F3 (always push = 0.320) | **0.321** (155 pushes, 1 fill) |
+| 3. RMS deviation of the filled net gas | **500 g** on 1 bottle (bottle 542044: plate 10,7 kg, OCR read 10.2 → 0.5 kg too little gas, not dangerous) |
+
+Chosen on 14_43 + 14_55: NOK if any camera has P(NOK) ≥ 0.1, fill after one good tare read if ≥ 90 % of the reads agree, year must be read.
+With perfect OCR (what-if) the same policy would fill 77 bottles but also 2 of the 7 operator pushes: the classifier alone does not catch every bottle the operator rejects. Today every NOK bottle is stopped, but partly because almost nothing is readable.
+
+**Previous rules (an unreadable year could be filled), 13_44:**
 - Bottle IDs: 153 of 156 bottles given the lector's id; hidden colours 94.9 % correct (chance 79.2 %, because 13_44 has only 19 cyan bottles).
 - OCR: 689 crops; tare read on 5 of 150 bottles, 1 correct within 0.15 kg; year read on 3 of 123, 2 exact.
 
@@ -165,6 +182,18 @@ Classifier alone vs the lector's `classification`, per bottle:
 | 14_43 | 161 | 4 | 22 | 0.50 | 0.09 | 0.70 |
 | 14_55 | 107 | 6 | 15 | 0.50 | 0.20 | 0.85 |
 | 13_44 | 153 | 2 | 48 | 1.00 | 0.04 | 0.86 |
+
+**Can the OCR read more? (`ws8_2`, tested on 14_43 / 14_55 only)** Only 64 of 1,258 crops (5 %, 40 bottles) show part of the stamped line. On those, EasyOCR (current setting) reads the correct tare in 15 crops and the year in 13; Tesseract (2× upscaled, inverted) only 3 and 3.
+
+| OCR version (64 crops with visible text) | Correct tare | Correct year |
+|---|---|---|
+| EasyOCR, inverted, 1200 px (current) | **15** | **13** |
+| EasyOCR, inverted, 2400 px (2× upscaled) | 6 | 10 (+1 wrong) |
+| EasyOCR, inverted + sharpened, 1200 px | 11 (+1 wrong) | 13 |
+| EasyOCR, not inverted, 1200 px | 11 | 12 (+2 wrong) |
+| Tesseract, 2× upscaled, inverted | 3 (+1 wrong) | 3 |
+
+More frames per bottle (first 40 bottles of 14_55): 10 instead of 3 crops per camera (386 instead of 183 crops) gives 3 tares and 1 year instead of 4 and 1, all correct. Neither idea reads more, so `ws8_1` keeps the current setting: the limit is the image (text too small or turned away), not the OCR settings.
 
 **Conclusions**
 - The OCR is the bottleneck. Only 5 tares are read, so 101 bottles are pushed for "no tare read". With perfect OCR, F3 rises from 0.326 to 0.397.

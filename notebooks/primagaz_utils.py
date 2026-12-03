@@ -443,13 +443,16 @@ def make_variants(img_bgr, names=("clahe", "inv"), long_side=1600) -> dict:
     out = {}
     if "raw" in names:
         out["raw"] = base
-    if "clahe" in names or "inv" in names:
+    if "clahe" in names or "inv" in names or "inv_sharp" in names:
         g = cv2.cvtColor(base, cv2.COLOR_BGR2GRAY)
         c = cv2.createCLAHE(clipLimit=3.0, tileGridSize=(8, 8)).apply(g)
         if "clahe" in names:
             out["clahe"] = c
         if "inv" in names:
             out["inv"] = 255 - c
+        if "inv_sharp" in names:                     # inverted + unsharp mask (sharper digit edges)
+            blur = cv2.GaussianBlur(255 - c, (0, 0), 2)
+            out["inv_sharp"] = cv2.addWeighted(255 - c, 1.8, blur, -0.8, 0)
     return out
 
 
@@ -792,7 +795,8 @@ def decide(ai_class, ai_tare, ai_year, year_rule="only_read_expired",
     Push when: classifier says NOK; no tare read; the tare evidence is too weak (tare_score < min_tare_score, e.g. only
     one crop read it) or the crops disagree (tare_share < min_tare_share, e.g. 10.6 and 15.6 both read); or a year is READ
     and < 2025. An unreadable year alone is NOT a push reason (operators fill those, WS8 feedback);
-    year_rule='unknown_is_push' gives the old behaviour. A wrong tare = possible dangerous overfill (weight x3), so the
+    year_rule='must_read' (= 'unknown_is_push', the old behaviour) also pushes every bottle whose year is not read:
+    the strict "only fill what we can fully read" policy. A wrong tare = possible dangerous overfill (weight x3), so the
     tare gates are tuned on 14_43 + 14_55, never on the test recording."""
     if ai_class == "nok":
         return "push"
@@ -804,8 +808,8 @@ def decide(ai_class, ai_tare, ai_year, year_rule="only_read_expired",
         return "push"
     if ai_year is not None and not pd.isna(ai_year) and ai_year < 2025:
         return "push"
-    if year_rule == "unknown_is_push" and (ai_year is None or pd.isna(ai_year)):
-        return "push"
+    if year_rule in ("unknown_is_push", "must_read") and (ai_year is None or pd.isna(ai_year)):
+        return "push"                                  # strict policy: fill only with a readable, valid year
     return "fill"
 
 
@@ -846,7 +850,12 @@ def ws8_metrics(df: pd.DataFrame) -> dict:
                 F3_always_push_baseline=round(base, 3), F3_gain_over_baseline=round(F3 - base, 3),
                 tare_reads=int(read.sum()), tare_rmse_g=round(float(np.sqrt((err ** 2).mean())), 0) if read.any() else None,
                 tare_bias_g=round(float(err.mean()), 0) if read.any() else None,
-                tare_reads_within_500g=int((np.abs(err) <= 500).sum()))
+                tare_reads_within_500g=int((np.abs(err) <= 500).sum()),
+                # strict-policy checks: no operator push and no NOK bottle may be filled
+                missed_pushes=int(((~ai_push) & pr_push).sum()),
+                nok_filled=int(((~ai_push) & df["classification"].astype(str).str.lower().eq("nok").values).sum()) if "classification" in df else None,
+                correct_fills=int(((~ai_push) & (~pr_push) & ~dangerous).sum()),
+                filled_with_tare_and_year=int(((~ai_push) & ai_tare.notna().values & pd.to_numeric(df.get("AI_year"), errors="coerce").notna().values).sum()) if "AI_year" in df else None)
 
 
 # ----------------------------------------------------------------------------

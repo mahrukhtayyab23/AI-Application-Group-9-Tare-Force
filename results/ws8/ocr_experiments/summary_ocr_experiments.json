@@ -1,0 +1,65 @@
+{
+ "notebook": "ws8_2_ocr_experiments",
+ "test_set": {
+  "crops": 64,
+  "bottles": 40,
+  "of_all_crops": 1258
+ },
+ "versions": {
+  "EasyOCR inv 1200 (current)": {
+   "tare_read": 15,
+   "tare_ok": 15,
+   "year_read": 13,
+   "year_ok": 13,
+   "n_crops": 64
+  },
+  "EasyOCR inv 2400 (2x upscale)": {
+   "tare_read": 6,
+   "tare_ok": 6,
+   "year_read": 11,
+   "year_ok": 10,
+   "n_crops": 64
+  },
+  "EasyOCR inv_sharp 1200": {
+   "tare_read": 12,
+   "tare_ok": 11,
+   "year_read": 13,
+   "year_ok": 13,
+   "n_crops": 64
+  },
+  "EasyOCR raw 1200": {
+   "tare_read": 11,
+   "tare_ok": 11,
+   "year_read": 14,
+   "year_ok": 12,
+   "n_crops": 64
+  },
+  "Tesseract 2x inv psm11 (device VM run)": {
+   "tare_read": 4,
+   "tare_ok": 3,
+   "year_read": 3,
+   "year_ok": 3,
+   "n_crops": 64
+  }
+ },
+ "more_frames": {
+  "3 crops per camera (current)": {
+   "crops": 183.0,
+   "tare_n_gt": 38.0,
+   "tare_n_read": 4.0,
+   "tare_correct_within_0.15kg_of_read": 1.0,
+   "year_n_gt": 29.0,
+   "year_n_read": 1.0,
+   "year_exact_of_read": 1.0
+  },
+  "10 crops per camera": {
+   "crops": 386.0,
+   "tare_n_gt": 38.0,
+   "tare_n_read": 3.0,
+   "tare_correct_within_0.15kg_of_read": 1.0,
+   "year_n_gt": 29.0,
+   "year_n_read": 1.0,
+   "year_exact_of_read": 1.0
+  }
+ }
+}

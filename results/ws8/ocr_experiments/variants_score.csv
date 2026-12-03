@@ -1,0 +1,6 @@
+,tare_read,tare_ok,year_read,year_ok,n_crops
+EasyOCR inv 1200 (current),15,15,13,13,64
+EasyOCR inv 2400 (2x upscale),6,6,11,10,64
+EasyOCR inv_sharp 1200,12,11,13,13,64
+EasyOCR raw 1200,11,11,14,12,64
+Tesseract 2x inv psm11 (device VM run),4,3,3,3,64

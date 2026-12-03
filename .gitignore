@@ -247,3 +247,4 @@ data/ws8_crops/
 data/ws8_full_crops/
 **/weights/last.pt
 *.cache
+data/ws8_crops_more/
