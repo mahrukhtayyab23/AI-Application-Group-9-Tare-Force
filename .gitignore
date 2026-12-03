@@ -223,3 +223,27 @@ data/videos*/
 data/log/
 data/ocr_frames_13_44/*.jpg
 .DS_Store
+# ---- GASS project: large inputs and regenerated files (not pushed) ----
+old/
+videos/
+videos_1/
+videos_2/
+datasets/*/images/
+datasets/gas_bottles/train/
+datasets/gas_bottles/valid/
+datasets/gas_bottles/test/
+datasets/gas_cylinder/train/
+datasets/gas_cylinder/valid/
+datasets/gas_cylinder/test/
+data/ai_applications_set_1/
+data/all_images/
+data/cvat_merged/
+data/cvat_split/
+data/frames_1/
+data/1*_cropped/
+data/ws5_classifier/
+data/ws6_crops/
+data/ws8_crops/
+data/ws8_full_crops/
+**/weights/last.pt
+*.cache

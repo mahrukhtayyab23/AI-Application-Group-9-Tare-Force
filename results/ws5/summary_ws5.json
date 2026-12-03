@@ -1,0 +1,51 @@
+{
+ "notebook": "ws5_2_classifier",
+ "model": "yolo11n-cls",
+ "sessions": [
+  "14_43",
+  "14_55",
+  "plant photos"
+ ],
+ "images": {
+  "nok": {
+   "train": 138,
+   "val": 44
+  },
+  "ok": {
+   "train": 746,
+   "val": 231
+  }
+ },
+ "groups_val": 93,
+ "nok_repeat_train": 5,
+ "epochs_run": 21,
+ "best_epoch": 1,
+ "threshold": 0.5,
+ "validation": {
+  "per_image": {
+   "n": 275,
+   "n_nok": 44,
+   "tp": 40,
+   "fp": 4,
+   "fn": 4,
+   "tn": 227,
+   "recall": 0.909,
+   "precision": 0.909,
+   "accuracy": 0.971,
+   "auroc": 0.9896694214876033
+  },
+  "per_group": {
+   "n": 93,
+   "n_nok": 16,
+   "tp": 14,
+   "fp": 0,
+   "fn": 2,
+   "tn": 77,
+   "recall": 0.875,
+   "precision": 1.0,
+   "accuracy": 0.978,
+   "auroc": 0.9967532467532467
+  }
+ },
+ "model_file": "models\\ok_nok_cls.pt"
+}

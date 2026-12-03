@@ -1,0 +1,113 @@
+{
+ "notebook": "ws6_1_bottle_ids",
+ "method": "order + colour alignment (no xlsx clock)",
+ "sessions": [
+  "14_43",
+  "14_55"
+ ],
+ "config": {
+  "stride": 3,
+  "conf": 0.25,
+  "imgsz": 960,
+  "min_span_px": 300,
+  "model": "best.pt"
+ },
+ "per_session": {
+  "14_43": {
+   "events_per_camera": {
+    "front": 123,
+    "back_left": 81,
+    "back_right": 132
+   },
+   "camera_offsets_to_front": {
+    "front": {
+     "offset_s": 0.0
+    },
+    "back_left": {
+     "offset_s": -0.05,
+     "peak": 52.4,
+     "median": 6.8,
+     "cyan_pairs": 14
+    },
+    "back_right": {
+     "offset_s": -1.6,
+     "peak": 77.4,
+     "median": 9.8,
+     "cyan_pairs": 21
+    }
+   },
+   "fused_bottles": 183,
+   "bottles_in_xlsx_video": 168,
+   "fused_seen_by_cameras": {
+    "1": 74,
+    "2": 65,
+    "3": 44
+   },
+   "spacing_s": 4.21,
+   "ids_assigned": 161,
+   "id_coverage": 0.958,
+   "extra_events": 22,
+   "colour_agreement_on_assigned": 1.0,
+   "cyan_in_xlsx": 35,
+   "cyan_matched_to_cyan": 35,
+   "heldout_check": {
+    "real": {
+     "hidden_colour_accuracy": 0.991,
+     "hidden_cyan_recall": 0.962
+    },
+    "shuffled_colours_baseline": {
+     "hidden_colour_accuracy": 0.623,
+     "hidden_cyan_recall": 0.242
+    }
+   }
+  },
+  "14_55": {
+   "events_per_camera": {
+    "front": 74,
+    "back_left": 91,
+    "back_right": 52
+   },
+   "camera_offsets_to_front": {
+    "front": {
+     "offset_s": 0.0
+    },
+    "back_left": {
+     "offset_s": -1.7,
+     "peak": 42.0,
+     "median": 4.8,
+     "cyan_pairs": 11
+    },
+    "back_right": {
+     "offset_s": 0.1,
+     "peak": 28.8,
+     "median": 4.0,
+     "cyan_pairs": 8
+    }
+   },
+   "fused_bottles": 119,
+   "bottles_in_xlsx_video": 112,
+   "fused_seen_by_cameras": {
+    "1": 45,
+    "2": 50,
+    "3": 24
+   },
+   "spacing_s": 3.54,
+   "ids_assigned": 107,
+   "id_coverage": 0.955,
+   "extra_events": 12,
+   "colour_agreement_on_assigned": 1.0,
+   "cyan_in_xlsx": 21,
+   "cyan_matched_to_cyan": 20,
+   "heldout_check": {
+    "real": {
+     "hidden_colour_accuracy": 0.965,
+     "hidden_cyan_recall": 0.875
+    },
+    "shuffled_colours_baseline": {
+     "hidden_colour_accuracy": 0.671,
+     "hidden_cyan_recall": 0.312
+    }
+   }
+  }
+ }
+}

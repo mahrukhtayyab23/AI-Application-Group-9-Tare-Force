@@ -1,0 +1,1641 @@
+session,Sequence,cam,frame_idx,crop_path,variant,raw,confs
+14_43,542441,front,228,data\ws6_crops\14_43_542441_front_0000228.jpg,clahe,"[""IM""]",[0.209]
+14_43,542441,front,228,data\ws6_crops\14_43_542441_front_0000228.jpg,inv,"[""I0N""]",[0.207]
+14_43,542441,front,243,data\ws6_crops\14_43_542441_front_0000243.jpg,clahe,[],[]
+14_43,542441,front,243,data\ws6_crops\14_43_542441_front_0000243.jpg,inv,[],[]
+14_43,542442,front,381,data\ws6_crops\14_43_542442_front_0000381.jpg,clahe,[],[]
+14_43,542442,front,381,data\ws6_crops\14_43_542442_front_0000381.jpg,inv,[],[]
+14_43,542442,front,393,data\ws6_crops\14_43_542442_front_0000393.jpg,clahe,[],[]
+14_43,542442,front,393,data\ws6_crops\14_43_542442_front_0000393.jpg,inv,[],[]
+14_43,542442,front,405,data\ws6_crops\14_43_542442_front_0000405.jpg,clahe,[],[]
+14_43,542442,front,405,data\ws6_crops\14_43_542442_front_0000405.jpg,inv,[],[]
+14_43,542443,front,477,data\ws6_crops\14_43_542443_front_0000477.jpg,clahe,[],[]
+14_43,542443,front,477,data\ws6_crops\14_43_542443_front_0000477.jpg,inv,[],[]
+14_43,542446,front,843,data\ws6_crops\14_43_542446_front_0000843.jpg,clahe,"[""2""]",[0.998]
+14_43,542446,front,843,data\ws6_crops\14_43_542446_front_0000843.jpg,inv,"[""2""]",[0.399]
+14_43,542446,front,858,data\ws6_crops\14_43_542446_front_0000858.jpg,clahe,[],[]
+14_43,542446,front,858,data\ws6_crops\14_43_542446_front_0000858.jpg,inv,[],[]
+14_43,542446,front,870,data\ws6_crops\14_43_542446_front_0000870.jpg,clahe,[],[]
+14_43,542446,front,870,data\ws6_crops\14_43_542446_front_0000870.jpg,inv,[],[]
+14_43,542449,front,1245,data\ws6_crops\14_43_542449_front_0001245.jpg,clahe,[],[]
+14_43,542449,front,1245,data\ws6_crops\14_43_542449_front_0001245.jpg,inv,[],[]
+14_43,542450,front,1332,data\ws6_crops\14_43_542450_front_0001332.jpg,clahe,[],[]
+14_43,542450,front,1332,data\ws6_crops\14_43_542450_front_0001332.jpg,inv,[],[]
+14_43,542450,front,1344,data\ws6_crops\14_43_542450_front_0001344.jpg,clahe,[],[]
+14_43,542450,front,1344,data\ws6_crops\14_43_542450_front_0001344.jpg,inv,[],[]
+14_43,542450,front,1356,data\ws6_crops\14_43_542450_front_0001356.jpg,clahe,[],[]
+14_43,542450,front,1356,data\ws6_crops\14_43_542450_front_0001356.jpg,inv,[],[]
+14_43,542453,front,1671,data\ws6_crops\14_43_542453_front_0001671.jpg,clahe,[],[]
+14_43,542453,front,1671,data\ws6_crops\14_43_542453_front_0001671.jpg,inv,[],[]
+14_43,542458,front,2217,data\ws6_crops\14_43_542458_front_0002217.jpg,clahe,[],[]
+14_43,542458,front,2217,data\ws6_crops\14_43_542458_front_0002217.jpg,inv,[],[]
+14_43,542458,front,2229,data\ws6_crops\14_43_542458_front_0002229.jpg,clahe,"[""VN"", ""7965""]","[0.994, 0.991]"
+14_43,542458,front,2229,data\ws6_crops\14_43_542458_front_0002229.jpg,inv,"[""VN"", ""7965""]","[0.961, 0.927]"
+14_43,542462,front,2535,data\ws6_crops\14_43_542462_front_0002535.jpg,clahe,[],[]
+14_43,542462,front,2535,data\ws6_crops\14_43_542462_front_0002535.jpg,inv,[],[]
+14_43,542462,front,2550,data\ws6_crops\14_43_542462_front_0002550.jpg,clahe,[],[]
+14_43,542462,front,2550,data\ws6_crops\14_43_542462_front_0002550.jpg,inv,[],[]
+14_43,542464,front,2748,data\ws6_crops\14_43_542464_front_0002748.jpg,clahe,"[""1ike""]",[0.206]
+14_43,542464,front,2748,data\ws6_crops\14_43_542464_front_0002748.jpg,inv,"[""0""]",[0.153]
+14_43,542464,front,2763,data\ws6_crops\14_43_542464_front_0002763.jpg,clahe,"[""ARAAN"", ""615\""""]","[0.311, 0.117]"
+14_43,542464,front,2763,data\ws6_crops\14_43_542464_front_0002763.jpg,inv,"[""L"", ""ADRAAN"", ""615\""""]","[0.005, 0.256, 0.719]"
+14_43,542464,front,2775,data\ws6_crops\14_43_542464_front_0002775.jpg,clahe,"[""'"", ""#oPaN"", ""815""]","[0.328, 0.018, 0.661]"
+14_43,542464,front,2775,data\ws6_crops\14_43_542464_front_0002775.jpg,inv,"[""00"", ""ADEN"", ""615""]","[0.344, 0.125, 0.974]"
+14_43,542466,front,2877,data\ws6_crops\14_43_542466_front_0002877.jpg,clahe,[],[]
+14_43,542466,front,2877,data\ws6_crops\14_43_542466_front_0002877.jpg,inv,[],[]
+14_43,542466,front,2895,data\ws6_crops\14_43_542466_front_0002895.jpg,clahe,[],[]
+14_43,542466,front,2895,data\ws6_crops\14_43_542466_front_0002895.jpg,inv,[],[]
+14_43,542466,front,2907,data\ws6_crops\14_43_542466_front_0002907.jpg,clahe,[],[]
+14_43,542466,front,2907,data\ws6_crops\14_43_542466_front_0002907.jpg,inv,[],[]
+14_43,542467,front,3039,data\ws6_crops\14_43_542467_front_0003039.jpg,clahe,[],[]
+14_43,542467,front,3039,data\ws6_crops\14_43_542467_front_0003039.jpg,inv,[],[]
+14_43,542467,front,3051,data\ws6_crops\14_43_542467_front_0003051.jpg,clahe,[],[]
+14_43,542467,front,3051,data\ws6_crops\14_43_542467_front_0003051.jpg,inv,[],[]
+14_43,542468,front,3126,data\ws6_crops\14_43_542468_front_0003126.jpg,clahe,[],[]
+14_43,542468,front,3126,data\ws6_crops\14_43_542468_front_0003126.jpg,inv,[],[]
+14_43,542468,front,3162,data\ws6_crops\14_43_542468_front_0003162.jpg,clahe,"[""215"", ""252"", ""Bu""]","[0.401, 0.191, 0.125]"
+14_43,542468,front,3162,data\ws6_crops\14_43_542468_front_0003162.jpg,inv,"[""\u20ac15"", ""25824"", ""8u:""]","[0.424, 0.18, 0.098]"
+14_43,542468,front,3174,data\ws6_crops\14_43_542468_front_0003174.jpg,clahe,[],[]
+14_43,542468,front,3174,data\ws6_crops\14_43_542468_front_0003174.jpg,inv,[],[]
+14_43,542471,front,3480,data\ws6_crops\14_43_542471_front_0003480.jpg,clahe,"[""21"", ""70.6"", ""0""]","[0.618, 0.44, 0.249]"
+14_43,542471,front,3480,data\ws6_crops\14_43_542471_front_0003480.jpg,inv,"[""Fl@"", ""XC"", ""{0 6"", ""pri""]","[0.049, 0.422, 0.357, 0.587]"
+14_43,542471,front,3501,data\ws6_crops\14_43_542471_front_0003501.jpg,clahe,"[""F8"", ""PRopkk"", ""Y-T UNTS""]","[0.168, 0.018, 0.135]"
+14_43,542471,front,3501,data\ws6_crops\14_43_542471_front_0003501.jpg,inv,"[""F8"", ""Ppopt"", ""yT UN19"", ""106""]","[0.256, 0.037, 0.246, 0.913]"
+14_43,542473,front,3621,data\ws6_crops\14_43_542473_front_0003621.jpg,clahe,[],[]
+14_43,542473,front,3621,data\ws6_crops\14_43_542473_front_0003621.jpg,inv,[],[]
+14_43,542473,front,3642,data\ws6_crops\14_43_542473_front_0003642.jpg,clahe,"[""c1061""]",[0.242]
+14_43,542473,front,3642,data\ws6_crops\14_43_542473_front_0003642.jpg,inv,"[""0i06a""]",[0.099]
+14_43,542475,front,3942,data\ws6_crops\14_43_542475_front_0003942.jpg,clahe,[],[]
+14_43,542475,front,3942,data\ws6_crops\14_43_542475_front_0003942.jpg,inv,[],[]
+14_43,542475,front,3960,data\ws6_crops\14_43_542475_front_0003960.jpg,clahe,[],[]
+14_43,542475,front,3960,data\ws6_crops\14_43_542475_front_0003960.jpg,inv,[],[]
+14_43,542476,front,4041,data\ws6_crops\14_43_542476_front_0004041.jpg,clahe,"[""115"", ""1"", ""KC 20"", ""11c65"", ""10.8""]","[0.331, 0.238, 0.448, 0.201, 1.0]"
+14_43,542476,front,4041,data\ws6_crops\14_43_542476_front_0004041.jpg,inv,"[""15"", ""2"", ""1"", ""Kc 20"", ""'1g65 _"", ""10.8""]","[0.888, 0.081, 0.393, 0.358, 0.269, 0.999]"
+14_43,542476,front,4056,data\ws6_crops\14_43_542476_front_0004056.jpg,clahe,"[""R"", ""A"", ""Grneao"", ""65T6e"", ""1965"", ""10""]","[0.014, 0.007, 0.027, 0.008, 0.998, 1.0]"
+14_43,542476,front,4056,data\ws6_crops\14_43_542476_front_0004056.jpg,inv,"[""C"", ""ernadeld"", ""C"", ""C"", ""1965"", ""10""]","[0.007, 0.079, 0.102, 0.323, 1.0, 1.0]"
+14_43,542477,front,4146,data\ws6_crops\14_43_542477_front_0004146.jpg,clahe,[],[]
+14_43,542477,front,4146,data\ws6_crops\14_43_542477_front_0004146.jpg,inv,"[""V""]",[0.056]
+14_43,542477,front,4164,data\ws6_crops\14_43_542477_front_0004164.jpg,clahe,[],[]
+14_43,542477,front,4164,data\ws6_crops\14_43_542477_front_0004164.jpg,inv,[],[]
+14_43,542478,front,4254,data\ws6_crops\14_43_542478_front_0004254.jpg,clahe,"[""'MAGM""]",[0.551]
+14_43,542478,front,4254,data\ws6_crops\14_43_542478_front_0004254.jpg,inv,"[""MaGH""]",[0.06]
+14_43,542478,front,4266,data\ws6_crops\14_43_542478_front_0004266.jpg,clahe,"[""6""]",[0.652]
+14_43,542478,front,4266,data\ws6_crops\14_43_542478_front_0004266.jpg,inv,"[""6""]",[0.375]
+14_43,542478,front,4281,data\ws6_crops\14_43_542478_front_0004281.jpg,clahe,[],[]
+14_43,542478,front,4281,data\ws6_crops\14_43_542478_front_0004281.jpg,inv,[],[]
+14_43,542479,front,4368,data\ws6_crops\14_43_542479_front_0004368.jpg,clahe,[],[]
+14_43,542479,front,4368,data\ws6_crops\14_43_542479_front_0004368.jpg,inv,[],[]
+14_43,542480,front,4452,data\ws6_crops\14_43_542480_front_0004452.jpg,clahe,[],[]
+14_43,542480,front,4452,data\ws6_crops\14_43_542480_front_0004452.jpg,inv,[],[]
+14_43,542480,front,4470,data\ws6_crops\14_43_542480_front_0004470.jpg,clahe,"[""0"", ""2""]","[0.638, 0.045]"
+14_43,542480,front,4470,data\ws6_crops\14_43_542480_front_0004470.jpg,inv,"[""3""]",[0.245]
+14_43,542480,front,4488,data\ws6_crops\14_43_542480_front_0004488.jpg,clahe,"[""Feceeln"", ""\u20ac15"", ""285.850""]","[0.0, 0.822, 0.032]"
+14_43,542480,front,4488,data\ws6_crops\14_43_542480_front_0004488.jpg,inv,"[""Kaaaln"", ""\u20ac15"", ""R87295?""]","[0.0, 0.871, 0.041]"
+14_43,542483,front,4641,data\ws6_crops\14_43_542483_front_0004641.jpg,clahe,[],[]
+14_43,542483,front,4641,data\ws6_crops\14_43_542483_front_0004641.jpg,inv,[],[]
+14_43,542483,front,4659,data\ws6_crops\14_43_542483_front_0004659.jpg,clahe,"[""""]",[0.0]
+14_43,542483,front,4659,data\ws6_crops\14_43_542483_front_0004659.jpg,inv,[],[]
+14_43,542483,front,4671,data\ws6_crops\14_43_542483_front_0004671.jpg,clahe,[],[]
+14_43,542483,front,4671,data\ws6_crops\14_43_542483_front_0004671.jpg,inv,[],[]
+14_43,542484,front,4794,data\ws6_crops\14_43_542484_front_0004794.jpg,clahe,[],[]
+14_43,542484,front,4794,data\ws6_crops\14_43_542484_front_0004794.jpg,inv,[],[]
+14_43,542484,front,4812,data\ws6_crops\14_43_542484_front_0004812.jpg,clahe,[],[]
+14_43,542484,front,4812,data\ws6_crops\14_43_542484_front_0004812.jpg,inv,[],[]
+14_43,542485,front,4899,data\ws6_crops\14_43_542485_front_0004899.jpg,clahe,[],[]
+14_43,542485,front,4899,data\ws6_crops\14_43_542485_front_0004899.jpg,inv,[],[]
+14_43,542485,front,4917,data\ws6_crops\14_43_542485_front_0004917.jpg,clahe,[],[]
+14_43,542485,front,4917,data\ws6_crops\14_43_542485_front_0004917.jpg,inv,"[""=""]",[0.713]
+14_43,542485,front,4932,data\ws6_crops\14_43_542485_front_0004932.jpg,clahe,[],[]
+14_43,542485,front,4932,data\ws6_crops\14_43_542485_front_0004932.jpg,inv,[],[]
+14_43,542486,front,5046,data\ws6_crops\14_43_542486_front_0005046.jpg,clahe,"[""TA""]",[0.958]
+14_43,542486,front,5046,data\ws6_crops\14_43_542486_front_0005046.jpg,inv,"[""TAF""]",[0.537]
+14_43,542487,front,5148,data\ws6_crops\14_43_542487_front_0005148.jpg,clahe,[],[]
+14_43,542487,front,5148,data\ws6_crops\14_43_542487_front_0005148.jpg,inv,[],[]
+14_43,542488,front,5250,data\ws6_crops\14_43_542488_front_0005250.jpg,clahe,[],[]
+14_43,542488,front,5250,data\ws6_crops\14_43_542488_front_0005250.jpg,inv,[],[]
+14_43,542488,front,5262,data\ws6_crops\14_43_542488_front_0005262.jpg,clahe,[],[]
+14_43,542488,front,5262,data\ws6_crops\14_43_542488_front_0005262.jpg,inv,[],[]
+14_43,542488,front,5277,data\ws6_crops\14_43_542488_front_0005277.jpg,clahe,[],[]
+14_43,542488,front,5277,data\ws6_crops\14_43_542488_front_0005277.jpg,inv,[],[]
+14_43,542489,front,5388,data\ws6_crops\14_43_542489_front_0005388.jpg,clahe,[],[]
+14_43,542489,front,5388,data\ws6_crops\14_43_542489_front_0005388.jpg,inv,[],[]
+14_43,542489,front,5400,data\ws6_crops\14_43_542489_front_0005400.jpg,clahe,[],[]
+14_43,542489,front,5400,data\ws6_crops\14_43_542489_front_0005400.jpg,inv,[],[]
+14_43,542490,front,5430,data\ws6_crops\14_43_542490_front_0005430.jpg,clahe,"[""PRi""]",[0.953]
+14_43,542490,front,5430,data\ws6_crops\14_43_542490_front_0005430.jpg,inv,"[""PRin""]",[0.488]
+14_43,542490,front,5469,data\ws6_crops\14_43_542490_front_0005469.jpg,clahe,[],[]
+14_43,542490,front,5469,data\ws6_crops\14_43_542490_front_0005469.jpg,inv,[],[]
+14_43,542490,front,5487,data\ws6_crops\14_43_542490_front_0005487.jpg,clahe,[],[]
+14_43,542490,front,5487,data\ws6_crops\14_43_542490_front_0005487.jpg,inv,[],[]
+14_43,542491,front,5565,data\ws6_crops\14_43_542491_front_0005565.jpg,clahe,"[""M""]",[0.046]
+14_43,542491,front,5565,data\ws6_crops\14_43_542491_front_0005565.jpg,inv,[],[]
+14_43,542491,front,5577,data\ws6_crops\14_43_542491_front_0005577.jpg,clahe,"[""3"", ""45bg"", ""202""]","[0.105, 0.034, 0.542]"
+14_43,542491,front,5577,data\ws6_crops\14_43_542491_front_0005577.jpg,inv,"[""0"", ""20p5""]","[0.11, 0.193]"
+14_43,542491,front,5589,data\ws6_crops\14_43_542491_front_0005589.jpg,clahe,"[""A2kg"", ""2025""]","[0.194, 0.47]"
+14_43,542491,front,5589,data\ws6_crops\14_43_542491_front_0005589.jpg,inv,"[""42 5E"", ""1"", ""2o""]","[0.014, 0.196, 0.371]"
+14_43,542492,front,5643,data\ws6_crops\14_43_542492_front_0005643.jpg,clahe,[],[]
+14_43,542492,front,5643,data\ws6_crops\14_43_542492_front_0005643.jpg,inv,[],[]
+14_43,542492,front,5655,data\ws6_crops\14_43_542492_front_0005655.jpg,clahe,"[""Ke"", ""125""]","[0.028, 0.601]"
+14_43,542492,front,5655,data\ws6_crops\14_43_542492_front_0005655.jpg,inv,"[""k"", ""125""]","[0.104, 0.519]"
+14_43,542492,front,5667,data\ws6_crops\14_43_542492_front_0005667.jpg,clahe,"[""125kg""]",[0.852]
+14_43,542492,front,5667,data\ws6_crops\14_43_542492_front_0005667.jpg,inv,"[""1g"", ""125""]","[0.35, 0.992]"
+14_43,542494,front,5868,data\ws6_crops\14_43_542494_front_0005868.jpg,clahe,[],[]
+14_43,542494,front,5868,data\ws6_crops\14_43_542494_front_0005868.jpg,inv,[],[]
+14_43,542494,front,5898,data\ws6_crops\14_43_542494_front_0005898.jpg,clahe,[],[]
+14_43,542494,front,5898,data\ws6_crops\14_43_542494_front_0005898.jpg,inv,[],[]
+14_43,542494,front,5913,data\ws6_crops\14_43_542494_front_0005913.jpg,clahe,[],[]
+14_43,542494,front,5913,data\ws6_crops\14_43_542494_front_0005913.jpg,inv,[],[]
+14_43,542495,front,5976,data\ws6_crops\14_43_542495_front_0005976.jpg,clahe,"[""PRopaiN"", ""615""]","[0.04, 0.625]"
+14_43,542495,front,5976,data\ws6_crops\14_43_542495_front_0005976.jpg,inv,"[""3"", ""PRoPan"", ""615""]","[0.208, 0.126, 0.726]"
+14_43,542495,front,5988,data\ws6_crops\14_43_542495_front_0005988.jpg,clahe,"[""Prop"", ""815""]","[0.382, 0.62]"
+14_43,542495,front,5988,data\ws6_crops\14_43_542495_front_0005988.jpg,inv,"[""PRO"", ""\u20ac15""]","[0.443, 0.367]"
+14_43,542495,front,6000,data\ws6_crops\14_43_542495_front_0006000.jpg,clahe,"[""815""]",[0.443]
+14_43,542495,front,6000,data\ws6_crops\14_43_542495_front_0006000.jpg,inv,"[""615""]",[0.541]
+14_43,542498,front,6303,data\ws6_crops\14_43_542498_front_0006303.jpg,clahe,"[""15"", ""Reorls""]","[0.995, 0.053]"
+14_43,542498,front,6303,data\ws6_crops\14_43_542498_front_0006303.jpg,inv,"[""45""]",[0.791]
+14_43,542500,front,6510,data\ws6_crops\14_43_542500_front_0006510.jpg,clahe,[],[]
+14_43,542500,front,6510,data\ws6_crops\14_43_542500_front_0006510.jpg,inv,"[""K.""]",[0.087]
+14_43,542500,front,6522,data\ws6_crops\14_43_542500_front_0006522.jpg,clahe,[],[]
+14_43,542500,front,6522,data\ws6_crops\14_43_542500_front_0006522.jpg,inv,"[""L""]",[0.439]
+14_43,542500,front,6534,data\ws6_crops\14_43_542500_front_0006534.jpg,clahe,[],[]
+14_43,542500,front,6534,data\ws6_crops\14_43_542500_front_0006534.jpg,inv,[],[]
+14_43,542501,front,6618,data\ws6_crops\14_43_542501_front_0006618.jpg,clahe,"[""Rroraln"", ""615"", ""4n""]","[0.122, 0.75, 0.006]"
+14_43,542501,front,6618,data\ws6_crops\14_43_542501_front_0006618.jpg,inv,"[""Rroradn"", ""\u20ac15"", ""F""]","[0.075, 0.528, 0.011]"
+14_43,542501,front,6633,data\ws6_crops\14_43_542501_front_0006633.jpg,clahe,"[""PRQp i"", ""\u20ac15"", ""2"", ""Wnn"", ""UNE"", ""UN"", ""196""]","[0.041, 0.838, 0.991, 0.007, 0.207, 0.82, 0.979]"
+14_43,542501,front,6633,data\ws6_crops\14_43_542501_front_0006633.jpg,inv,"[""Propath"", ""\u20ac15"", ""Un"", ""C"", ""ONE"", ""196""]","[0.102, 0.735, 0.976, 0.009, 0.095, 0.908]"
+14_43,542501,front,6651,data\ws6_crops\14_43_542501_front_0006651.jpg,clahe,"[""PrQpd"", ""05"", ""UN"", ""2"", ""Wl"", ""196""]","[0.035, 0.391, 0.781, 1.0, 0.453, 0.994]"
+14_43,542501,front,6651,data\ws6_crops\14_43_542501_front_0006651.jpg,inv,"[""PRQpar"", ""215"", ""UN"", ""W"", ""196""]","[0.097, 0.665, 0.931, 0.387, 0.999]"
+14_43,542503,front,6828,data\ws6_crops\14_43_542503_front_0006828.jpg,clahe,[],[]
+14_43,542503,front,6828,data\ws6_crops\14_43_542503_front_0006828.jpg,inv,[],[]
+14_43,542503,front,6840,data\ws6_crops\14_43_542503_front_0006840.jpg,clahe,[],[]
+14_43,542503,front,6840,data\ws6_crops\14_43_542503_front_0006840.jpg,inv,[],[]
+14_43,542503,front,6852,data\ws6_crops\14_43_542503_front_0006852.jpg,clahe,[],[]
+14_43,542503,front,6852,data\ws6_crops\14_43_542503_front_0006852.jpg,inv,[],[]
+14_43,542504,front,6927,data\ws6_crops\14_43_542504_front_0006927.jpg,clahe,[],[]
+14_43,542504,front,6927,data\ws6_crops\14_43_542504_front_0006927.jpg,inv,[],[]
+14_43,542504,front,6939,data\ws6_crops\14_43_542504_front_0006939.jpg,clahe,[],[]
+14_43,542504,front,6939,data\ws6_crops\14_43_542504_front_0006939.jpg,inv,[],[]
+14_43,542504,front,6966,data\ws6_crops\14_43_542504_front_0006966.jpg,clahe,[],[]
+14_43,542504,front,6966,data\ws6_crops\14_43_542504_front_0006966.jpg,inv,[],[]
+14_43,542505,front,7044,data\ws6_crops\14_43_542505_front_0007044.jpg,clahe,[],[]
+14_43,542505,front,7044,data\ws6_crops\14_43_542505_front_0007044.jpg,inv,[],[]
+14_43,542506,front,7140,data\ws6_crops\14_43_542506_front_0007140.jpg,clahe,[],[]
+14_43,542506,front,7140,data\ws6_crops\14_43_542506_front_0007140.jpg,inv,[],[]
+14_43,542506,front,7152,data\ws6_crops\14_43_542506_front_0007152.jpg,clahe,[],[]
+14_43,542506,front,7152,data\ws6_crops\14_43_542506_front_0007152.jpg,inv,[],[]
+14_43,542506,front,7173,data\ws6_crops\14_43_542506_front_0007173.jpg,clahe,[],[]
+14_43,542506,front,7173,data\ws6_crops\14_43_542506_front_0007173.jpg,inv,[],[]
+14_43,542507,front,7293,data\ws6_crops\14_43_542507_front_0007293.jpg,clahe,[],[]
+14_43,542507,front,7293,data\ws6_crops\14_43_542507_front_0007293.jpg,inv,[],[]
+14_43,542509,front,7503,data\ws6_crops\14_43_542509_front_0007503.jpg,clahe,[],[]
+14_43,542509,front,7503,data\ws6_crops\14_43_542509_front_0007503.jpg,inv,"[""73"", ""48""]","[0.299, 0.198]"
+14_43,542509,front,7515,data\ws6_crops\14_43_542509_front_0007515.jpg,clahe,"[""PISY""]",[0.791]
+14_43,542509,front,7515,data\ws6_crops\14_43_542509_front_0007515.jpg,inv,"[""PISY""]",[0.886]
+14_43,542511,front,7728,data\ws6_crops\14_43_542511_front_0007728.jpg,clahe,[],[]
+14_43,542511,front,7728,data\ws6_crops\14_43_542511_front_0007728.jpg,inv,[],[]
+14_43,542511,front,7749,data\ws6_crops\14_43_542511_front_0007749.jpg,clahe,[],[]
+14_43,542511,front,7749,data\ws6_crops\14_43_542511_front_0007749.jpg,inv,[],[]
+14_43,542511,front,7761,data\ws6_crops\14_43_542511_front_0007761.jpg,clahe,[],[]
+14_43,542511,front,7761,data\ws6_crops\14_43_542511_front_0007761.jpg,inv,[],[]
+14_43,542512,front,7788,data\ws6_crops\14_43_542512_front_0007788.jpg,clahe,"[""70a""]",[0.102]
+14_43,542512,front,7788,data\ws6_crops\14_43_542512_front_0007788.jpg,inv,"[""3""]",[0.282]
+14_43,542440,back_left,135,data\ws6_crops\14_43_542440_back_left_0000135.jpg,clahe,"[""07""]",[0.406]
+14_43,542440,back_left,135,data\ws6_crops\14_43_542440_back_left_0000135.jpg,inv,"[""07""]",[0.947]
+14_43,542440,back_left,147,data\ws6_crops\14_43_542440_back_left_0000147.jpg,clahe,"[""UN1965"", ""8"", ""Pigy-T""]","[0.87, 0.487, 0.354]"
+14_43,542440,back_left,147,data\ws6_crops\14_43_542440_back_left_0000147.jpg,inv,"[""UN1965"", ""236"", ""Pi5y-n""]","[0.901, 0.284, 0.152]"
+14_43,542440,back_left,159,data\ws6_crops\14_43_542440_back_left_0000159.jpg,clahe,"[""UN1965"", ""Pisy-n""]","[0.871, 0.503]"
+14_43,542440,back_left,159,data\ws6_crops\14_43_542440_back_left_0000159.jpg,inv,"[""UN1965"", ""Pisy-n""]","[0.922, 0.641]"
+14_43,542441,back_left,225,data\ws6_crops\14_43_542441_back_left_0000225.jpg,clahe,[],[]
+14_43,542441,back_left,225,data\ws6_crops\14_43_542441_back_left_0000225.jpg,inv,[],[]
+14_43,542441,back_left,237,data\ws6_crops\14_43_542441_back_left_0000237.jpg,clahe,[],[]
+14_43,542441,back_left,237,data\ws6_crops\14_43_542441_back_left_0000237.jpg,inv,[],[]
+14_43,542442,back_left,384,data\ws6_crops\14_43_542442_back_left_0000384.jpg,clahe,"[""2"", ""UN"", ""1965""]","[0.978, 0.485, 1.0]"
+14_43,542442,back_left,384,data\ws6_crops\14_43_542442_back_left_0000384.jpg,inv,"[""5"", ""Un"", ""1965""]","[0.456, 0.441, 1.0]"
+14_43,542442,back_left,396,data\ws6_crops\14_43_542442_back_left_0000396.jpg,clahe,"[""Un1965""]",[0.572]
+14_43,542442,back_left,396,data\ws6_crops\14_43_542442_back_left_0000396.jpg,inv,"[""73"", ""Un"", ""1965""]","[0.252, 0.685, 0.999]"
+14_43,542445,back_left,648,data\ws6_crops\14_43_542445_back_left_0000648.jpg,clahe,[],[]
+14_43,542445,back_left,648,data\ws6_crops\14_43_542445_back_left_0000648.jpg,inv,[],[]
+14_43,542449,back_left,1233,data\ws6_crops\14_43_542449_back_left_0001233.jpg,clahe,"[""Frne enu"", ""7"", ""CSD"", ""~Ty UN1965 !"", ""615"", ""3"", ""Pi5y""]","[0.0, 0.336, 0.007, 0.361, 0.716, 0.118, 0.605]"
+14_43,542449,back_left,1233,data\ws6_crops\14_43_542449_back_left_0001233.jpg,inv,"[""Snnadau"", ""~Ty UN1965 }"", ""815"", ""1"", ""P15Y""]","[0.0, 0.369, 0.204, 0.043, 0.18]"
+14_43,542449,back_left,1245,data\ws6_crops\14_43_542449_back_left_0001245.jpg,clahe,"[""AN"", ""p"", ""UN 1965"", ""AOPAL"", ""35"", ""8"", ""ISvT""]","[0.824, 0.263, 0.776, 0.568, 0.129, 0.951, 0.359]"
+14_43,542449,back_left,1245,data\ws6_crops\14_43_542449_back_left_0001245.jpg,inv,"[""UN1965"", ""RAOPAAN"", ""015"", ""8"", ""Pisy-t"", ""R""]","[0.982, 0.317, 0.697, 0.893, 0.294, 0.386]"
+14_43,542449,back_left,1263,data\ws6_crops\14_43_542449_back_left_0001263.jpg,clahe,[],[]
+14_43,542449,back_left,1263,data\ws6_crops\14_43_542449_back_left_0001263.jpg,inv,[],[]
+14_43,542451,back_left,1428,data\ws6_crops\14_43_542451_back_left_0001428.jpg,clahe,"[""5""]",[0.994]
+14_43,542451,back_left,1428,data\ws6_crops\14_43_542451_back_left_0001428.jpg,inv,"[""8""]",[0.21]
+14_43,542451,back_left,1443,data\ws6_crops\14_43_542451_back_left_0001443.jpg,clahe,[],[]
+14_43,542451,back_left,1443,data\ws6_crops\14_43_542451_back_left_0001443.jpg,inv,[],[]
+14_43,542452,back_left,1566,data\ws6_crops\14_43_542452_back_left_0001566.jpg,clahe,[],[]
+14_43,542452,back_left,1566,data\ws6_crops\14_43_542452_back_left_0001566.jpg,inv,[],[]
+14_43,542452,back_left,1581,data\ws6_crops\14_43_542452_back_left_0001581.jpg,clahe,"[""05""]",[0.927]
+14_43,542452,back_left,1581,data\ws6_crops\14_43_542452_back_left_0001581.jpg,inv,[],[]
+14_43,542456,back_left,1986,data\ws6_crops\14_43_542456_back_left_0001986.jpg,clahe,"[""Feeaoa"", ""\u20ac15"", ""258"", ""Orr""]","[0.002, 0.68, 0.261, 0.002]"
+14_43,542456,back_left,1986,data\ws6_crops\14_43_542456_back_left_0001986.jpg,inv,"[""FLA"", ""\u20ac15"", ""TGlo"", ""Cee""]","[0.122, 0.754, 0.043, 0.036]"
+14_43,542456,back_left,2001,data\ws6_crops\14_43_542456_back_left_0002001.jpg,clahe,"[""T"", ""TOPAAN"", ""015""]","[0.276, 0.068, 0.1]"
+14_43,542456,back_left,2001,data\ws6_crops\14_43_542456_back_left_0002001.jpg,inv,"[""FORAAN"", ""\u20ac15""]","[0.187, 0.833]"
+14_43,542456,back_left,2013,data\ws6_crops\14_43_542456_back_left_0002013.jpg,clahe,[],[]
+14_43,542456,back_left,2013,data\ws6_crops\14_43_542456_back_left_0002013.jpg,inv,[],[]
+14_43,542459,back_left,2295,data\ws6_crops\14_43_542459_back_left_0002295.jpg,clahe,"[""PROPL ."", ""7"", ""215"", ""O1L"", ""Wh"", ""12"", ""Jng""]","[0.116, 0.667, 0.966, 0.004, 0.081, 0.054, 0.017]"
+14_43,542459,back_left,2295,data\ws6_crops\14_43_542459_back_left_0002295.jpg,inv,"[""PRoPAE\"""", ""7"", ""La"", ""015\""""]","[0.029, 0.243, 0.002, 0.515]"
+14_43,542459,back_left,2307,data\ws6_crops\14_43_542459_back_left_0002307.jpg,clahe,"[""PROPR"", ""215"", ""O""]","[0.46, 0.439, 0.006]"
+14_43,542459,back_left,2307,data\ws6_crops\14_43_542459_back_left_0002307.jpg,inv,"[""PROPAA"", ""2157""]","[0.685, 0.328]"
+14_43,542459,back_left,2319,data\ws6_crops\14_43_542459_back_left_0002319.jpg,clahe,"[""05"", ""4"", ""1c6s""]","[0.141, 0.007, 0.198]"
+14_43,542459,back_left,2319,data\ws6_crops\14_43_542459_back_left_0002319.jpg,inv,"[""215"", ""1c6s"", ""(""]","[0.193, 0.064, 0.023]"
+14_43,542460,back_left,2364,data\ws6_crops\14_43_542460_back_left_0002364.jpg,clahe,[],[]
+14_43,542460,back_left,2364,data\ws6_crops\14_43_542460_back_left_0002364.jpg,inv,[],[]
+14_43,542461,back_left,2448,data\ws6_crops\14_43_542461_back_left_0002448.jpg,clahe,"[""5"", ""p"", ""2"", ""PROPALh"", ""Onea""]","[0.981, 0.034, 0.559, 0.174, 0.002]"
+14_43,542461,back_left,2448,data\ws6_crops\14_43_542461_back_left_0002448.jpg,inv,"[""3"", ""5"", ""~"", ""3"", ""PROPAAH"", ""Toa""]","[0.441, 0.993, 0.091, 0.78, 0.626, 0.005]"
+14_43,542461,back_left,2460,data\ws6_crops\14_43_542461_back_left_0002460.jpg,clahe,"[""ii"", ""U"", ""5"", ""20"", ""Proray"", ""PROPAAN"", ""15"", ""84o4l""]","[0.099, 0.209, 1.0, 0.053, 0.335, 0.453, 0.175, 0.009]"
+14_43,542461,back_left,2460,data\ws6_crops\14_43_542461_back_left_0002460.jpg,inv,"[""5"", ""{0"", ""Prorn"", ""PROPAAN"", ""15"", ""Aoml""]","[1.0, 0.076, 0.314, 0.725, 0.218, 0.031]"
+14_43,542462,back_left,2568,data\ws6_crops\14_43_542462_back_left_0002568.jpg,clahe,[],[]
+14_43,542462,back_left,2568,data\ws6_crops\14_43_542462_back_left_0002568.jpg,inv,[],[]
+14_43,542462,back_left,2580,data\ws6_crops\14_43_542462_back_left_0002580.jpg,clahe,"[""Veene""]",[0.001]
+14_43,542462,back_left,2580,data\ws6_crops\14_43_542462_back_left_0002580.jpg,inv,"[""Fre[""]",[0.01]
+14_43,542462,back_left,2592,data\ws6_crops\14_43_542462_back_left_0002592.jpg,clahe,[],[]
+14_43,542462,back_left,2592,data\ws6_crops\14_43_542462_back_left_0002592.jpg,inv,[],[]
+14_43,542465,back_left,2880,data\ws6_crops\14_43_542465_back_left_0002880.jpg,clahe,[],[]
+14_43,542465,back_left,2880,data\ws6_crops\14_43_542465_back_left_0002880.jpg,inv,[],[]
+14_43,542468,back_left,3141,data\ws6_crops\14_43_542468_back_left_0003141.jpg,clahe,"[""3""]",[0.976]
+14_43,542468,back_left,3141,data\ws6_crops\14_43_542468_back_left_0003141.jpg,inv,"[""5""]",[0.303]
+14_43,542468,back_left,3153,data\ws6_crops\14_43_542468_back_left_0003153.jpg,clahe,"[""PrORN""]",[0.095]
+14_43,542468,back_left,3153,data\ws6_crops\14_43_542468_back_left_0003153.jpg,inv,"[""ProrN""]",[0.133]
+14_43,542468,back_left,3165,data\ws6_crops\14_43_542468_back_left_0003165.jpg,clahe,[],[]
+14_43,542468,back_left,3165,data\ws6_crops\14_43_542468_back_left_0003165.jpg,inv,[],[]
+14_43,542476,back_left,4059,data\ws6_crops\14_43_542476_back_left_0004059.jpg,clahe,[],[]
+14_43,542476,back_left,4059,data\ws6_crops\14_43_542476_back_left_0004059.jpg,inv,"[""4""]",[0.363]
+14_43,542479,back_left,4368,data\ws6_crops\14_43_542479_back_left_0004368.jpg,clahe,"[""5""]",[0.197]
+14_43,542479,back_left,4368,data\ws6_crops\14_43_542479_back_left_0004368.jpg,inv,"[""2""]",[0.167]
+14_43,542479,back_left,4380,data\ws6_crops\14_43_542479_back_left_0004380.jpg,clahe,"[""BA""]",[0.016]
+14_43,542479,back_left,4380,data\ws6_crops\14_43_542479_back_left_0004380.jpg,inv,"[""RPA""]",[0.059]
+14_43,542439,back_right,57,data\ws6_crops\14_43_542439_back_right_0000057.jpg,clahe,[],[]
+14_43,542439,back_right,57,data\ws6_crops\14_43_542439_back_right_0000057.jpg,inv,[],[]
+14_43,542439,back_right,72,data\ws6_crops\14_43_542439_back_right_0000072.jpg,clahe,[],[]
+14_43,542439,back_right,72,data\ws6_crops\14_43_542439_back_right_0000072.jpg,inv,[],[]
+14_43,542439,back_right,84,data\ws6_crops\14_43_542439_back_right_0000084.jpg,clahe,[],[]
+14_43,542439,back_right,84,data\ws6_crops\14_43_542439_back_right_0000084.jpg,inv,[],[]
+14_43,542440,back_right,174,data\ws6_crops\14_43_542440_back_right_0000174.jpg,clahe,"[""S""]",[0.071]
+14_43,542440,back_right,174,data\ws6_crops\14_43_542440_back_right_0000174.jpg,inv,"[""0"", ""4""]","[0.174, 0.149]"
+14_43,542440,back_right,186,data\ws6_crops\14_43_542440_back_right_0000186.jpg,clahe,[],[]
+14_43,542440,back_right,186,data\ws6_crops\14_43_542440_back_right_0000186.jpg,inv,[],[]
+14_43,542440,back_right,198,data\ws6_crops\14_43_542440_back_right_0000198.jpg,clahe,[],[]
+14_43,542440,back_right,198,data\ws6_crops\14_43_542440_back_right_0000198.jpg,inv,[],[]
+14_43,542442,back_right,435,data\ws6_crops\14_43_542442_back_right_0000435.jpg,clahe,[],[]
+14_43,542442,back_right,435,data\ws6_crops\14_43_542442_back_right_0000435.jpg,inv,[],[]
+14_43,542443,back_right,501,data\ws6_crops\14_43_542443_back_right_0000501.jpg,clahe,[],[]
+14_43,542443,back_right,501,data\ws6_crops\14_43_542443_back_right_0000501.jpg,inv,[],[]
+14_43,542443,back_right,516,data\ws6_crops\14_43_542443_back_right_0000516.jpg,clahe,[],[]
+14_43,542443,back_right,516,data\ws6_crops\14_43_542443_back_right_0000516.jpg,inv,[],[]
+14_43,542444,back_right,564,data\ws6_crops\14_43_542444_back_right_0000564.jpg,clahe,"[""IJ""]",[0.02]
+14_43,542444,back_right,564,data\ws6_crops\14_43_542444_back_right_0000564.jpg,inv,"[""p""]",[0.025]
+14_43,542444,back_right,576,data\ws6_crops\14_43_542444_back_right_0000576.jpg,clahe,"[""PRIb""]",[0.093]
+14_43,542444,back_right,576,data\ws6_crops\14_43_542444_back_right_0000576.jpg,inv,"[""PRIE""]",[0.356]
+14_43,542444,back_right,594,data\ws6_crops\14_43_542444_back_right_0000594.jpg,clahe,[],[]
+14_43,542444,back_right,594,data\ws6_crops\14_43_542444_back_right_0000594.jpg,inv,[],[]
+14_43,542445,back_right,678,data\ws6_crops\14_43_542445_back_right_0000678.jpg,clahe,[],[]
+14_43,542445,back_right,678,data\ws6_crops\14_43_542445_back_right_0000678.jpg,inv,[],[]
+14_43,542445,back_right,702,data\ws6_crops\14_43_542445_back_right_0000702.jpg,clahe,[],[]
+14_43,542445,back_right,702,data\ws6_crops\14_43_542445_back_right_0000702.jpg,inv,[],[]
+14_43,542445,back_right,714,data\ws6_crops\14_43_542445_back_right_0000714.jpg,clahe,[],[]
+14_43,542445,back_right,714,data\ws6_crops\14_43_542445_back_right_0000714.jpg,inv,[],[]
+14_43,542446,back_right,879,data\ws6_crops\14_43_542446_back_right_0000879.jpg,clahe,[],[]
+14_43,542446,back_right,879,data\ws6_crops\14_43_542446_back_right_0000879.jpg,inv,[],[]
+14_43,542446,back_right,894,data\ws6_crops\14_43_542446_back_right_0000894.jpg,clahe,[],[]
+14_43,542446,back_right,894,data\ws6_crops\14_43_542446_back_right_0000894.jpg,inv,[],[]
+14_43,542447,back_right,1071,data\ws6_crops\14_43_542447_back_right_0001071.jpg,clahe,"[""("", ""PROPA""]","[0.212, 0.989]"
+14_43,542447,back_right,1071,data\ws6_crops\14_43_542447_back_right_0001071.jpg,inv,"[""{"", ""PROPA""]","[0.065, 0.967]"
+14_43,542447,back_right,1086,data\ws6_crops\14_43_542447_back_right_0001086.jpg,clahe,"[""0"", ""Glaar"", ""2"", ""PROPAEN"", ""815"", ""Dalcid"", ""Co7""]","[0.937, 0.071, 0.223, 0.566, 0.401, 0.016, 0.144]"
+14_43,542447,back_right,1086,data\ws6_crops\14_43_542447_back_right_0001086.jpg,inv,"[""Kd"", ""Pee"", ""9"", ""2"", ""PROPAAN"", ""015"", ""DAnecED"", ""Cor>""]","[0.002, 0.003, 0.766, 0.337, 0.927, 0.418, 0.027, 0.028]"
+14_43,542450,back_right,1374,data\ws6_crops\14_43_542450_back_right_0001374.jpg,clahe,[],[]
+14_43,542450,back_right,1374,data\ws6_crops\14_43_542450_back_right_0001374.jpg,inv,"[""J""]",[0.259]
+14_43,542450,back_right,1386,data\ws6_crops\14_43_542450_back_right_0001386.jpg,clahe,"[""C"", ""Jl""]","[0.159, 0.152]"
+14_43,542450,back_right,1386,data\ws6_crops\14_43_542450_back_right_0001386.jpg,inv,"[""9"", ""8""]","[0.685, 0.952]"
+14_43,542450,back_right,1401,data\ws6_crops\14_43_542450_back_right_0001401.jpg,clahe,[],[]
+14_43,542450,back_right,1401,data\ws6_crops\14_43_542450_back_right_0001401.jpg,inv,[],[]
+14_43,542452,back_right,1620,data\ws6_crops\14_43_542452_back_right_0001620.jpg,clahe,"[""8"", ""PR""]","[0.436, 0.973]"
+14_43,542452,back_right,1620,data\ws6_crops\14_43_542452_back_right_0001620.jpg,inv,"[""8"", ""PR""]","[0.695, 0.975]"
+14_43,542454,back_right,1818,data\ws6_crops\14_43_542454_back_right_0001818.jpg,clahe,"[""PROPAD""]",[0.527]
+14_43,542454,back_right,1818,data\ws6_crops\14_43_542454_back_right_0001818.jpg,inv,"[""PROPAN""]",[0.98]
+14_43,542454,back_right,1830,data\ws6_crops\14_43_542454_back_right_0001830.jpg,clahe,[],[]
+14_43,542454,back_right,1830,data\ws6_crops\14_43_542454_back_right_0001830.jpg,inv,[],[]
+14_43,542455,back_right,1938,data\ws6_crops\14_43_542455_back_right_0001938.jpg,clahe,[],[]
+14_43,542455,back_right,1938,data\ws6_crops\14_43_542455_back_right_0001938.jpg,inv,[],[]
+14_43,542456,back_right,2016,data\ws6_crops\14_43_542456_back_right_0002016.jpg,clahe,"[""8""]",[0.494]
+14_43,542456,back_right,2016,data\ws6_crops\14_43_542456_back_right_0002016.jpg,inv,"[""8""]",[0.35]
+14_43,542456,back_right,2028,data\ws6_crops\14_43_542456_back_right_0002028.jpg,clahe,"[""8"", ""F"", ""PRQPAAN"", ""2434"", ""{o"", ""E""]","[0.995, 0.099, 0.045, 0.129, 0.01, 0.068]"
+14_43,542456,back_right,2028,data\ws6_crops\14_43_542456_back_right_0002028.jpg,inv,"[""8"", ""PROPAAN"", ""8157"", ""een""]","[0.918, 0.342, 0.27, 0.024]"
+14_43,542456,back_right,2040,data\ws6_crops\14_43_542456_back_right_0002040.jpg,clahe,"[""Proradt"", ""A"", ""PRM0Z"", ""\u20ac15'"", ""EFCELS"", ""2"", ""1""]","[0.098, 0.01, 0.131, 0.364, 0.019, 0.818, 0.05]"
+14_43,542456,back_right,2040,data\ws6_crops\14_43_542456_back_right_0002040.jpg,inv,"[""PROPAAN"", ""PruM4OZ"", ""\u20ac15\"""", ""ACELD"", ""2"", ""{""]","[0.918, 0.033, 0.61, 0.098, 0.991, 0.067]"
+14_43,542457,back_right,2121,data\ws6_crops\14_43_542457_back_right_0002121.jpg,clahe,"[""2"", ""Esol"", ""S1"", ""Coslny""]","[0.952, 0.152, 0.253, 0.044]"
+14_43,542457,back_right,2121,data\ws6_crops\14_43_542457_back_right_0002121.jpg,inv,"[""R"", ""8"", ""BsoL"", ""Co6LNt""]","[0.048, 0.8, 0.046, 0.211]"
+14_43,542457,back_right,2133,data\ws6_crops\14_43_542457_back_right_0002133.jpg,clahe,"[""4""]",[0.11]
+14_43,542457,back_right,2133,data\ws6_crops\14_43_542457_back_right_0002133.jpg,inv,"[""{""]",[0.127]
+14_43,542458,back_right,2238,data\ws6_crops\14_43_542458_back_right_0002238.jpg,clahe,[],[]
+14_43,542458,back_right,2238,data\ws6_crops\14_43_542458_back_right_0002238.jpg,inv,[],[]
+14_43,542458,back_right,2250,data\ws6_crops\14_43_542458_back_right_0002250.jpg,clahe,"[""2"", ""OL""]","[0.963, 0.769]"
+14_43,542458,back_right,2250,data\ws6_crops\14_43_542458_back_right_0002250.jpg,inv,"[""DL"", ""2""]","[0.811, 0.994]"
+14_43,542459,back_right,2346,data\ws6_crops\14_43_542459_back_right_0002346.jpg,clahe,"[""6"", ""PRQPANY""]","[0.336, 0.239]"
+14_43,542459,back_right,2346,data\ws6_crops\14_43_542459_back_right_0002346.jpg,inv,"[""5"", ""PRQPAAY""]","[0.077, 0.549]"
+14_43,542460,back_right,2421,data\ws6_crops\14_43_542460_back_right_0002421.jpg,clahe,"[""9"", ""3""]","[0.779, 0.64]"
+14_43,542460,back_right,2421,data\ws6_crops\14_43_542460_back_right_0002421.jpg,inv,"[""9"", ""3""]","[0.843, 0.548]"
+14_43,542463,back_right,2688,data\ws6_crops\14_43_542463_back_right_0002688.jpg,clahe,"[""0""]",[0.835]
+14_43,542463,back_right,2688,data\ws6_crops\14_43_542463_back_right_0002688.jpg,inv,[],[]
+14_43,542464,back_right,2769,data\ws6_crops\14_43_542464_back_right_0002769.jpg,clahe,[],[]
+14_43,542464,back_right,2769,data\ws6_crops\14_43_542464_back_right_0002769.jpg,inv,[],[]
+14_43,542464,back_right,2781,data\ws6_crops\14_43_542464_back_right_0002781.jpg,clahe,[],[]
+14_43,542464,back_right,2781,data\ws6_crops\14_43_542464_back_right_0002781.jpg,inv,[],[]
+14_43,542464,back_right,2805,data\ws6_crops\14_43_542464_back_right_0002805.jpg,clahe,[],[]
+14_43,542464,back_right,2805,data\ws6_crops\14_43_542464_back_right_0002805.jpg,inv,[],[]
+14_43,542465,back_right,2901,data\ws6_crops\14_43_542465_back_right_0002901.jpg,clahe,[],[]
+14_43,542465,back_right,2901,data\ws6_crops\14_43_542465_back_right_0002901.jpg,inv,[],[]
+14_43,542465,back_right,2916,data\ws6_crops\14_43_542465_back_right_0002916.jpg,clahe,[],[]
+14_43,542465,back_right,2916,data\ws6_crops\14_43_542465_back_right_0002916.jpg,inv,"[""""]",[0.0]
+14_43,542465,back_right,2928,data\ws6_crops\14_43_542465_back_right_0002928.jpg,clahe,[],[]
+14_43,542465,back_right,2928,data\ws6_crops\14_43_542465_back_right_0002928.jpg,inv,[],[]
+14_43,542467,back_right,3078,data\ws6_crops\14_43_542467_back_right_0003078.jpg,clahe,[],[]
+14_43,542467,back_right,3078,data\ws6_crops\14_43_542467_back_right_0003078.jpg,inv,[],[]
+14_43,542467,back_right,3090,data\ws6_crops\14_43_542467_back_right_0003090.jpg,clahe,[],[]
+14_43,542467,back_right,3090,data\ws6_crops\14_43_542467_back_right_0003090.jpg,inv,[],[]
+14_43,542468,back_right,3177,data\ws6_crops\14_43_542468_back_right_0003177.jpg,clahe,[],[]
+14_43,542468,back_right,3177,data\ws6_crops\14_43_542468_back_right_0003177.jpg,inv,[],[]
+14_43,542468,back_right,3192,data\ws6_crops\14_43_542468_back_right_0003192.jpg,clahe,[],[]
+14_43,542468,back_right,3192,data\ws6_crops\14_43_542468_back_right_0003192.jpg,inv,[],[]
+14_43,542468,back_right,3213,data\ws6_crops\14_43_542468_back_right_0003213.jpg,clahe,[],[]
+14_43,542468,back_right,3213,data\ws6_crops\14_43_542468_back_right_0003213.jpg,inv,[],[]
+14_43,542469,back_right,3339,data\ws6_crops\14_43_542469_back_right_0003339.jpg,clahe,"[""JiNo""]",[0.028]
+14_43,542469,back_right,3339,data\ws6_crops\14_43_542469_back_right_0003339.jpg,inv,"[""pNn""]",[0.09]
+14_43,542469,back_right,3351,data\ws6_crops\14_43_542469_back_right_0003351.jpg,clahe,"[""5"", ""BSo"", ""S961NY""]","[0.793, 0.061, 0.501]"
+14_43,542469,back_right,3351,data\ws6_crops\14_43_542469_back_right_0003351.jpg,inv,"[""8"", ""Bs0"", ""S961NY""]","[0.191, 0.152, 0.324]"
+14_43,542470,back_right,3423,data\ws6_crops\14_43_542470_back_right_0003423.jpg,clahe,[],[]
+14_43,542470,back_right,3423,data\ws6_crops\14_43_542470_back_right_0003423.jpg,inv,[],[]
+14_43,542470,back_right,3435,data\ws6_crops\14_43_542470_back_right_0003435.jpg,clahe,"[""Iu5k4""]",[0.033]
+14_43,542470,back_right,3435,data\ws6_crops\14_43_542470_back_right_0003435.jpg,inv,"[""nsk""]",[0.06]
+14_43,542470,back_right,3447,data\ws6_crops\14_43_542470_back_right_0003447.jpg,clahe,"[""5"", ""4"", ""Prorar"", ""0""]","[0.305, 0.94, 0.139, 0.561]"
+14_43,542470,back_right,3447,data\ws6_crops\14_43_542470_back_right_0003447.jpg,inv,"[""5"", ""M"", ""ProPan"", ""0""]","[0.547, 0.427, 0.078, 0.089]"
+14_43,542471,back_right,3495,data\ws6_crops\14_43_542471_back_right_0003495.jpg,clahe,"[""VIMAG""]",[0.694]
+14_43,542471,back_right,3495,data\ws6_crops\14_43_542471_back_right_0003495.jpg,inv,"[""VMAG""]",[0.67]
+14_43,542471,back_right,3507,data\ws6_crops\14_43_542471_back_right_0003507.jpg,clahe,"[""~"", ""MAGAZ""]","[0.995, 0.797]"
+14_43,542471,back_right,3507,data\ws6_crops\14_43_542471_back_right_0003507.jpg,inv,"[""~"", ""VAGAZ""]","[0.998, 0.745]"
+14_43,542471,back_right,3525,data\ws6_crops\14_43_542471_back_right_0003525.jpg,clahe,"[""6""]",[0.045]
+14_43,542471,back_right,3525,data\ws6_crops\14_43_542471_back_right_0003525.jpg,inv,"[""0""]",[0.064]
+14_43,542472,back_right,3618,data\ws6_crops\14_43_542472_back_right_0003618.jpg,clahe,[],[]
+14_43,542472,back_right,3618,data\ws6_crops\14_43_542472_back_right_0003618.jpg,inv,[],[]
+14_43,542472,back_right,3633,data\ws6_crops\14_43_542472_back_right_0003633.jpg,clahe,[],[]
+14_43,542472,back_right,3633,data\ws6_crops\14_43_542472_back_right_0003633.jpg,inv,[],[]
+14_43,542472,back_right,3651,data\ws6_crops\14_43_542472_back_right_0003651.jpg,clahe,[],[]
+14_43,542472,back_right,3651,data\ws6_crops\14_43_542472_back_right_0003651.jpg,inv,[],[]
+14_43,542474,back_right,3873,data\ws6_crops\14_43_542474_back_right_0003873.jpg,clahe,[],[]
+14_43,542474,back_right,3873,data\ws6_crops\14_43_542474_back_right_0003873.jpg,inv,[],[]
+14_43,542474,back_right,3891,data\ws6_crops\14_43_542474_back_right_0003891.jpg,clahe,[],[]
+14_43,542474,back_right,3891,data\ws6_crops\14_43_542474_back_right_0003891.jpg,inv,[],[]
+14_43,542476,back_right,4074,data\ws6_crops\14_43_542476_back_right_0004074.jpg,clahe,[],[]
+14_43,542476,back_right,4074,data\ws6_crops\14_43_542476_back_right_0004074.jpg,inv,[],[]
+14_43,542476,back_right,4089,data\ws6_crops\14_43_542476_back_right_0004089.jpg,clahe,[],[]
+14_43,542476,back_right,4089,data\ws6_crops\14_43_542476_back_right_0004089.jpg,inv,[],[]
+14_43,542476,back_right,4107,data\ws6_crops\14_43_542476_back_right_0004107.jpg,clahe,[],[]
+14_43,542476,back_right,4107,data\ws6_crops\14_43_542476_back_right_0004107.jpg,inv,[],[]
+14_43,542479,back_right,4422,data\ws6_crops\14_43_542479_back_right_0004422.jpg,clahe,[],[]
+14_43,542479,back_right,4422,data\ws6_crops\14_43_542479_back_right_0004422.jpg,inv,[],[]
+14_43,542479,back_right,4440,data\ws6_crops\14_43_542479_back_right_0004440.jpg,clahe,"[""83"", ""Roax""]","[0.779, 0.047]"
+14_43,542479,back_right,4440,data\ws6_crops\14_43_542479_back_right_0004440.jpg,inv,"[""83"", ""ROrl""]","[0.795, 0.054]"
+14_55,4,front,348,data\ws6_crops\14_55_000004_front_0000348.jpg,clahe,[],[]
+14_55,4,front,348,data\ws6_crops\14_55_000004_front_0000348.jpg,inv,[],[]
+14_55,4,front,366,data\ws6_crops\14_55_000004_front_0000366.jpg,clahe,"[""3iec"", ""UNiS6 >"", ""~Sre"", ""215"", ""YTT""]","[0.044, 0.149, 0.024, 0.343, 0.292]"
+14_55,4,front,366,data\ws6_crops\14_55_000004_front_0000366.jpg,inv,"[""85"", ""UNSIOD"", ""Drerlss"", ""615"", ""GyMT""]","[0.174, 0.038, 0.004, 0.301, 0.124]"
+14_55,4,front,378,data\ws6_crops\14_55_000004_front_0000378.jpg,clahe,"[""Re"", ""015"", ""Sy-TT""]","[0.051, 0.514, 0.093]"
+14_55,4,front,378,data\ws6_crops\14_55_000004_front_0000378.jpg,inv,"[""ORc"", ""015"", ""Dy n""]","[0.009, 0.68, 0.057]"
+14_55,5,front,471,data\ws6_crops\14_55_000005_front_0000471.jpg,clahe,[],[]
+14_55,5,front,471,data\ws6_crops\14_55_000005_front_0000471.jpg,inv,[],[]
+14_55,5,front,486,data\ws6_crops\14_55_000005_front_0000486.jpg,clahe,[],[]
+14_55,5,front,486,data\ws6_crops\14_55_000005_front_0000486.jpg,inv,[],[]
+14_55,8,front,783,data\ws6_crops\14_55_000008_front_0000783.jpg,clahe,"[""PEoRE""]",[0.054]
+14_55,8,front,783,data\ws6_crops\14_55_000008_front_0000783.jpg,inv,"[""PrORAer""]",[0.022]
+14_55,8,front,795,data\ws6_crops\14_55_000008_front_0000795.jpg,clahe,"[""Rar""]",[0.128]
+14_55,8,front,795,data\ws6_crops\14_55_000008_front_0000795.jpg,inv,"[""Rarc""]",[0.129]
+14_55,9,front,897,data\ws6_crops\14_55_000009_front_0000897.jpg,clahe,[],[]
+14_55,9,front,897,data\ws6_crops\14_55_000009_front_0000897.jpg,inv,[],[]
+14_55,9,front,915,data\ws6_crops\14_55_000009_front_0000915.jpg,clahe,[],[]
+14_55,9,front,915,data\ws6_crops\14_55_000009_front_0000915.jpg,inv,[],[]
+14_55,11,front,1095,data\ws6_crops\14_55_000011_front_0001095.jpg,clahe,"[""Drir""]",[0.31]
+14_55,11,front,1095,data\ws6_crops\14_55_000011_front_0001095.jpg,inv,"[""DrII""]",[0.666]
+14_55,11,front,1113,data\ws6_crops\14_55_000011_front_0001113.jpg,clahe,"[""UI"", ""Igag"", ""2039"", ""P1SY""]","[0.269, 0.139, 1.0, 0.796]"
+14_55,11,front,1113,data\ws6_crops\14_55_000011_front_0001113.jpg,inv,"[""7"", ""UI"", ""Igkg"", ""2039"", ""PSY""]","[0.151, 0.278, 0.173, 0.577, 0.454]"
+14_55,11,front,1125,data\ws6_crops\14_55_000011_front_0001125.jpg,clahe,[],[]
+14_55,11,front,1125,data\ws6_crops\14_55_000011_front_0001125.jpg,inv,[],[]
+14_55,13,front,1311,data\ws6_crops\14_55_000013_front_0001311.jpg,clahe,[],[]
+14_55,13,front,1311,data\ws6_crops\14_55_000013_front_0001311.jpg,inv,[],[]
+14_55,13,front,1323,data\ws6_crops\14_55_000013_front_0001323.jpg,clahe,[],[]
+14_55,13,front,1323,data\ws6_crops\14_55_000013_front_0001323.jpg,inv,[],[]
+14_55,14,front,1437,data\ws6_crops\14_55_000014_front_0001437.jpg,clahe,"["";"", ""PRO""]","[0.053, 0.279]"
+14_55,14,front,1437,data\ws6_crops\14_55_000014_front_0001437.jpg,inv,"[""5"", ""p5S""]","[0.312, 0.213]"
+14_55,14,front,1449,data\ws6_crops\14_55_000014_front_0001449.jpg,clahe,"[""7"", ""Prc6ls""]","[0.843, 0.033]"
+14_55,14,front,1449,data\ws6_crops\14_55_000014_front_0001449.jpg,inv,"[""7"", ""Ppo62""]","[0.606, 0.008]"
+14_55,15,front,1524,data\ws6_crops\14_55_000015_front_0001524.jpg,clahe,"[""2k"", ""3e""]","[0.88, 0.197]"
+14_55,15,front,1524,data\ws6_crops\14_55_000015_front_0001524.jpg,inv,"[""K6"", ""12"", ""kg""]","[0.101, 0.769, 0.328]"
+14_55,15,front,1539,data\ws6_crops\14_55_000015_front_0001539.jpg,clahe,"[""2""]",[0.147]
+14_55,15,front,1539,data\ws6_crops\14_55_000015_front_0001539.jpg,inv,"[""2""]",[0.98]
+14_55,16,front,1644,data\ws6_crops\14_55_000016_front_0001644.jpg,clahe,[],[]
+14_55,16,front,1644,data\ws6_crops\14_55_000016_front_0001644.jpg,inv,[],[]
+14_55,16,front,1656,data\ws6_crops\14_55_000016_front_0001656.jpg,clahe,[],[]
+14_55,16,front,1656,data\ws6_crops\14_55_000016_front_0001656.jpg,inv,[],[]
+14_55,17,front,1710,data\ws6_crops\14_55_000017_front_0001710.jpg,clahe,"[""AL4!""]",[0.037]
+14_55,17,front,1710,data\ws6_crops\14_55_000017_front_0001710.jpg,inv,"[""AZag""]",[0.077]
+14_55,17,front,1728,data\ws6_crops\14_55_000017_front_0001728.jpg,clahe,"[""I25ke""]",[0.215]
+14_55,17,front,1728,data\ws6_crops\14_55_000017_front_0001728.jpg,inv,"[""125ke=""]",[0.293]
+14_55,17,front,1743,data\ws6_crops\14_55_000017_front_0001743.jpg,clahe,"[""4"", ""125k:""]","[0.07, 0.124]"
+14_55,17,front,1743,data\ws6_crops\14_55_000017_front_0001743.jpg,inv,"[""425k""]",[0.211]
+14_55,18,front,1869,data\ws6_crops\14_55_000018_front_0001869.jpg,clahe,[],[]
+14_55,18,front,1869,data\ws6_crops\14_55_000018_front_0001869.jpg,inv,[],[]
+14_55,18,front,1881,data\ws6_crops\14_55_000018_front_0001881.jpg,clahe,"[""0""]",[0.195]
+14_55,18,front,1881,data\ws6_crops\14_55_000018_front_0001881.jpg,inv,"[""^""]",[0.156]
+14_55,19,front,1968,data\ws6_crops\14_55_000019_front_0001968.jpg,clahe,"[""KG-?"", ""10.7""]","[0.577, 1.0]"
+14_55,19,front,1968,data\ws6_crops\14_55_000019_front_0001968.jpg,inv,"[""KG 2"", ""10.7""]","[0.115, 0.973]"
+14_55,19,front,1980,data\ws6_crops\14_55_000019_front_0001980.jpg,clahe,"[""3o"", ""1("", ""4""]","[0.014, 0.218, 0.251]"
+14_55,19,front,1980,data\ws6_crops\14_55_000019_front_0001980.jpg,inv,"[""Lo"", ""1C"", ""4""]","[0.089, 0.199, 0.196]"
+14_55,19,front,1995,data\ws6_crops\14_55_000019_front_0001995.jpg,clahe,"[""7""]",[0.968]
+14_55,19,front,1995,data\ws6_crops\14_55_000019_front_0001995.jpg,inv,"[""7""]",[0.371]
+14_55,21,front,2169,data\ws6_crops\14_55_000021_front_0002169.jpg,clahe,[],[]
+14_55,21,front,2169,data\ws6_crops\14_55_000021_front_0002169.jpg,inv,"[""I"", ""P5y""]","[0.029, 0.207]"
+14_55,21,front,2190,data\ws6_crops\14_55_000021_front_0002190.jpg,clahe,"[""U"", ""KC"", ""8"", ""1965"", ""AUUNT85""]","[0.998, 0.404, 0.345, 0.812, 0.104]"
+14_55,21,front,2190,data\ws6_crops\14_55_000021_front_0002190.jpg,inv,"[""U"", ""KC:"", ""1965"", ""75r UNT85""]","[1.0, 0.139, 0.777, 0.068]"
+14_55,21,front,2208,data\ws6_crops\14_55_000021_front_0002208.jpg,clahe,[],[]
+14_55,21,front,2208,data\ws6_crops\14_55_000021_front_0002208.jpg,inv,[],[]
+14_55,22,front,2292,data\ws6_crops\14_55_000022_front_0002292.jpg,clahe,[],[]
+14_55,22,front,2292,data\ws6_crops\14_55_000022_front_0002292.jpg,inv,[],[]
+14_55,22,front,2304,data\ws6_crops\14_55_000022_front_0002304.jpg,clahe,[],[]
+14_55,22,front,2304,data\ws6_crops\14_55_000022_front_0002304.jpg,inv,"[""FrC""]",[0.021]
+14_55,22,front,2316,data\ws6_crops\14_55_000022_front_0002316.jpg,clahe,[],[]
+14_55,22,front,2316,data\ws6_crops\14_55_000022_front_0002316.jpg,inv,[],[]
+14_55,23,front,2394,data\ws6_crops\14_55_000023_front_0002394.jpg,clahe,[],[]
+14_55,23,front,2394,data\ws6_crops\14_55_000023_front_0002394.jpg,inv,[],[]
+14_55,23,front,2406,data\ws6_crops\14_55_000023_front_0002406.jpg,clahe,[],[]
+14_55,23,front,2406,data\ws6_crops\14_55_000023_front_0002406.jpg,inv,[],[]
+14_55,25,front,2538,data\ws6_crops\14_55_000025_front_0002538.jpg,clahe,"[""4"", ""KG-20"", ""10.6""]","[0.302, 0.539, 0.924]"
+14_55,25,front,2538,data\ws6_crops\14_55_000025_front_0002538.jpg,inv,"[""KG-20"", ""10.6""]","[0.984, 0.899]"
+14_55,25,front,2550,data\ws6_crops\14_55_000025_front_0002550.jpg,clahe,"[""K"", ""Un1966"", ""10.6""]","[0.583, 0.199, 0.996]"
+14_55,25,front,2550,data\ws6_crops\14_55_000025_front_0002550.jpg,inv,"[""Uw"", ""K"", ""1966"", ""10.6""]","[0.354, 0.887, 0.591, 0.922]"
+14_55,25,front,2568,data\ws6_crops\14_55_000025_front_0002568.jpg,clahe,"[""2"", ""2"", ""965"", ""6""]","[0.983, 0.952, 0.987, 0.178]"
+14_55,25,front,2568,data\ws6_crops\14_55_000025_front_0002568.jpg,inv,"[""5"", ""UN"", ""965"", ""I""]","[0.052, 0.989, 0.765, 0.079]"
+14_55,26,front,2607,data\ws6_crops\14_55_000026_front_0002607.jpg,clahe,"[""KG-203"", ""10.8""]","[0.83, 0.988]"
+14_55,26,front,2607,data\ws6_crops\14_55_000026_front_0002607.jpg,inv,"[""KG-203"", ""10.8""]","[0.995, 0.96]"
+14_55,26,front,2619,data\ws6_crops\14_55_000026_front_0002619.jpg,clahe,"[""10.8"", ""KC""]","[0.94, 0.769]"
+14_55,26,front,2619,data\ws6_crops\14_55_000026_front_0002619.jpg,inv,"[""10.8"", ""Kq""]","[0.751, 0.567]"
+14_55,28,front,2742,data\ws6_crops\14_55_000028_front_0002742.jpg,clahe,"[""7 Piey"", ""1955""]","[0.209, 0.196]"
+14_55,28,front,2742,data\ws6_crops\14_55_000028_front_0002742.jpg,inv,"[""07PlsviN"", ""1955""]","[0.011, 0.535]"
+14_55,28,front,2754,data\ws6_crops\14_55_000028_front_0002754.jpg,clahe,"[""3"", ""935""]","[0.966, 0.575]"
+14_55,28,front,2754,data\ws6_crops\14_55_000028_front_0002754.jpg,inv,"[""5"", ""1P"", ""4e35""]","[0.155, 0.048, 0.026]"
+14_55,28,front,2775,data\ws6_crops\14_55_000028_front_0002775.jpg,clahe,[],[]
+14_55,28,front,2775,data\ws6_crops\14_55_000028_front_0002775.jpg,inv,[],[]
+14_55,29,front,2805,data\ws6_crops\14_55_000029_front_0002805.jpg,clahe,[],[]
+14_55,29,front,2805,data\ws6_crops\14_55_000029_front_0002805.jpg,inv,[],[]
+14_55,30,front,2877,data\ws6_crops\14_55_000030_front_0002877.jpg,clahe,"[""15""]",[0.913]
+14_55,30,front,2877,data\ws6_crops\14_55_000030_front_0002877.jpg,inv,"[""U1S""]",[0.674]
+14_55,30,front,2889,data\ws6_crops\14_55_000030_front_0002889.jpg,clahe,"[""0""]",[0.268]
+14_55,30,front,2889,data\ws6_crops\14_55_000030_front_0002889.jpg,inv,"[""U"", ""Px""]","[0.18, 0.187]"
+14_55,32,front,3003,data\ws6_crops\14_55_000032_front_0003003.jpg,clahe,[],[]
+14_55,32,front,3003,data\ws6_crops\14_55_000032_front_0003003.jpg,inv,[],[]
+14_55,33,front,3063,data\ws6_crops\14_55_000033_front_0003063.jpg,clahe,"[""Bay"", ""1965""]","[0.008, 0.319]"
+14_55,33,front,3063,data\ws6_crops\14_55_000033_front_0003063.jpg,inv,"[""LM1983""]",[0.271]
+14_55,33,front,3075,data\ws6_crops\14_55_000033_front_0003075.jpg,clahe,"[""305""]",[0.076]
+14_55,33,front,3075,data\ws6_crops\14_55_000033_front_0003075.jpg,inv,"[""05""]",[0.34]
+14_55,34,front,3135,data\ws6_crops\14_55_000034_front_0003135.jpg,clahe,[],[]
+14_55,34,front,3135,data\ws6_crops\14_55_000034_front_0003135.jpg,inv,[],[]
+14_55,34,front,3153,data\ws6_crops\14_55_000034_front_0003153.jpg,clahe,[],[]
+14_55,34,front,3153,data\ws6_crops\14_55_000034_front_0003153.jpg,inv,[],[]
+14_55,34,front,3165,data\ws6_crops\14_55_000034_front_0003165.jpg,clahe,[],[]
+14_55,34,front,3165,data\ws6_crops\14_55_000034_front_0003165.jpg,inv,[],[]
+14_55,36,front,3336,data\ws6_crops\14_55_000036_front_0003336.jpg,clahe,[],[]
+14_55,36,front,3336,data\ws6_crops\14_55_000036_front_0003336.jpg,inv,[],[]
+14_55,36,front,3348,data\ws6_crops\14_55_000036_front_0003348.jpg,clahe,[],[]
+14_55,36,front,3348,data\ws6_crops\14_55_000036_front_0003348.jpg,inv,[],[]
+14_55,37,front,3438,data\ws6_crops\14_55_000037_front_0003438.jpg,clahe,[],[]
+14_55,37,front,3438,data\ws6_crops\14_55_000037_front_0003438.jpg,inv,[],[]
+14_55,37,front,3453,data\ws6_crops\14_55_000037_front_0003453.jpg,clahe,[],[]
+14_55,37,front,3453,data\ws6_crops\14_55_000037_front_0003453.jpg,inv,[],[]
+14_55,37,front,3465,data\ws6_crops\14_55_000037_front_0003465.jpg,clahe,"[""125"", ""ke""]","[0.413, 0.94]"
+14_55,37,front,3465,data\ws6_crops\14_55_000037_front_0003465.jpg,inv,"[""ko"", ""125""]","[0.174, 0.255]"
+14_55,39,front,3600,data\ws6_crops\14_55_000039_front_0003600.jpg,clahe,[],[]
+14_55,39,front,3600,data\ws6_crops\14_55_000039_front_0003600.jpg,inv,[],[]
+14_55,39,front,3612,data\ws6_crops\14_55_000039_front_0003612.jpg,clahe,[],[]
+14_55,39,front,3612,data\ws6_crops\14_55_000039_front_0003612.jpg,inv,[],[]
+14_55,40,front,3717,data\ws6_crops\14_55_000040_front_0003717.jpg,clahe,[],[]
+14_55,40,front,3717,data\ws6_crops\14_55_000040_front_0003717.jpg,inv,[],[]
+14_55,40,front,3729,data\ws6_crops\14_55_000040_front_0003729.jpg,clahe,[],[]
+14_55,40,front,3729,data\ws6_crops\14_55_000040_front_0003729.jpg,inv,[],[]
+14_55,1,back_left,69,data\ws6_crops\14_55_000001_back_left_0000069.jpg,clahe,[],[]
+14_55,1,back_left,69,data\ws6_crops\14_55_000001_back_left_0000069.jpg,inv,[],[]
+14_55,1,back_left,81,data\ws6_crops\14_55_000001_back_left_0000081.jpg,clahe,[],[]
+14_55,1,back_left,81,data\ws6_crops\14_55_000001_back_left_0000081.jpg,inv,[],[]
+14_55,1,back_left,96,data\ws6_crops\14_55_000001_back_left_0000096.jpg,clahe,[],[]
+14_55,1,back_left,96,data\ws6_crops\14_55_000001_back_left_0000096.jpg,inv,[],[]
+14_55,2,back_left,165,data\ws6_crops\14_55_000002_back_left_0000165.jpg,clahe,[],[]
+14_55,2,back_left,165,data\ws6_crops\14_55_000002_back_left_0000165.jpg,inv,[],[]
+14_55,3,back_left,291,data\ws6_crops\14_55_000003_back_left_0000291.jpg,clahe,"[""20"", ""Ahsobar"", ""Iro7"", ""2022"", ""Unta6s"", ""0a*65"", ""PRIMABA"", ""28"", ""34"", ""Lrrkid "", ""En s"", ""13c"", ""37da"", ""BUaW"", ""Roau""]","[0.681, 0.25, 0.047, 0.791, 0.091, 0.091, 0.763, 0.531, 0.336, 0.1, 0.043, 0.034, 0.017, 0.207, 0.086]"
+14_55,3,back_left,291,data\ws6_crops\14_55_000003_back_left_0000291.jpg,inv,"[""0"", ""Dhsobar"", ""01t7"", ""20 22"", ""UN1365"", ""0a265"", ""PRiMaBA"", ""2054"", ""882"", ""TARRKID"", ""EN1425"", ""'3"", ""BUTNN"", ""Froruy""]","[0.255, 0.527, 0.089, 0.741, 0.127, 0.387, 0.402, 0.959, 0.265, 0.083, 0.578, 0.026, 0.165, 0.084]"
+14_55,3,back_left,303,data\ws6_crops\14_55_000003_back_left_0000303.jpg,clahe,"[""(0"", ""26 34"", ""10"", ""0"", ""Phcobar"", ""c@"", ""71017 EN14C2S"", ""2022"", ""6"", ""UN.265 @UTAAN"", ""7"", ""4265"", ""PRIMAGAZ"", ""22"", ""200710\"""", ""IaprA"", ""{"", ""Dld"", ""NENGSA"", ""TN6E"", ""Proan""]","[0.86, 0.613, 1.0, 0.971, 0.232, 0.376, 0.101, 0.96, 0.814, 0.041, 0.096, 0.013, 0.803, 0.081, 0.19, 0.146, 0.117, 0.015, 0.329, 0.042, 0.055]"
+14_55,3,back_left,303,data\ws6_crops\14_55_000003_back_left_0000303.jpg,inv,"[""2054"", ""10"", ""PASObaR"", ""7077"", ""EN14C25"", ""20 2 2"", ""6"", ""047265"", ""1965"", ""PRIMABAZ"", ""862"", ""k6"", ""2007/0'"", ""TARRA"", ""08"", ""CZ"", ""Dd"", ""MENGSE"", ""FENGSE"", ""BUTAAN"", ""prori""]","[0.339, 0.999, 0.112, 0.295, 0.341, 0.912, 0.779, 0.159, 0.108, 0.953, 0.025, 0.386, 0.339, 0.921, 0.114, 0.434, 0.036, 0.614, 0.291, 0.694, 0.019]"
+14_55,4,back_left,345,data\ws6_crops\14_55_000004_back_left_0000345.jpg,clahe,"[""pr""]",[0.382]
+14_55,4,back_left,345,data\ws6_crops\14_55_000004_back_left_0000345.jpg,inv,"[""Pr""]",[0.746]
+14_55,4,back_left,357,data\ws6_crops\14_55_000004_back_left_0000357.jpg,clahe,"[""2"", ""Pisy"", ""PRIMA""]","[0.885, 0.614, 0.999]"
+14_55,4,back_left,357,data\ws6_crops\14_55_000004_back_left_0000357.jpg,inv,"[""2"", ""Fisy"", ""PRIMA""]","[0.133, 0.792, 0.997]"
+14_55,4,back_left,375,data\ws6_crops\14_55_000004_back_left_0000375.jpg,clahe,"[""%"", ""1"", ""3"", ""UN-"", ""PRIN""]","[0.17, 0.998, 0.714, 0.2, 0.448]"
+14_55,4,back_left,375,data\ws6_crops\14_55_000004_back_left_0000375.jpg,inv,"[""2"", ""3"", ""UnI"", ""Priv""]","[0.215, 0.734, 0.441, 0.385]"
+14_55,5,back_left,522,data\ws6_crops\14_55_000005_back_left_0000522.jpg,clahe,[],[]
+14_55,5,back_left,522,data\ws6_crops\14_55_000005_back_left_0000522.jpg,inv,[],[]
+14_55,5,back_left,534,data\ws6_crops\14_55_000005_back_left_0000534.jpg,clahe,"[""12"", ""Propay""]","[0.129, 0.202]"
+14_55,5,back_left,534,data\ws6_crops\14_55_000005_back_left_0000534.jpg,inv,"[""Jn"", ""25"", ""Propay""]","[0.004, 0.173, 0.163]"
+14_55,6,back_left,615,data\ws6_crops\14_55_000006_back_left_0000615.jpg,clahe,[],[]
+14_55,6,back_left,615,data\ws6_crops\14_55_000006_back_left_0000615.jpg,inv,[],[]
+14_55,6,back_left,627,data\ws6_crops\14_55_000006_back_left_0000627.jpg,clahe,[],[]
+14_55,6,back_left,627,data\ws6_crops\14_55_000006_back_left_0000627.jpg,inv,[],[]
+14_55,6,back_left,645,data\ws6_crops\14_55_000006_back_left_0000645.jpg,clahe,[],[]
+14_55,6,back_left,645,data\ws6_crops\14_55_000006_back_left_0000645.jpg,inv,[],[]
+14_55,9,back_left,903,data\ws6_crops\14_55_000009_back_left_0000903.jpg,clahe,[],[]
+14_55,9,back_left,903,data\ws6_crops\14_55_000009_back_left_0000903.jpg,inv,[],[]
+14_55,9,back_left,918,data\ws6_crops\14_55_000009_back_left_0000918.jpg,clahe,[],[]
+14_55,9,back_left,918,data\ws6_crops\14_55_000009_back_left_0000918.jpg,inv,[],[]
+14_55,9,back_left,933,data\ws6_crops\14_55_000009_back_left_0000933.jpg,clahe,[],[]
+14_55,9,back_left,933,data\ws6_crops\14_55_000009_back_left_0000933.jpg,inv,[],[]
+14_55,10,back_left,1029,data\ws6_crops\14_55_000010_back_left_0001029.jpg,clahe,[],[]
+14_55,10,back_left,1029,data\ws6_crops\14_55_000010_back_left_0001029.jpg,inv,[],[]
+14_55,10,back_left,1041,data\ws6_crops\14_55_000010_back_left_0001041.jpg,clahe,"[""<""]",[0.108]
+14_55,10,back_left,1041,data\ws6_crops\14_55_000010_back_left_0001041.jpg,inv,"[""<""]",[0.245]
+14_55,10,back_left,1053,data\ws6_crops\14_55_000010_back_left_0001053.jpg,clahe,"[""2"", ""8"", ""PRORRA"", ""215"", ""S""]","[0.994, 0.125, 0.107, 0.777, 0.437]"
+14_55,10,back_left,1053,data\ws6_crops\14_55_000010_back_left_0001053.jpg,inv,"[""49"", ""Topve"", ""Pr3a"", ""215"", ""eg""]","[0.053, 0.054, 0.025, 0.881, 0.005]"
+14_55,12,back_left,1215,data\ws6_crops\14_55_000012_back_left_0001215.jpg,clahe,[],[]
+14_55,12,back_left,1215,data\ws6_crops\14_55_000012_back_left_0001215.jpg,inv,[],[]
+14_55,12,back_left,1227,data\ws6_crops\14_55_000012_back_left_0001227.jpg,clahe,[],[]
+14_55,12,back_left,1227,data\ws6_crops\14_55_000012_back_left_0001227.jpg,inv,[],[]
+14_55,12,back_left,1242,data\ws6_crops\14_55_000012_back_left_0001242.jpg,clahe,[],[]
+14_55,12,back_left,1242,data\ws6_crops\14_55_000012_back_left_0001242.jpg,inv,[],[]
+14_55,13,back_left,1320,data\ws6_crops\14_55_000013_back_left_0001320.jpg,clahe,[],[]
+14_55,13,back_left,1320,data\ws6_crops\14_55_000013_back_left_0001320.jpg,inv,[],[]
+14_55,13,back_left,1359,data\ws6_crops\14_55_000013_back_left_0001359.jpg,clahe,[],[]
+14_55,13,back_left,1359,data\ws6_crops\14_55_000013_back_left_0001359.jpg,inv,[],[]
+14_55,13,back_left,1374,data\ws6_crops\14_55_000013_back_left_0001374.jpg,clahe,[],[]
+14_55,13,back_left,1374,data\ws6_crops\14_55_000013_back_left_0001374.jpg,inv,[],[]
+14_55,14,back_left,1422,data\ws6_crops\14_55_000014_back_left_0001422.jpg,clahe,[],[]
+14_55,14,back_left,1422,data\ws6_crops\14_55_000014_back_left_0001422.jpg,inv,[],[]
+14_55,14,back_left,1434,data\ws6_crops\14_55_000014_back_left_0001434.jpg,clahe,"[""3"", ""8"", ""\""""]","[0.978, 0.153, 0.011]"
+14_55,14,back_left,1434,data\ws6_crops\14_55_000014_back_left_0001434.jpg,inv,"[""12"", ""0""]","[0.131, 0.183]"
+14_55,14,back_left,1446,data\ws6_crops\14_55_000014_back_left_0001446.jpg,clahe,"[""18"", ""3""]","[0.13, 0.92]"
+14_55,14,back_left,1446,data\ws6_crops\14_55_000014_back_left_0001446.jpg,inv,"[""#"", ""18""]","[0.859, 0.712]"
+14_55,17,back_left,1737,data\ws6_crops\14_55_000017_back_left_0001737.jpg,clahe,[],[]
+14_55,17,back_left,1737,data\ws6_crops\14_55_000017_back_left_0001737.jpg,inv,[],[]
+14_55,17,back_left,1752,data\ws6_crops\14_55_000017_back_left_0001752.jpg,clahe,[],[]
+14_55,17,back_left,1752,data\ws6_crops\14_55_000017_back_left_0001752.jpg,inv,[],[]
+14_55,18,back_left,1923,data\ws6_crops\14_55_000018_back_left_0001923.jpg,clahe,[],[]
+14_55,18,back_left,1923,data\ws6_crops\14_55_000018_back_left_0001923.jpg,inv,[],[]
+14_55,18,back_left,1935,data\ws6_crops\14_55_000018_back_left_0001935.jpg,clahe,"[""3"", ""N""]","[0.017, 0.591]"
+14_55,18,back_left,1935,data\ws6_crops\14_55_000018_back_left_0001935.jpg,inv,"[""N""]",[0.032]
+14_55,18,back_left,1947,data\ws6_crops\14_55_000018_back_left_0001947.jpg,clahe,"[""22"", ""A"", ""8""]","[0.404, 0.764, 0.126]"
+14_55,18,back_left,1947,data\ws6_crops\14_55_000018_back_left_0001947.jpg,inv,"[""3""]",[0.388]
+14_55,19,back_left,1968,data\ws6_crops\14_55_000019_back_left_0001968.jpg,clahe,"[""6""]",[0.589]
+14_55,19,back_left,1968,data\ws6_crops\14_55_000019_back_left_0001968.jpg,inv,"[""k""]",[0.384]
+14_55,19,back_left,1992,data\ws6_crops\14_55_000019_back_left_0001992.jpg,clahe,"[""PRO58"", ""7"", ""213""]","[0.112, 0.313, 0.711]"
+14_55,19,back_left,1992,data\ws6_crops\14_55_000019_back_left_0001992.jpg,inv,"[""PrOR?"", ""215""]","[0.148, 0.903]"
+14_55,19,back_left,2007,data\ws6_crops\14_55_000019_back_left_0002007.jpg,clahe,"[""1"", ""01s"", ""PbC""]","[0.822, 0.129, 0.155]"
+14_55,19,back_left,2007,data\ws6_crops\14_55_000019_back_left_0002007.jpg,inv,"[""21s"", ""ppg""]","[0.263, 0.065]"
+14_55,20,back_left,2106,data\ws6_crops\14_55_000020_back_left_0002106.jpg,clahe,[],[]
+14_55,20,back_left,2106,data\ws6_crops\14_55_000020_back_left_0002106.jpg,inv,[],[]
+14_55,20,back_left,2118,data\ws6_crops\14_55_000020_back_left_0002118.jpg,clahe,[],[]
+14_55,20,back_left,2118,data\ws6_crops\14_55_000020_back_left_0002118.jpg,inv,[],[]
+14_55,21,back_left,2211,data\ws6_crops\14_55_000021_back_left_0002211.jpg,clahe,[],[]
+14_55,21,back_left,2211,data\ws6_crops\14_55_000021_back_left_0002211.jpg,inv,[],[]
+14_55,21,back_left,2223,data\ws6_crops\14_55_000021_back_left_0002223.jpg,clahe,[],[]
+14_55,21,back_left,2223,data\ws6_crops\14_55_000021_back_left_0002223.jpg,inv,[],[]
+14_55,22,back_left,2346,data\ws6_crops\14_55_000022_back_left_0002346.jpg,clahe,"[""SL"", ""9610"", ""Bsol""]","[0.988, 0.189, 0.209]"
+14_55,22,back_left,2346,data\ws6_crops\14_55_000022_back_left_0002346.jpg,inv,"[""SL"", ""9616"", ""MSol""]","[0.375, 0.192, 0.165]"
+14_55,22,back_left,2361,data\ws6_crops\14_55_000022_back_left_0002361.jpg,clahe,"[""S1"", ""2"", ""SOL""]","[0.438, 0.393, 0.823]"
+14_55,22,back_left,2361,data\ws6_crops\14_55_000022_back_left_0002361.jpg,inv,"[""2"", ""Sol"", ""SL""]","[0.891, 0.336, 0.892]"
+14_55,22,back_left,2373,data\ws6_crops\14_55_000022_back_left_0002373.jpg,clahe,"[""Soa"", ""Prcn)"", ""#SOL"", ""4""]","[0.262, 0.042, 0.207, 0.592]"
+14_55,22,back_left,2373,data\ws6_crops\14_55_000022_back_left_0002373.jpg,inv,"[""594"", ""Prgan"", ""ESol"", ""4""]","[0.179, 0.047, 0.184, 0.999]"
+14_55,24,back_left,2466,data\ws6_crops\14_55_000024_back_left_0002466.jpg,clahe,"[""PRIMA""]",[0.833]
+14_55,24,back_left,2466,data\ws6_crops\14_55_000024_back_left_0002466.jpg,inv,"[""PRIMA""]",[0.914]
+14_55,24,back_left,2478,data\ws6_crops\14_55_000024_back_left_0002478.jpg,clahe,"[""("", ""PRIMAGA""]","[0.997, 0.786]"
+14_55,24,back_left,2478,data\ws6_crops\14_55_000024_back_left_0002478.jpg,inv,"[""(8"", ""PRIMAGA""]","[0.152, 0.982]"
+14_55,24,back_left,2490,data\ws6_crops\14_55_000024_back_left_0002490.jpg,clahe,"[""(JI"", ""ARimAGA?"", ""5)""]","[0.055, 0.267, 0.08]"
+14_55,24,back_left,2490,data\ws6_crops\14_55_000024_back_left_0002490.jpg,inv,"[""Y"", "" RimAGA?""]","[0.021, 0.052]"
+14_55,25,back_left,2553,data\ws6_crops\14_55_000025_back_left_0002553.jpg,clahe,[],[]
+14_55,25,back_left,2553,data\ws6_crops\14_55_000025_back_left_0002553.jpg,inv,[],[]
+14_55,25,back_left,2571,data\ws6_crops\14_55_000025_back_left_0002571.jpg,clahe,[],[]
+14_55,25,back_left,2571,data\ws6_crops\14_55_000025_back_left_0002571.jpg,inv,[],[]
+14_55,27,back_left,2697,data\ws6_crops\14_55_000027_back_left_0002697.jpg,clahe,[],[]
+14_55,27,back_left,2697,data\ws6_crops\14_55_000027_back_left_0002697.jpg,inv,[],[]
+14_55,27,back_left,2712,data\ws6_crops\14_55_000027_back_left_0002712.jpg,clahe,[],[]
+14_55,27,back_left,2712,data\ws6_crops\14_55_000027_back_left_0002712.jpg,inv,[],[]
+14_55,27,back_left,2724,data\ws6_crops\14_55_000027_back_left_0002724.jpg,clahe,[],[]
+14_55,27,back_left,2724,data\ws6_crops\14_55_000027_back_left_0002724.jpg,inv,[],[]
+14_55,28,back_left,2760,data\ws6_crops\14_55_000028_back_left_0002760.jpg,clahe,"[""0"", ""~"", ""12"", ""0"", ""76""]","[0.781, 0.056, 0.29, 0.403, 0.11]"
+14_55,28,back_left,2760,data\ws6_crops\14_55_000028_back_left_0002760.jpg,inv,"[""K"", ""2"", ""7""]","[0.131, 0.105, 0.363]"
+14_55,28,back_left,2772,data\ws6_crops\14_55_000028_back_left_0002772.jpg,clahe,"[""V"", ""p"", ""49"", ""3157""]","[0.439, 0.256, 0.131, 0.591]"
+14_55,28,back_left,2772,data\ws6_crops\14_55_000028_back_left_0002772.jpg,inv,"[""0 ~"", ""0"", ""23157""]","[0.126, 0.111, 0.205]"
+14_55,28,back_left,2784,data\ws6_crops\14_55_000028_back_left_0002784.jpg,clahe,"[""9"", ""Pisy"", ""W"", ""1965""]","[0.306, 0.14, 0.181, 0.619]"
+14_55,28,back_left,2784,data\ws6_crops\14_55_000028_back_left_0002784.jpg,inv,"[""6"", ""Pisy"", ""@"", ""195""]","[0.356, 0.171, 0.912, 0.614]"
+14_55,29,back_left,2877,data\ws6_crops\14_55_000029_back_left_0002877.jpg,clahe,[],[]
+14_55,29,back_left,2877,data\ws6_crops\14_55_000029_back_left_0002877.jpg,inv,[],[]
+14_55,31,back_left,2994,data\ws6_crops\14_55_000031_back_left_0002994.jpg,clahe,[],[]
+14_55,31,back_left,2994,data\ws6_crops\14_55_000031_back_left_0002994.jpg,inv,[],[]
+14_55,32,back_left,3048,data\ws6_crops\14_55_000032_back_left_0003048.jpg,clahe,[],[]
+14_55,32,back_left,3048,data\ws6_crops\14_55_000032_back_left_0003048.jpg,inv,[],[]
+14_55,32,back_left,3066,data\ws6_crops\14_55_000032_back_left_0003066.jpg,clahe,[],[]
+14_55,32,back_left,3066,data\ws6_crops\14_55_000032_back_left_0003066.jpg,inv,[],[]
+14_55,32,back_left,3081,data\ws6_crops\14_55_000032_back_left_0003081.jpg,clahe,[],[]
+14_55,32,back_left,3081,data\ws6_crops\14_55_000032_back_left_0003081.jpg,inv,[],[]
+14_55,33,back_left,3129,data\ws6_crops\14_55_000033_back_left_0003129.jpg,clahe,[],[]
+14_55,33,back_left,3129,data\ws6_crops\14_55_000033_back_left_0003129.jpg,inv,[],[]
+14_55,33,back_left,3162,data\ws6_crops\14_55_000033_back_left_0003162.jpg,clahe,"[""J""]",[0.008]
+14_55,33,back_left,3162,data\ws6_crops\14_55_000033_back_left_0003162.jpg,inv,[],[]
+14_55,33,back_left,3186,data\ws6_crops\14_55_000033_back_left_0003186.jpg,clahe,[],[]
+14_55,33,back_left,3186,data\ws6_crops\14_55_000033_back_left_0003186.jpg,inv,[],[]
+14_55,34,back_left,3201,data\ws6_crops\14_55_000034_back_left_0003201.jpg,clahe,"[""0"", ""3"", ""0"", ""5"", ""8"", ""2"", ""PROpaAN"", ""Bl4dn""]","[0.108, 0.495, 0.959, 1.0, 0.304, 0.089, 0.164, 0.001]"
+14_55,34,back_left,3201,data\ws6_crops\14_55_000034_back_left_0003201.jpg,inv,"[""2"", ""7"", ""5"", ""13"", ""PROPAAN"", ""T"", ""19"", ""Lo""]","[0.783, 0.845, 1.0, 0.289, 0.74, 0.007, 0.037, 0.139]"
+14_55,34,back_left,3213,data\ws6_crops\14_55_000034_back_left_0003213.jpg,clahe,"[""N""]",[0.631]
+14_55,34,back_left,3213,data\ws6_crops\14_55_000034_back_left_0003213.jpg,inv,"[""M"", ""1""]","[0.784, 0.339]"
+14_55,34,back_left,3225,data\ws6_crops\14_55_000034_back_left_0003225.jpg,clahe,"[""Prosia""]",[0.017]
+14_55,34,back_left,3225,data\ws6_crops\14_55_000034_back_left_0003225.jpg,inv,"[""Rol""]",[0.046]
+14_55,36,back_left,3420,data\ws6_crops\14_55_000036_back_left_0003420.jpg,clahe,[],[]
+14_55,36,back_left,3420,data\ws6_crops\14_55_000036_back_left_0003420.jpg,inv,"[""Ti""]",[0.014]
+14_55,37,back_left,3474,data\ws6_crops\14_55_000037_back_left_0003474.jpg,clahe,[],[]
+14_55,37,back_left,3474,data\ws6_crops\14_55_000037_back_left_0003474.jpg,inv,[],[]
+14_55,37,back_left,3486,data\ws6_crops\14_55_000037_back_left_0003486.jpg,clahe,[],[]
+14_55,37,back_left,3486,data\ws6_crops\14_55_000037_back_left_0003486.jpg,inv,[],[]
+14_55,40,back_left,3732,data\ws6_crops\14_55_000040_back_left_0003732.jpg,clahe,[],[]
+14_55,40,back_left,3732,data\ws6_crops\14_55_000040_back_left_0003732.jpg,inv,[],[]
+14_55,40,back_left,3744,data\ws6_crops\14_55_000040_back_left_0003744.jpg,clahe,[],[]
+14_55,40,back_left,3744,data\ws6_crops\14_55_000040_back_left_0003744.jpg,inv,[],[]
+14_55,40,back_left,3792,data\ws6_crops\14_55_000040_back_left_0003792.jpg,clahe,[],[]
+14_55,40,back_left,3792,data\ws6_crops\14_55_000040_back_left_0003792.jpg,inv,[],[]
+14_55,1,back_right,39,data\ws6_crops\14_55_000001_back_right_0000039.jpg,clahe,[],[]
+14_55,1,back_right,39,data\ws6_crops\14_55_000001_back_right_0000039.jpg,inv,[],[]
+14_55,1,back_right,51,data\ws6_crops\14_55_000001_back_right_0000051.jpg,clahe,[],[]
+14_55,1,back_right,51,data\ws6_crops\14_55_000001_back_right_0000051.jpg,inv,[],[]
+14_55,1,back_right,63,data\ws6_crops\14_55_000001_back_right_0000063.jpg,clahe,[],[]
+14_55,1,back_right,63,data\ws6_crops\14_55_000001_back_right_0000063.jpg,inv,[],[]
+14_55,3,back_right,258,data\ws6_crops\14_55_000003_back_right_0000258.jpg,clahe,"[""PRIMAGAZ"", ""40"", ""IArra I0"", ""0"", ""K0 2"", ""Cz"", ""2007/0"", ""AN Mangse"", ""35"", ""Nekosa 0"", ""2o54"", ""Pdar"", ""Ton"", ""0414428"", ""012"", ""La8s"", ""Gunr"", ""PropaN""]","[0.999, 0.162, 0.092, 1.0, 0.826, 0.911, 0.781, 0.116, 0.228, 0.108, 0.104, 0.091, 0.129, 0.066, 0.666, 0.003, 0.041, 0.017]"
+14_55,3,back_right,258,data\ws6_crops\14_55_000003_back_right_0000258.jpg,inv,"[""2"", ""PRIMAGAZ"", ""IARRA I0"", ""Ko 2"", ""Cz"", ""Margsz"", ""25"", ""PropaaN K-Ekasa ["", ""R0"", ""2054"", ""piobar"", ""Ton7"", ""2007/0"", ""0W42S"", ""012"", ""Vnas"", ""ButAN"", ""37a""]","[0.741, 0.975, 0.105, 0.582, 0.702, 0.065, 0.8, 0.035, 0.156, 0.688, 0.038, 0.591, 0.924, 0.079, 0.791, 0.006, 0.062, 0.035]"
+14_55,3,back_right,270,data\ws6_crops\14_55_000003_back_right_0000270.jpg,clahe,"[""PRiMAGAZ"", ""Ko"", ""3r37 8 200766"", ""Fanose"", ""Fsa"", ""C"", ""2"", ""22L"", ""Ad"", ""Ei5"", """", ""TokO"", ""RLla"", ""J06rd"", ""Boan""]","[0.756, 0.357, 0.021, 0.015, 0.008, 0.329, 0.187, 0.386, 0.039, 0.021, 0.0, 0.019, 0.003, 0.01, 0.008]"
+14_55,3,back_right,270,data\ws6_crops\14_55_000003_back_right_0000270.jpg,inv,"[""PRIMAGAZ"", ""Iarra I0"", ""KG"", ""0"", ""2007/0 *"", ""VIOSE"", ""A"", ""Rtuy Nngsa"", ""c"", ""Lot054"", ""Bd"", ""262L"", ""Rco"", ""E 3"", ""a1"", ""43k0"", ""PEEdX"", ""Nosk4""]","[0.662, 0.136, 0.567, 0.75, 0.34, 0.026, 0.005, 0.005, 0.104, 0.01, 0.002, 0.596, 0.013, 0.067, 0.113, 0.03, 0.003, 0.021]"
+14_55,3,back_right,282,data\ws6_crops\14_55_000003_back_right_0000282.jpg,clahe,"[""PRIMAGAZ"", ""0"", ""(0282"", ""200710:"", ""AiCel"", ""75c"", ""L"", ""Eis"", ""20"", ""4k9"", ""J0sk8""]","[0.993, 0.777, 0.265, 0.126, 0.002, 0.044, 0.296, 0.003, 0.33, 0.083, 0.054]"
+14_55,3,back_right,282,data\ws6_crops\14_55_000003_back_right_0000282.jpg,inv,"[""PRIMAGAZ"", ""Ko 262L"", ""200710 &"", ""Mn"", ""1673 \u20ac"", ""48"", ""E1rs"", ""4k0"", ""J5ku""]","[0.786, 0.349, 0.26, 0.008, 0.049, 0.977, 0.008, 0.275, 0.028]"
+14_55,4,back_right,327,data\ws6_crops\14_55_000004_back_right_0000327.jpg,clahe,"[""2"", ""8""]","[0.494, 0.483]"
+14_55,4,back_right,327,data\ws6_crops\14_55_000004_back_right_0000327.jpg,inv,"[""7"", ""8""]","[0.813, 0.926]"
+14_55,4,back_right,339,data\ws6_crops\14_55_000004_back_right_0000339.jpg,clahe,"[""Ke"", ""2"", ""10.8""]","[0.439, 0.174, 1.0]"
+14_55,4,back_right,339,data\ws6_crops\14_55_000004_back_right_0000339.jpg,inv,"[""Ke"", ""3"", ""10.8""]","[0.304, 0.256, 0.744]"
+14_55,7,back_right,693,data\ws6_crops\14_55_000007_back_right_0000693.jpg,clahe,"[""Piupod"", ""Pror"", ""23}""]","[0.043, 0.931, 0.426]"
+14_55,7,back_right,693,data\ws6_crops\14_55_000007_back_right_0000693.jpg,inv,"[""iopcdt"", ""Pro"", ""#""]","[0.055, 0.854, 0.041]"
+14_55,7,back_right,705,data\ws6_crops\14_55_000007_back_right_0000705.jpg,clahe,"[""Propaan"", ""233""]","[0.925, 0.178]"
+14_55,7,back_right,705,data\ws6_crops\14_55_000007_back_right_0000705.jpg,inv,"[""Propaan"", ""2e9""]","[0.99, 0.096]"
+14_55,7,back_right,717,data\ws6_crops\14_55_000007_back_right_0000717.jpg,clahe,"[""NMAGAZ""]",[0.406]
+14_55,7,back_right,717,data\ws6_crops\14_55_000007_back_right_0000717.jpg,inv,"[""RIMAGAZ""]",[0.589]
+14_55,13,back_right,1302,data\ws6_crops\14_55_000013_back_right_0001302.jpg,clahe,[],[]
+14_55,13,back_right,1302,data\ws6_crops\14_55_000013_back_right_0001302.jpg,inv,[],[]
+14_55,13,back_right,1314,data\ws6_crops\14_55_000013_back_right_0001314.jpg,clahe,[],[]
+14_55,13,back_right,1314,data\ws6_crops\14_55_000013_back_right_0001314.jpg,inv,[],[]
+14_55,13,back_right,1326,data\ws6_crops\14_55_000013_back_right_0001326.jpg,clahe,[],[]
+14_55,13,back_right,1326,data\ws6_crops\14_55_000013_back_right_0001326.jpg,inv,[],[]
+14_55,14,back_right,1434,data\ws6_crops\14_55_000014_back_right_0001434.jpg,clahe,"[""773"", ""0"", ""2"", """", ""705"", ""AcI"", ""PRimAEAZ"", ""35"", ""9590"", ""TRU"", ""ChI2ar"", ""En23"", ""Toor?"", ""U"", ""So""]","[0.583, 0.167, 0.004, 0.0, 0.237, 0.156, 0.162, 0.358, 0.152, 0.068, 0.017, 0.062, 0.035, 0.686, 0.017]"
+14_55,14,back_right,1434,data\ws6_crops\14_55_000014_back_right_0001434.jpg,inv,"[""OJC"", ""19"", ""4"", ""AsCoT"", ""Primaal"", ""7"", ""3590"", ""TRr"", ""ShICBaR"", ""Es#423"", ""7*017"", ""5n"", ""165""]","[0.07, 0.363, 0.59, 0.106, 0.426, 0.042, 0.16, 0.129, 0.039, 0.063, 0.204, 0.085, 0.438]"
+14_55,14,back_right,1455,data\ws6_crops\14_55_000014_back_right_0001455.jpg,clahe,"[""Dmi"", ""C"", ""PrinauAZ"", ""04"", ""Tnrr | Wl"", ""409580"", ""D11"", ""9"", ""002s"", ""70n"", ""Henes"", ""Dan"", ""Ouian"", ""Jun1ngs"", ""Fantaan"", ""Jae""]","[0.059, 0.165, 0.235, 0.343, 0.02, 0.085, 0.036, 0.119, 0.029, 0.159, 0.001, 0.013, 0.013, 0.017, 0.016, 0.002]"
+14_55,14,back_right,1455,data\ws6_crops\14_55_000014_back_right_0001455.jpg,inv,"[""DnIN"", ""~L"", ""0"", ""primadaZ"", ""0958"", ""Dh"", ""TaRRA"", ""993"", ""0425"", ""70n"", ""A"", ""Euiaa"", ""Unt8ss"", ""Foraan"", ""3a""]","[0.237, 0.092, 0.458, 0.345, 0.331, 0.025, 0.134, 0.003, 0.157, 0.515, 0.004, 0.056, 0.011, 0.032, 0.037]"
+14_55,14,back_right,1491,data\ws6_crops\14_55_000014_back_right_0001491.jpg,clahe,"[""'IMAGAZ""]",[0.677]
+14_55,14,back_right,1491,data\ws6_crops\14_55_000014_back_right_0001491.jpg,inv,"[""RIMAGAZ""]",[0.994]
+14_55,15,back_right,1539,data\ws6_crops\14_55_000015_back_right_0001539.jpg,clahe,[],[]
+14_55,15,back_right,1539,data\ws6_crops\14_55_000015_back_right_0001539.jpg,inv,[],[]
+14_55,15,back_right,1560,data\ws6_crops\14_55_000015_back_right_0001560.jpg,clahe,"[""17. "", ""PDin""]","[0.123, 0.32]"
+14_55,15,back_right,1560,data\ws6_crops\14_55_000015_back_right_0001560.jpg,inv,"[""1"", ""PDIN""]","[0.113, 0.198]"
+14_55,15,back_right,1578,data\ws6_crops\14_55_000015_back_right_0001578.jpg,clahe,"[""PRIMA""]",[0.782]
+14_55,15,back_right,1578,data\ws6_crops\14_55_000015_back_right_0001578.jpg,inv,"[""PRIMA""]",[0.29]
+14_55,18,back_right,1872,data\ws6_crops\14_55_000018_back_right_0001872.jpg,clahe,[],[]
+14_55,18,back_right,1872,data\ws6_crops\14_55_000018_back_right_0001872.jpg,inv,[],[]
+14_55,18,back_right,1884,data\ws6_crops\14_55_000018_back_right_0001884.jpg,clahe,[],[]
+14_55,18,back_right,1884,data\ws6_crops\14_55_000018_back_right_0001884.jpg,inv,[],[]
+14_55,20,back_right,2082,data\ws6_crops\14_55_000020_back_right_0002082.jpg,clahe,[],[]
+14_55,20,back_right,2082,data\ws6_crops\14_55_000020_back_right_0002082.jpg,inv,[],[]
+14_55,20,back_right,2100,data\ws6_crops\14_55_000020_back_right_0002100.jpg,clahe,[],[]
+14_55,20,back_right,2100,data\ws6_crops\14_55_000020_back_right_0002100.jpg,inv,[],[]
+14_55,22,back_right,2307,data\ws6_crops\14_55_000022_back_right_0002307.jpg,clahe,"[""351""]",[0.112]
+14_55,22,back_right,2307,data\ws6_crops\14_55_000022_back_right_0002307.jpg,inv,"[""2""]",[0.065]
+14_55,22,back_right,2334,data\ws6_crops\14_55_000022_back_right_0002334.jpg,clahe,[],[]
+14_55,22,back_right,2334,data\ws6_crops\14_55_000022_back_right_0002334.jpg,inv,[],[]
+14_55,27,back_right,2655,data\ws6_crops\14_55_000027_back_right_0002655.jpg,clahe,[],[]
+14_55,27,back_right,2655,data\ws6_crops\14_55_000027_back_right_0002655.jpg,inv,[],[]
+14_55,27,back_right,2667,data\ws6_crops\14_55_000027_back_right_0002667.jpg,clahe,[],[]
+14_55,27,back_right,2667,data\ws6_crops\14_55_000027_back_right_0002667.jpg,inv,[],[]
+14_55,27,back_right,2682,data\ws6_crops\14_55_000027_back_right_0002682.jpg,clahe,[],[]
+14_55,27,back_right,2682,data\ws6_crops\14_55_000027_back_right_0002682.jpg,inv,[],[]
+14_55,28,back_right,2730,data\ws6_crops\14_55_000028_back_right_0002730.jpg,clahe,[],[]
+14_55,28,back_right,2730,data\ws6_crops\14_55_000028_back_right_0002730.jpg,inv,[],[]
+14_55,28,back_right,2748,data\ws6_crops\14_55_000028_back_right_0002748.jpg,clahe,[],[]
+14_55,28,back_right,2748,data\ws6_crops\14_55_000028_back_right_0002748.jpg,inv,[],[]
+14_55,31,back_right,2964,data\ws6_crops\14_55_000031_back_right_0002964.jpg,clahe,"[""7'""]",[0.115]
+14_55,31,back_right,2964,data\ws6_crops\14_55_000031_back_right_0002964.jpg,inv,"[""2""]",[0.798]
+14_55,32,back_right,2976,data\ws6_crops\14_55_000032_back_right_0002976.jpg,clahe,[],[]
+14_55,32,back_right,2976,data\ws6_crops\14_55_000032_back_right_0002976.jpg,inv,[],[]
+14_55,31,back_right,2982,data\ws6_crops\14_55_000031_back_right_0002982.jpg,clahe,"[""""]",[0.0]
+14_55,31,back_right,2982,data\ws6_crops\14_55_000031_back_right_0002982.jpg,inv,"[""Lns""]",[0.0]
+14_55,32,back_right,3000,data\ws6_crops\14_55_000032_back_right_0003000.jpg,clahe,[],[]
+14_55,32,back_right,3000,data\ws6_crops\14_55_000032_back_right_0003000.jpg,inv,[],[]
+14_55,32,back_right,3018,data\ws6_crops\14_55_000032_back_right_0003018.jpg,clahe,[],[]
+14_55,32,back_right,3018,data\ws6_crops\14_55_000032_back_right_0003018.jpg,inv,[],[]
+14_55,33,back_right,3096,data\ws6_crops\14_55_000033_back_right_0003096.jpg,clahe,[],[]
+14_55,33,back_right,3096,data\ws6_crops\14_55_000033_back_right_0003096.jpg,inv,[],[]
+14_55,33,back_right,3120,data\ws6_crops\14_55_000033_back_right_0003120.jpg,clahe,[],[]
+14_55,33,back_right,3120,data\ws6_crops\14_55_000033_back_right_0003120.jpg,inv,[],[]
+14_55,33,back_right,3141,data\ws6_crops\14_55_000033_back_right_0003141.jpg,clahe,[],[]
+14_55,33,back_right,3141,data\ws6_crops\14_55_000033_back_right_0003141.jpg,inv,[],[]
+14_55,34,back_right,3156,data\ws6_crops\14_55_000034_back_right_0003156.jpg,clahe,"[""ANv""]",[0.38]
+14_55,34,back_right,3156,data\ws6_crops\14_55_000034_back_right_0003156.jpg,inv,"[""AN""]",[0.973]
+14_55,34,back_right,3168,data\ws6_crops\14_55_000034_back_right_0003168.jpg,clahe,"[""2"", ""p45"", ""PbQrd""]","[0.188, 0.154, 0.028]"
+14_55,34,back_right,3168,data\ws6_crops\14_55_000034_back_right_0003168.jpg,inv,"[""6"", ""445"", ""Rrorl""]","[0.063, 0.157, 0.146]"
+14_55,35,back_right,3258,data\ws6_crops\14_55_000035_back_right_0003258.jpg,clahe,[],[]
+14_55,35,back_right,3258,data\ws6_crops\14_55_000035_back_right_0003258.jpg,inv,"[""$""]",[0.607]
+14_55,35,back_right,3273,data\ws6_crops\14_55_000035_back_right_0003273.jpg,clahe,"[""7""]",[0.119]
+14_55,35,back_right,3273,data\ws6_crops\14_55_000035_back_right_0003273.jpg,inv,"[""Oin""]",[0.239]
+14_55,35,back_right,3291,data\ws6_crops\14_55_000035_back_right_0003291.jpg,clahe,"[""Drim"", ""(""]","[0.634, 0.063]"
+14_55,35,back_right,3291,data\ws6_crops\14_55_000035_back_right_0003291.jpg,inv,"[""Drim""]",[0.88]
+14_55,38,back_right,3555,data\ws6_crops\14_55_000038_back_right_0003555.jpg,clahe,"[""0"", ""Jusk"", ""{"", ""UN"", ""1965"", ""76""]","[0.367, 0.206, 0.089, 0.944, 0.995, 0.176]"
+14_55,38,back_right,3555,data\ws6_crops\14_55_000038_back_right_0003555.jpg,inv,"[""U"", ""1"", ""WSa"", ""5"", ""1965"", ""25"", ""UN""]","[0.999, 0.995, 0.101, 0.066, 1.0, 0.161, 0.981]"
+14_55,38,back_right,3576,data\ws6_crops\14_55_000038_back_right_0003576.jpg,clahe,"[""Um"", ""f"", ""1965""]","[0.956, 0.209, 0.825]"
+14_55,38,back_right,3576,data\ws6_crops\14_55_000038_back_right_0003576.jpg,inv,"[""38"", ""U"", ""1965""]","[0.106, 0.995, 0.968]"
+14_55,40,back_right,3726,data\ws6_crops\14_55_000040_back_right_0003726.jpg,clahe,[],[]
+14_55,40,back_right,3726,data\ws6_crops\14_55_000040_back_right_0003726.jpg,inv,[],[]
+14_55,40,back_right,3747,data\ws6_crops\14_55_000040_back_right_0003747.jpg,clahe,[],[]
+14_55,40,back_right,3747,data\ws6_crops\14_55_000040_back_right_0003747.jpg,inv,[],[]
+14_55,40,back_right,3762,data\ws6_crops\14_55_000040_back_right_0003762.jpg,clahe,[],[]
+14_55,40,back_right,3762,data\ws6_crops\14_55_000040_back_right_0003762.jpg,inv,[],[]
+14_43,542485,back_left,4902,data\ws6_crops\14_43_542485_back_left_0004902.jpg,inv,"[""3"", ""S"", ""@"", ""94"", ""CAAN"", ""75"", ""Fnnay""]","[0.263, 0.454, 0.979, 0.39, 0.196, 0.221, 0.001]"
+14_43,542485,back_left,4920,data\ws6_crops\14_43_542485_back_left_0004920.jpg,inv,"[""5"", ""6I5""]","[0.429, 0.209]"
+14_43,542485,back_left,4932,data\ws6_crops\14_43_542485_back_left_0004932.jpg,inv,"[""#L"", ""B2"", ""615""]","[0.019, 0.15, 0.62]"
+14_43,542486,back_left,5031,data\ws6_crops\14_43_542486_back_left_0005031.jpg,inv,[],[]
+14_43,542486,back_left,5043,data\ws6_crops\14_43_542486_back_left_0005043.jpg,inv,[],[]
+14_43,542486,back_left,5058,data\ws6_crops\14_43_542486_back_left_0005058.jpg,inv,[],[]
+14_43,542487,back_left,5163,data\ws6_crops\14_43_542487_back_left_0005163.jpg,inv,"[""$0"", ""DAn"", ""Pr""]","[0.184, 0.073, 0.559]"
+14_43,542490,back_left,5463,data\ws6_crops\14_43_542490_back_left_0005463.jpg,inv,[],[]
+14_43,542491,back_left,5559,data\ws6_crops\14_43_542491_back_left_0005559.jpg,inv,[],[]
+14_43,542491,back_left,5574,data\ws6_crops\14_43_542491_back_left_0005574.jpg,inv,"[""Pra"", ""Pe""]","[0.369, 0.459]"
+14_43,542491,back_left,5592,data\ws6_crops\14_43_542491_back_left_0005592.jpg,inv,"[""MAGAZ""]",[0.396]
+14_43,542492,back_left,5691,data\ws6_crops\14_43_542492_back_left_0005691.jpg,inv,[],[]
+14_43,542492,back_left,5703,data\ws6_crops\14_43_542492_back_left_0005703.jpg,inv,[],[]
+14_43,542492,back_left,5715,data\ws6_crops\14_43_542492_back_left_0005715.jpg,inv,[],[]
+14_43,542493,back_left,5787,data\ws6_crops\14_43_542493_back_left_0005787.jpg,inv,"[""[RimAGAZ""]",[0.147]
+14_43,542493,back_left,5799,data\ws6_crops\14_43_542493_back_left_0005799.jpg,inv,"[""~RIMAGAZ""]",[0.376]
+14_43,542493,back_left,5811,data\ws6_crops\14_43_542493_back_left_0005811.jpg,inv,"[""RIMAGAZ""]",[0.237]
+14_43,542494,back_left,5871,data\ws6_crops\14_43_542494_back_left_0005871.jpg,inv,"[""PROPAL""]",[0.342]
+14_43,542494,back_left,5889,data\ws6_crops\14_43_542494_back_left_0005889.jpg,inv,[],[]
+14_43,542494,back_left,5910,data\ws6_crops\14_43_542494_back_left_0005910.jpg,inv,[],[]
+14_43,542497,back_left,6153,data\ws6_crops\14_43_542497_back_left_0006153.jpg,inv,[],[]
+14_43,542497,back_left,6165,data\ws6_crops\14_43_542497_back_left_0006165.jpg,inv,[],[]
+14_43,542497,back_left,6177,data\ws6_crops\14_43_542497_back_left_0006177.jpg,inv,[],[]
+14_43,542500,back_left,6516,data\ws6_crops\14_43_542500_back_left_0006516.jpg,inv,"[""AoAnN"", ""PTOPA""]","[0.012, 0.292]"
+14_43,542500,back_left,6528,data\ws6_crops\14_43_542500_back_left_0006528.jpg,inv,"[""T7"", ""In""]","[0.145, 0.1]"
+14_43,542502,back_left,6726,data\ws6_crops\14_43_542502_back_left_0006726.jpg,inv,[],[]
+14_43,542503,back_left,6828,data\ws6_crops\14_43_542503_back_left_0006828.jpg,inv,[],[]
+14_43,542503,back_left,6840,data\ws6_crops\14_43_542503_back_left_0006840.jpg,inv,[],[]
+14_43,542508,back_left,7380,data\ws6_crops\14_43_542508_back_left_0007380.jpg,inv,[],[]
+14_43,542508,back_left,7395,data\ws6_crops\14_43_542508_back_left_0007395.jpg,inv,[],[]
+14_43,542508,back_left,7416,data\ws6_crops\14_43_542508_back_left_0007416.jpg,inv,"[""EcE""]",[0.076]
+14_43,542511,back_left,7728,data\ws6_crops\14_43_542511_back_left_0007728.jpg,inv,"[""Propa"", ""615""]","[0.463, 0.619]"
+14_43,542511,back_left,7749,data\ws6_crops\14_43_542511_back_left_0007749.jpg,inv,"[""IS""]",[0.016]
+14_43,542514,back_left,8031,data\ws6_crops\14_43_542514_back_left_0008031.jpg,inv,[],[]
+14_43,542514,back_left,8043,data\ws6_crops\14_43_542514_back_left_0008043.jpg,inv,[],[]
+14_43,542515,back_left,8127,data\ws6_crops\14_43_542515_back_left_0008127.jpg,inv,[],[]
+14_43,542515,back_left,8142,data\ws6_crops\14_43_542515_back_left_0008142.jpg,inv,[],[]
+14_43,542515,back_left,8154,data\ws6_crops\14_43_542515_back_left_0008154.jpg,inv,[],[]
+14_43,542519,back_left,8568,data\ws6_crops\14_43_542519_back_left_0008568.jpg,inv,"[""2""]",[0.953]
+14_43,542519,back_left,8580,data\ws6_crops\14_43_542519_back_left_0008580.jpg,inv,[],[]
+14_43,542519,back_left,8598,data\ws6_crops\14_43_542519_back_left_0008598.jpg,inv,[],[]
+14_43,542520,back_left,8634,data\ws6_crops\14_43_542520_back_left_0008634.jpg,inv,[],[]
+14_43,542520,back_left,8646,data\ws6_crops\14_43_542520_back_left_0008646.jpg,inv,"[""2""]",[0.558]
+14_43,542522,back_left,8871,data\ws6_crops\14_43_542522_back_left_0008871.jpg,inv,[],[]
+14_43,542522,back_left,8886,data\ws6_crops\14_43_542522_back_left_0008886.jpg,inv,[],[]
+14_43,542522,back_left,8898,data\ws6_crops\14_43_542522_back_left_0008898.jpg,inv,[],[]
+14_43,542523,back_left,8970,data\ws6_crops\14_43_542523_back_left_0008970.jpg,inv,[],[]
+14_43,542523,back_left,9021,data\ws6_crops\14_43_542523_back_left_0009021.jpg,inv,"[""MMAGAL""]",[0.457]
+14_43,542523,back_left,9033,data\ws6_crops\14_43_542523_back_left_0009033.jpg,inv,"[""MAOAL""]",[0.209]
+14_43,542524,back_left,9024,data\ws6_crops\14_43_542524_back_left_0009024.jpg,inv,[],[]
+14_43,542524,back_left,9042,data\ws6_crops\14_43_542524_back_left_0009042.jpg,inv,"[""MAGAZ""]",[0.794]
+14_43,542524,back_left,9054,data\ws6_crops\14_43_542524_back_left_0009054.jpg,inv,"[""2"", ""PR""]","[0.119, 0.888]"
+14_43,542528,back_left,9360,data\ws6_crops\14_43_542528_back_left_0009360.jpg,inv,[],[]
+14_43,542528,back_left,9399,data\ws6_crops\14_43_542528_back_left_0009399.jpg,inv,"[""423""]",[0.707]
+14_43,542528,back_left,9414,data\ws6_crops\14_43_542528_back_left_0009414.jpg,inv,"[""Fe"", ""03"", ""Ue"", ""42s""]","[0.085, 0.082, 0.004, 0.517]"
+14_43,542531,back_left,9672,data\ws6_crops\14_43_542531_back_left_0009672.jpg,inv,[],[]
+14_43,542531,back_left,9690,data\ws6_crops\14_43_542531_back_left_0009690.jpg,inv,[],[]
+14_43,542531,back_left,9705,data\ws6_crops\14_43_542531_back_left_0009705.jpg,inv,[],[]
+14_43,542537,back_left,10170,data\ws6_crops\14_43_542537_back_left_0010170.jpg,inv,[],[]
+14_43,542537,back_left,10185,data\ws6_crops\14_43_542537_back_left_0010185.jpg,inv,[],[]
+14_43,542538,back_left,10260,data\ws6_crops\14_43_542538_back_left_0010260.jpg,inv,[],[]
+14_43,542538,back_left,10278,data\ws6_crops\14_43_542538_back_left_0010278.jpg,inv,[],[]
+14_43,542539,back_left,10335,data\ws6_crops\14_43_542539_back_left_0010335.jpg,inv,"[""1"", ""}"", ""1"", ""1"", """", ""Vc""]","[0.522, 0.083, 0.318, 0.11, 0.0, 0.089]"
+14_43,542539,back_left,10353,data\ws6_crops\14_43_542539_back_left_0010353.jpg,inv,[],[]
+14_43,542539,back_left,10374,data\ws6_crops\14_43_542539_back_left_0010374.jpg,inv,[],[]
+14_43,542543,back_left,10812,data\ws6_crops\14_43_542543_back_left_0010812.jpg,inv,"[""56)""]",[0.539]
+14_43,542543,back_left,10824,data\ws6_crops\14_43_542543_back_left_0010824.jpg,inv,"[""S5r""]",[0.036]
+14_43,542545,back_left,10986,data\ws6_crops\14_43_542545_back_left_0010986.jpg,inv,[],[]
+14_43,542545,back_left,11001,data\ws6_crops\14_43_542545_back_left_0011001.jpg,inv,"[""S"", ""PAN"", ""7,""]","[0.154, 0.82, 0.07]"
+14_43,542547,back_left,11196,data\ws6_crops\14_43_542547_back_left_0011196.jpg,inv,"[""Pror""]",[0.289]
+14_43,542547,back_left,11208,data\ws6_crops\14_43_542547_back_left_0011208.jpg,inv,[],[]
+14_43,542548,back_left,11304,data\ws6_crops\14_43_542548_back_left_0011304.jpg,inv,[],[]
+14_43,542548,back_left,11322,data\ws6_crops\14_43_542548_back_left_0011322.jpg,inv,[],[]
+14_43,542548,back_left,11337,data\ws6_crops\14_43_542548_back_left_0011337.jpg,inv,[],[]
+14_43,542549,back_left,11433,data\ws6_crops\14_43_542549_back_left_0011433.jpg,inv,[],[]
+14_43,542549,back_left,11445,data\ws6_crops\14_43_542549_back_left_0011445.jpg,inv,"[""1"", ""13""]","[0.014, 0.282]"
+14_43,542549,back_left,11460,data\ws6_crops\14_43_542549_back_left_0011460.jpg,inv,[],[]
+14_43,542550,back_left,11499,data\ws6_crops\14_43_542550_back_left_0011499.jpg,inv,[],[]
+14_43,542550,back_left,11511,data\ws6_crops\14_43_542550_back_left_0011511.jpg,inv,[],[]
+14_43,542550,back_left,11526,data\ws6_crops\14_43_542550_back_left_0011526.jpg,inv,"[""15,""]",[0.307]
+14_43,542551,back_left,11586,data\ws6_crops\14_43_542551_back_left_0011586.jpg,inv,[],[]
+14_43,542552,back_left,11664,data\ws6_crops\14_43_542552_back_left_0011664.jpg,inv,"[""35""]",[0.106]
+14_43,542552,back_left,11676,data\ws6_crops\14_43_542552_back_left_0011676.jpg,inv,[],[]
+14_43,542555,back_left,11913,data\ws6_crops\14_43_542555_back_left_0011913.jpg,inv,[],[]
+14_43,542555,back_left,11934,data\ws6_crops\14_43_542555_back_left_0011934.jpg,inv,[],[]
+14_43,542558,back_left,12180,data\ws6_crops\14_43_542558_back_left_0012180.jpg,inv,[],[]
+14_43,542558,back_left,12192,data\ws6_crops\14_43_542558_back_left_0012192.jpg,inv,[],[]
+14_43,542558,back_left,12204,data\ws6_crops\14_43_542558_back_left_0012204.jpg,inv,[],[]
+14_43,542559,back_left,12237,data\ws6_crops\14_43_542559_back_left_0012237.jpg,inv,[],[]
+14_43,542559,back_left,12249,data\ws6_crops\14_43_542559_back_left_0012249.jpg,inv,[],[]
+14_43,542559,back_left,12261,data\ws6_crops\14_43_542559_back_left_0012261.jpg,inv,[],[]
+14_43,542560,back_left,12360,data\ws6_crops\14_43_542560_back_left_0012360.jpg,inv,"[""PROPP"", ""0"", ""(""]","[0.165, 0.131, 0.299]"
+14_43,542560,back_left,12372,data\ws6_crops\14_43_542560_back_left_0012372.jpg,inv,"[""E""]",[0.02]
+14_43,542560,back_left,12387,data\ws6_crops\14_43_542560_back_left_0012387.jpg,inv,"[""1965""]",[0.609]
+14_43,542562,back_left,12438,data\ws6_crops\14_43_542562_back_left_0012438.jpg,inv,"[""8"", ""8"", ""PAAN"", ""\u20ac15""]","[0.079, 0.59, 0.966, 0.666]"
+14_43,542562,back_left,12456,data\ws6_crops\14_43_542562_back_left_0012456.jpg,inv,"[""V""]",[0.825]
+14_43,542563,back_left,12633,data\ws6_crops\14_43_542563_back_left_0012633.jpg,inv,"[""0.7""]",[0.742]
+14_43,542563,back_left,12645,data\ws6_crops\14_43_542563_back_left_0012645.jpg,inv,[],[]
+14_43,542563,back_left,12657,data\ws6_crops\14_43_542563_back_left_0012657.jpg,inv,"[""10.7"", ""P15Y "", ""U41935"", ""KG-2037""]","[1.0, 0.398, 0.366, 0.95]"
+14_43,542565,back_left,12795,data\ws6_crops\14_43_542565_back_left_0012795.jpg,inv,"[""5""]",[0.209]
+14_43,542566,back_left,12876,data\ws6_crops\14_43_542566_back_left_0012876.jpg,inv,[],[]
+14_43,542566,back_left,12888,data\ws6_crops\14_43_542566_back_left_0012888.jpg,inv,[],[]
+14_43,542566,back_left,12906,data\ws6_crops\14_43_542566_back_left_0012906.jpg,inv,"[""KG-2037"", ""P15Y"", ""10.8""]","[0.98, 0.603, 0.687]"
+14_43,542567,back_left,12984,data\ws6_crops\14_43_542567_back_left_0012984.jpg,inv,[],[]
+14_43,542567,back_left,12996,data\ws6_crops\14_43_542567_back_left_0012996.jpg,inv,[],[]
+14_43,542568,back_left,13098,data\ws6_crops\14_43_542568_back_left_0013098.jpg,inv,"[""15"", ""3t"", ""Propa"", ""PROPAAN"", ""15r"", ""0r6a2""]","[0.597, 0.416, 0.486, 0.953, 0.221, 0.014]"
+14_43,542568,back_left,13110,data\ws6_crops\14_43_542568_back_left_0013110.jpg,inv,[],[]
+14_43,542568,back_left,13125,data\ws6_crops\14_43_542568_back_left_0013125.jpg,inv,"[""L"", ""15"", ""$"", ""Jagpz""]","[0.004, 0.729, 0.116, 0.097]"
+14_43,542576,back_left,13821,data\ws6_crops\14_43_542576_back_left_0013821.jpg,inv,[],[]
+14_43,542577,back_left,13926,data\ws6_crops\14_43_542577_back_left_0013926.jpg,inv,[],[]
+14_43,542577,back_left,13938,data\ws6_crops\14_43_542577_back_left_0013938.jpg,inv,[],[]
+14_43,542579,back_left,14127,data\ws6_crops\14_43_542579_back_left_0014127.jpg,inv,[],[]
+14_43,542579,back_left,14139,data\ws6_crops\14_43_542579_back_left_0014139.jpg,inv,[],[]
+14_43,542582,back_left,14391,data\ws6_crops\14_43_542582_back_left_0014391.jpg,inv,[],[]
+14_43,542582,back_left,14403,data\ws6_crops\14_43_542582_back_left_0014403.jpg,inv,"[""Pra""]",[0.406]
+14_43,542582,back_left,14418,data\ws6_crops\14_43_542582_back_left_0014418.jpg,inv,"[""2"", ""2""]","[0.918, 0.506]"
+14_43,542583,back_left,14496,data\ws6_crops\14_43_542583_back_left_0014496.jpg,inv,"[""29""]",[0.885]
+14_43,542583,back_left,14508,data\ws6_crops\14_43_542583_back_left_0014508.jpg,inv,"[""4""]",[0.185]
+14_43,542583,back_left,14520,data\ws6_crops\14_43_542583_back_left_0014520.jpg,inv,"[""R4"", ""8""]","[0.237, 0.857]"
+14_43,542585,back_left,14679,data\ws6_crops\14_43_542585_back_left_0014679.jpg,inv,[],[]
+14_43,542585,back_left,14691,data\ws6_crops\14_43_542585_back_left_0014691.jpg,inv,[],[]
+14_43,542585,back_left,14712,data\ws6_crops\14_43_542585_back_left_0014712.jpg,inv,[],[]
+14_43,542587,back_left,14901,data\ws6_crops\14_43_542587_back_left_0014901.jpg,inv,"[""euane""]",[0.341]
+14_43,542587,back_left,14913,data\ws6_crops\14_43_542587_back_left_0014913.jpg,inv,"[""4"", ""Proi ""]","[0.017, 0.457]"
+14_43,542587,back_left,14931,data\ws6_crops\14_43_542587_back_left_0014931.jpg,inv,[],[]
+14_43,542588,back_left,14997,data\ws6_crops\14_43_542588_back_left_0014997.jpg,inv,[],[]
+14_43,542588,back_left,15018,data\ws6_crops\14_43_542588_back_left_0015018.jpg,inv,[],[]
+14_43,542591,back_left,15309,data\ws6_crops\14_43_542591_back_left_0015309.jpg,inv,"[""^"", ""0"", ""2"", ""PROPAAN"", ""G"", ""Dano"", ""215"", ""6u588p""]","[0.174, 0.154, 0.085, 0.868, 0.789, 0.007, 0.889, 0.014]"
+14_43,542591,back_left,15324,data\ws6_crops\14_43_542591_back_left_0015324.jpg,inv,"[""Y"", ""0965"", ""2"", ""PROPAAN"", ""\u20ac15"", ""E0p""]","[0.016, 0.17, 0.644, 0.937, 0.946, 0.014]"
+14_43,542591,back_left,15339,data\ws6_crops\14_43_542591_back_left_0015339.jpg,inv,"[""RIMAGAL""]",[0.924]
+14_43,542592,back_left,15498,data\ws6_crops\14_43_542592_back_left_0015498.jpg,inv,"[""RINAGAZ""]",[0.86]
+14_43,542592,back_left,15510,data\ws6_crops\14_43_542592_back_left_0015510.jpg,inv,"[""RIMAGAZ""]",[0.488]
+14_43,542592,back_left,15522,data\ws6_crops\14_43_542592_back_left_0015522.jpg,inv,"[""NAGAL""]",[0.642]
+14_43,542593,back_left,15534,data\ws6_crops\14_43_542593_back_left_0015534.jpg,inv,"[""L"", ""5"", ""Ki"", ""PI""]","[0.024, 0.737, 0.005, 0.263]"
+14_43,542593,back_left,15546,data\ws6_crops\14_43_542593_back_left_0015546.jpg,inv,"[""K""]",[0.02]
+14_43,542593,back_left,15558,data\ws6_crops\14_43_542593_back_left_0015558.jpg,inv,[],[]
+14_43,542594,back_left,15606,data\ws6_crops\14_43_542594_back_left_0015606.jpg,inv,[],[]
+14_43,542594,back_left,15621,data\ws6_crops\14_43_542594_back_left_0015621.jpg,inv,[],[]
+14_43,542594,back_left,15633,data\ws6_crops\14_43_542594_back_left_0015633.jpg,inv,[],[]
+14_43,542595,back_left,15729,data\ws6_crops\14_43_542595_back_left_0015729.jpg,inv,"[""PRIMAGAL""]",[0.375]
+14_43,542595,back_left,15741,data\ws6_crops\14_43_542595_back_left_0015741.jpg,inv,"[""MRIMAGAZ""]",[0.443]
+14_43,542595,back_left,15753,data\ws6_crops\14_43_542595_back_left_0015753.jpg,inv,"[""IMMAGAZ""]",[0.423]
+14_43,542596,back_left,15819,data\ws6_crops\14_43_542596_back_left_0015819.jpg,inv,[],[]
+14_43,542596,back_left,15831,data\ws6_crops\14_43_542596_back_left_0015831.jpg,inv,"[""Ropan""]",[0.29]
+14_43,542596,back_left,15843,data\ws6_crops\14_43_542596_back_left_0015843.jpg,inv,"[""\""Sn;"", ""2"", ""E7o"", ""C15""]","[0.078, 0.189, 0.075, 0.785]"
+14_43,542600,back_left,16215,data\ws6_crops\14_43_542600_back_left_0016215.jpg,inv,[],[]
+14_43,542600,back_left,16227,data\ws6_crops\14_43_542600_back_left_0016227.jpg,inv,[],[]
+14_43,542600,back_left,16239,data\ws6_crops\14_43_542600_back_left_0016239.jpg,inv,[],[]
+14_43,542601,back_left,16326,data\ws6_crops\14_43_542601_back_left_0016326.jpg,inv,[],[]
+14_43,542601,back_left,16341,data\ws6_crops\14_43_542601_back_left_0016341.jpg,inv,[],[]
+14_43,542601,back_left,16353,data\ws6_crops\14_43_542601_back_left_0016353.jpg,inv,[],[]
+14_43,542602,back_left,16413,data\ws6_crops\14_43_542602_back_left_0016413.jpg,inv,[],[]
+14_43,542602,back_left,16428,data\ws6_crops\14_43_542602_back_left_0016428.jpg,inv,[],[]
+14_43,542602,back_left,16449,data\ws6_crops\14_43_542602_back_left_0016449.jpg,inv,[],[]
+14_43,542603,back_left,16536,data\ws6_crops\14_43_542603_back_left_0016536.jpg,inv,"[""MAGAZ""]",[0.584]
+14_43,542603,back_left,16551,data\ws6_crops\14_43_542603_back_left_0016551.jpg,inv,"[""RIMAGAZ""]",[0.929]
+14_43,542603,back_left,16575,data\ws6_crops\14_43_542603_back_left_0016575.jpg,inv,"[""MAGAZ""]",[0.999]
+14_43,542604,back_left,16605,data\ws6_crops\14_43_542604_back_left_0016605.jpg,inv,[],[]
+14_43,542604,back_left,16620,data\ws6_crops\14_43_542604_back_left_0016620.jpg,inv,[],[]
+14_43,542604,back_left,16632,data\ws6_crops\14_43_542604_back_left_0016632.jpg,inv,[],[]
+14_43,542605,back_left,16701,data\ws6_crops\14_43_542605_back_left_0016701.jpg,inv,"[""B6:""]",[0.104]
+14_43,542605,back_left,16713,data\ws6_crops\14_43_542605_back_left_0016713.jpg,inv,[],[]
+14_43,542605,back_left,16734,data\ws6_crops\14_43_542605_back_left_0016734.jpg,inv,[],[]
+14_43,542607,back_left,16905,data\ws6_crops\14_43_542607_back_left_0016905.jpg,inv,[],[]
+14_43,542607,back_left,16932,data\ws6_crops\14_43_542607_back_left_0016932.jpg,inv,[],[]
+14_43,542607,back_left,16947,data\ws6_crops\14_43_542607_back_left_0016947.jpg,inv,"[""5"", ""1"", ""53"", ""U95 *""]","[0.334, 0.677, 0.112, 0.099]"
+14_43,542482,back_right,4617,data\ws6_crops\14_43_542482_back_right_0004617.jpg,inv,[],[]
+14_43,542483,back_right,4719,data\ws6_crops\14_43_542483_back_right_0004719.jpg,inv,"[""Prori""]",[0.304]
+14_43,542484,back_right,4884,data\ws6_crops\14_43_542484_back_right_0004884.jpg,inv,[],[]
+14_43,542485,back_right,4932,data\ws6_crops\14_43_542485_back_right_0004932.jpg,inv,"[""9"", ""Ki""]","[0.051, 0.024]"
+14_43,542485,back_right,4953,data\ws6_crops\14_43_542485_back_right_0004953.jpg,inv,"[""9"", ""Je"", ""00"", ""c4"", ""2"", ""PROPAAN"", ""\u20ac15"", ""LeLd""]","[0.09, 0.012, 0.211, 0.157, 0.863, 0.797, 0.846, 0.014]"
+14_43,542485,back_right,4965,data\ws6_crops\14_43_542485_back_right_0004965.jpg,inv,"[""5"", ""94"", ""B"", ""PROPAANI"", ""0ooaz"", ""\u20ac15"", ""Sod"", ""Co-AGN""]","[0.783, 0.17, 0.091, 0.694, 0.008, 0.737, 0.128, 0.029]"
+14_43,542486,back_right,5052,data\ws6_crops\14_43_542486_back_right_0005052.jpg,inv,[],[]
+14_43,542486,back_right,5076,data\ws6_crops\14_43_542486_back_right_0005076.jpg,inv,[],[]
+14_43,542486,back_right,5097,data\ws6_crops\14_43_542486_back_right_0005097.jpg,inv,[],[]
+14_43,542487,back_right,5187,data\ws6_crops\14_43_542487_back_right_0005187.jpg,inv,"[""3"", ""6"", ""2"", ""PR@PAEM4"", ""1"", ""615""]","[0.925, 0.228, 0.993, 0.035, 0.273, 0.31]"
+14_43,542487,back_right,5199,data\ws6_crops\14_43_542487_back_right_0005199.jpg,inv,"[""{"", ""2"", ""PROPAAN"", ""Don"", ""\u20ac15""]","[0.338, 0.997, 0.945, 0.149, 0.929]"
+14_43,542487,back_right,5214,data\ws6_crops\14_43_542487_back_right_0005214.jpg,inv,"[""Prse""]",[0.234]
+14_43,542488,back_right,5292,data\ws6_crops\14_43_542488_back_right_0005292.jpg,inv,[],[]
+14_43,542488,back_right,5304,data\ws6_crops\14_43_542488_back_right_0005304.jpg,inv,[],[]
+14_43,542489,back_right,5394,data\ws6_crops\14_43_542489_back_right_0005394.jpg,inv,[],[]
+14_43,542489,back_right,5409,data\ws6_crops\14_43_542489_back_right_0005409.jpg,inv,[],[]
+14_43,542489,back_right,5421,data\ws6_crops\14_43_542489_back_right_0005421.jpg,inv,[],[]
+14_43,542490,back_right,5466,data\ws6_crops\14_43_542490_back_right_0005466.jpg,inv,[],[]
+14_43,542490,back_right,5478,data\ws6_crops\14_43_542490_back_right_0005478.jpg,inv,[],[]
+14_43,542490,back_right,5490,data\ws6_crops\14_43_542490_back_right_0005490.jpg,inv,[],[]
+14_43,542491,back_right,5583,data\ws6_crops\14_43_542491_back_right_0005583.jpg,inv,[],[]
+14_43,542491,back_right,5595,data\ws6_crops\14_43_542491_back_right_0005595.jpg,inv,[],[]
+14_43,542491,back_right,5616,data\ws6_crops\14_43_542491_back_right_0005616.jpg,inv,[],[]
+14_43,542493,back_right,5793,data\ws6_crops\14_43_542493_back_right_0005793.jpg,inv,[],[]
+14_43,542493,back_right,5838,data\ws6_crops\14_43_542493_back_right_0005838.jpg,inv,"[""AGAZ""]",[0.998]
+14_43,542493,back_right,5850,data\ws6_crops\14_43_542493_back_right_0005850.jpg,inv,"[""AGAZ""]",[0.988]
+14_43,542494,back_right,5883,data\ws6_crops\14_43_542494_back_right_0005883.jpg,inv,"[""215""]",[0.726]
+14_43,542494,back_right,5922,data\ws6_crops\14_43_542494_back_right_0005922.jpg,inv,"[""PROPAAN""]",[0.809]
+14_43,542495,back_right,5970,data\ws6_crops\14_43_542495_back_right_0005970.jpg,inv,"[""PRE""]",[0.433]
+14_43,542495,back_right,5985,data\ws6_crops\14_43_542495_back_right_0005985.jpg,inv,"[""PRIM""]",[0.999]
+14_43,542495,back_right,5997,data\ws6_crops\14_43_542495_back_right_0005997.jpg,inv,[],[]
+14_43,542496,back_right,6114,data\ws6_crops\14_43_542496_back_right_0006114.jpg,inv,[],[]
+14_43,542497,back_right,6189,data\ws6_crops\14_43_542497_back_right_0006189.jpg,inv,[],[]
+14_43,542497,back_right,6210,data\ws6_crops\14_43_542497_back_right_0006210.jpg,inv,[],[]
+14_43,542497,back_right,6228,data\ws6_crops\14_43_542497_back_right_0006228.jpg,inv,[],[]
+14_43,542499,back_right,6435,data\ws6_crops\14_43_542499_back_right_0006435.jpg,inv,"[""ProPan""]",[0.112]
+14_43,542499,back_right,6450,data\ws6_crops\14_43_542499_back_right_0006450.jpg,inv,"[""8"", ""PROPAN"", ""4""]","[0.534, 0.994, 0.211]"
+14_43,542500,back_right,6537,data\ws6_crops\14_43_542500_back_right_0006537.jpg,inv,"[""Fa"", ""7"", ""PROF""]","[0.002, 0.648, 0.867]"
+14_43,542500,back_right,6549,data\ws6_crops\14_43_542500_back_right_0006549.jpg,inv,"[""2"", ""8"", ""PROPAEN"", ""\u20ac15"", ""8e""]","[0.318, 0.925, 0.69, 0.379, 0.106]"
+14_43,542501,back_right,6630,data\ws6_crops\14_43_542501_back_right_0006630.jpg,inv,[],[]
+14_43,542501,back_right,6642,data\ws6_crops\14_43_542501_back_right_0006642.jpg,inv,[],[]
+14_43,542501,back_right,6654,data\ws6_crops\14_43_542501_back_right_0006654.jpg,inv,[],[]
+14_43,542502,back_right,6732,data\ws6_crops\14_43_542502_back_right_0006732.jpg,inv,[],[]
+14_43,542502,back_right,6750,data\ws6_crops\14_43_542502_back_right_0006750.jpg,inv,[],[]
+14_43,542502,back_right,6774,data\ws6_crops\14_43_542502_back_right_0006774.jpg,inv,[],[]
+14_43,542503,back_right,6888,data\ws6_crops\14_43_542503_back_right_0006888.jpg,inv,"[""ce""]",[0.053]
+14_43,542507,back_right,7320,data\ws6_crops\14_43_542507_back_right_0007320.jpg,inv,[],[]
+14_43,542507,back_right,7341,data\ws6_crops\14_43_542507_back_right_0007341.jpg,inv,[],[]
+14_43,542508,back_right,7428,data\ws6_crops\14_43_542508_back_right_0007428.jpg,inv,[],[]
+14_43,542508,back_right,7440,data\ws6_crops\14_43_542508_back_right_0007440.jpg,inv,[],[]
+14_43,542508,back_right,7452,data\ws6_crops\14_43_542508_back_right_0007452.jpg,inv,"[""0""]",[0.255]
+14_43,542510,back_right,7635,data\ws6_crops\14_43_542510_back_right_0007635.jpg,inv,[],[]
+14_43,542510,back_right,7653,data\ws6_crops\14_43_542510_back_right_0007653.jpg,inv,[],[]
+14_43,542513,back_right,7962,data\ws6_crops\14_43_542513_back_right_0007962.jpg,inv,[],[]
+14_43,542513,back_right,7977,data\ws6_crops\14_43_542513_back_right_0007977.jpg,inv,[],[]
+14_43,542514,back_right,8022,data\ws6_crops\14_43_542514_back_right_0008022.jpg,inv,"[""IMAGAZ""]",[0.449]
+14_43,542514,back_right,8037,data\ws6_crops\14_43_542514_back_right_0008037.jpg,inv,"[""k""]",[0.027]
+14_43,542514,back_right,8067,data\ws6_crops\14_43_542514_back_right_0008067.jpg,inv,"[""PROP""]",[0.743]
+14_43,542515,back_right,8178,data\ws6_crops\14_43_542515_back_right_0008178.jpg,inv,[],[]
+14_43,542515,back_right,8190,data\ws6_crops\14_43_542515_back_right_0008190.jpg,inv,[],[]
+14_43,542515,back_right,8202,data\ws6_crops\14_43_542515_back_right_0008202.jpg,inv,[],[]
+14_43,542516,back_right,8253,data\ws6_crops\14_43_542516_back_right_0008253.jpg,inv,[],[]
+14_43,542516,back_right,8277,data\ws6_crops\14_43_542516_back_right_0008277.jpg,inv,[],[]
+14_43,542516,back_right,8289,data\ws6_crops\14_43_542516_back_right_0008289.jpg,inv,[],[]
+14_43,542518,back_right,8511,data\ws6_crops\14_43_542518_back_right_0008511.jpg,inv,[],[]
+14_43,542518,back_right,8529,data\ws6_crops\14_43_542518_back_right_0008529.jpg,inv,"[""{RIMAO""]",[0.172]
+14_43,542518,back_right,8541,data\ws6_crops\14_43_542518_back_right_0008541.jpg,inv,"[""0""]",[0.089]
+14_43,542519,back_right,8571,data\ws6_crops\14_43_542519_back_right_0008571.jpg,inv,[],[]
+14_43,542519,back_right,8586,data\ws6_crops\14_43_542519_back_right_0008586.jpg,inv,[],[]
+14_43,542519,back_right,8598,data\ws6_crops\14_43_542519_back_right_0008598.jpg,inv,[],[]
+14_43,542520,back_right,8670,data\ws6_crops\14_43_542520_back_right_0008670.jpg,inv,[],[]
+14_43,542520,back_right,8703,data\ws6_crops\14_43_542520_back_right_0008703.jpg,inv,[],[]
+14_43,542520,back_right,8715,data\ws6_crops\14_43_542520_back_right_0008715.jpg,inv,[],[]
+14_43,542522,back_right,8850,data\ws6_crops\14_43_542522_back_right_0008850.jpg,inv,[],[]
+14_43,542522,back_right,8865,data\ws6_crops\14_43_542522_back_right_0008865.jpg,inv,[],[]
+14_43,542522,back_right,8877,data\ws6_crops\14_43_542522_back_right_0008877.jpg,inv,[],[]
+14_43,542524,back_right,9051,data\ws6_crops\14_43_542524_back_right_0009051.jpg,inv,"[""P"", ""IMAGA""]","[0.012, 0.912]"
+14_43,542524,back_right,9072,data\ws6_crops\14_43_542524_back_right_0009072.jpg,inv,"[""(6"", ""RRiMAGA""]","[0.09, 0.153]"
+14_43,542524,back_right,9093,data\ws6_crops\14_43_542524_back_right_0009093.jpg,inv,"[""JPANE""]",[0.283]
+14_43,542527,back_right,9291,data\ws6_crops\14_43_542527_back_right_0009291.jpg,inv,[],[]
+14_43,542528,back_right,9420,data\ws6_crops\14_43_542528_back_right_0009420.jpg,inv,[],[]
+14_43,542528,back_right,9438,data\ws6_crops\14_43_542528_back_right_0009438.jpg,inv,[],[]
+14_43,542529,back_right,9498,data\ws6_crops\14_43_542529_back_right_0009498.jpg,inv,[],[]
+14_43,542529,back_right,9525,data\ws6_crops\14_43_542529_back_right_0009525.jpg,inv,[],[]
+14_43,542529,back_right,9537,data\ws6_crops\14_43_542529_back_right_0009537.jpg,inv,[],[]
+14_43,542531,back_right,9714,data\ws6_crops\14_43_542531_back_right_0009714.jpg,inv,[],[]
+14_43,542531,back_right,9732,data\ws6_crops\14_43_542531_back_right_0009732.jpg,inv,[],[]
+14_43,542532,back_right,9816,data\ws6_crops\14_43_542532_back_right_0009816.jpg,inv,[],[]
+14_43,542534,back_right,9879,data\ws6_crops\14_43_542534_back_right_0009879.jpg,inv,"[""LMA""]",[0.318]
+14_43,542534,back_right,9891,data\ws6_crops\14_43_542534_back_right_0009891.jpg,inv,"[""rIMAGA""]",[0.605]
+14_43,542534,back_right,9903,data\ws6_crops\14_43_542534_back_right_0009903.jpg,inv,"[""MAGA""]",[0.844]
+14_43,542535,back_right,10014,data\ws6_crops\14_43_542535_back_right_0010014.jpg,inv,[],[]
+14_43,542535,back_right,10026,data\ws6_crops\14_43_542535_back_right_0010026.jpg,inv,[],[]
+14_43,542535,back_right,10038,data\ws6_crops\14_43_542535_back_right_0010038.jpg,inv,[],[]
+14_43,542536,back_right,10104,data\ws6_crops\14_43_542536_back_right_0010104.jpg,inv,[],[]
+14_43,542536,back_right,10125,data\ws6_crops\14_43_542536_back_right_0010125.jpg,inv,[],[]
+14_43,542536,back_right,10146,data\ws6_crops\14_43_542536_back_right_0010146.jpg,inv,[],[]
+14_43,542537,back_right,10200,data\ws6_crops\14_43_542537_back_right_0010200.jpg,inv,[],[]
+14_43,542537,back_right,10212,data\ws6_crops\14_43_542537_back_right_0010212.jpg,inv,[],[]
+14_43,542537,back_right,10227,data\ws6_crops\14_43_542537_back_right_0010227.jpg,inv,[],[]
+14_43,542538,back_right,10320,data\ws6_crops\14_43_542538_back_right_0010320.jpg,inv,[],[]
+14_43,542539,back_right,10362,data\ws6_crops\14_43_542539_back_right_0010362.jpg,inv,"[""PRIMA""]",[0.99]
+14_43,542539,back_right,10374,data\ws6_crops\14_43_542539_back_right_0010374.jpg,inv,"[""PRIMAC""]",[0.94]
+14_43,542539,back_right,10386,data\ws6_crops\14_43_542539_back_right_0010386.jpg,inv,"[""PRIMAG""]",[0.921]
+14_43,542541,back_right,10629,data\ws6_crops\14_43_542541_back_right_0010629.jpg,inv,"[""83"", ""0""]","[0.53, 0.348]"
+14_43,542541,back_right,10641,data\ws6_crops\14_43_542541_back_right_0010641.jpg,inv,"[""8"", ""EZE1""]","[0.789, 0.106]"
+14_43,542542,back_right,10671,data\ws6_crops\14_43_542542_back_right_0010671.jpg,inv,"[""RIMA""]",[0.901]
+14_43,542542,back_right,10683,data\ws6_crops\14_43_542542_back_right_0010683.jpg,inv,"[""MMAGAZ""]",[0.912]
+14_43,542542,back_right,10695,data\ws6_crops\14_43_542542_back_right_0010695.jpg,inv,"[""AMAGAZ""]",[0.628]
+14_43,542543,back_right,10845,data\ws6_crops\14_43_542543_back_right_0010845.jpg,inv,"[""~"", ""9""]","[0.249, 0.277]"
+14_43,542543,back_right,10860,data\ws6_crops\14_43_542543_back_right_0010860.jpg,inv,[],[]
+14_43,542544,back_right,10968,data\ws6_crops\14_43_542544_back_right_0010968.jpg,inv,[],[]
+14_43,542544,back_right,10986,data\ws6_crops\14_43_542544_back_right_0010986.jpg,inv,[],[]
+14_43,542545,back_right,11052,data\ws6_crops\14_43_542545_back_right_0011052.jpg,inv,"[""PRS""]",[0.061]
+14_43,542545,back_right,11064,data\ws6_crops\14_43_542545_back_right_0011064.jpg,inv,"[""89"", ""DPAN"", ""3""]","[0.099, 0.865, 0.151]"
+14_43,542546,back_right,11136,data\ws6_crops\14_43_542546_back_right_0011136.jpg,inv,[],[]
+14_43,542546,back_right,11148,data\ws6_crops\14_43_542546_back_right_0011148.jpg,inv,[],[]
+14_43,542546,back_right,11160,data\ws6_crops\14_43_542546_back_right_0011160.jpg,inv,[],[]
+14_43,542547,back_right,11241,data\ws6_crops\14_43_542547_back_right_0011241.jpg,inv,[],[]
+14_43,542547,back_right,11253,data\ws6_crops\14_43_542547_back_right_0011253.jpg,inv,[],[]
+14_43,542547,back_right,11265,data\ws6_crops\14_43_542547_back_right_0011265.jpg,inv,[],[]
+14_43,542549,back_right,11415,data\ws6_crops\14_43_542549_back_right_0011415.jpg,inv,[],[]
+14_43,542549,back_right,11430,data\ws6_crops\14_43_542549_back_right_0011430.jpg,inv,"[""PR""]",[0.878]
+14_43,542549,back_right,11445,data\ws6_crops\14_43_542549_back_right_0011445.jpg,inv,"[""PR""]",[0.998]
+14_43,542550,back_right,11523,data\ws6_crops\14_43_542550_back_right_0011523.jpg,inv,[],[]
+14_43,542550,back_right,11541,data\ws6_crops\14_43_542550_back_right_0011541.jpg,inv,[],[]
+14_43,542550,back_right,11556,data\ws6_crops\14_43_542550_back_right_0011556.jpg,inv,[],[]
+14_43,542551,back_right,11607,data\ws6_crops\14_43_542551_back_right_0011607.jpg,inv,[],[]
+14_43,542551,back_right,11628,data\ws6_crops\14_43_542551_back_right_0011628.jpg,inv,[],[]
+14_43,542551,back_right,11640,data\ws6_crops\14_43_542551_back_right_0011640.jpg,inv,[],[]
+14_43,542552,back_right,11700,data\ws6_crops\14_43_542552_back_right_0011700.jpg,inv,[],[]
+14_43,542552,back_right,11712,data\ws6_crops\14_43_542552_back_right_0011712.jpg,inv,[],[]
+14_43,542552,back_right,11733,data\ws6_crops\14_43_542552_back_right_0011733.jpg,inv,"[""172""]",[0.114]
+14_43,542553,back_right,11793,data\ws6_crops\14_43_542553_back_right_0011793.jpg,inv,[],[]
+14_43,542553,back_right,11805,data\ws6_crops\14_43_542553_back_right_0011805.jpg,inv,[],[]
+14_43,542554,back_right,11844,data\ws6_crops\14_43_542554_back_right_0011844.jpg,inv,"[""Zla""]",[0.003]
+14_43,542554,back_right,11862,data\ws6_crops\14_43_542554_back_right_0011862.jpg,inv,[],[]
+14_43,542554,back_right,11874,data\ws6_crops\14_43_542554_back_right_0011874.jpg,inv,[],[]
+14_43,542555,back_right,11937,data\ws6_crops\14_43_542555_back_right_0011937.jpg,inv,[],[]
+14_43,542555,back_right,11949,data\ws6_crops\14_43_542555_back_right_0011949.jpg,inv,[],[]
+14_43,542555,back_right,11961,data\ws6_crops\14_43_542555_back_right_0011961.jpg,inv,[],[]
+14_43,542556,back_right,11994,data\ws6_crops\14_43_542556_back_right_0011994.jpg,inv,"[""Rin""]",[0.775]
+14_43,542556,back_right,12009,data\ws6_crops\14_43_542556_back_right_0012009.jpg,inv,"[""(O"", ""PRIM_"", ""3A""]","[0.311, 0.888, 0.963]"
+14_43,542556,back_right,12060,data\ws6_crops\14_43_542556_back_right_0012060.jpg,inv,[],[]
+14_43,542557,back_right,12114,data\ws6_crops\14_43_542557_back_right_0012114.jpg,inv,[],[]
+14_43,542557,back_right,12144,data\ws6_crops\14_43_542557_back_right_0012144.jpg,inv,[],[]
+14_43,542557,back_right,12156,data\ws6_crops\14_43_542557_back_right_0012156.jpg,inv,[],[]
+14_43,542558,back_right,12207,data\ws6_crops\14_43_542558_back_right_0012207.jpg,inv,[],[]
+14_43,542558,back_right,12219,data\ws6_crops\14_43_542558_back_right_0012219.jpg,inv,[],[]
+14_43,542558,back_right,12234,data\ws6_crops\14_43_542558_back_right_0012234.jpg,inv,[],[]
+14_43,542559,back_right,12267,data\ws6_crops\14_43_542559_back_right_0012267.jpg,inv,"[""k"", ""4"", ""PRIMAGA""]","[0.306, 0.046, 0.834]"
+14_43,542559,back_right,12288,data\ws6_crops\14_43_542559_back_right_0012288.jpg,inv,[],[]
+14_43,542559,back_right,12315,data\ws6_crops\14_43_542559_back_right_0012315.jpg,inv,[],[]
+14_43,542560,back_right,12384,data\ws6_crops\14_43_542560_back_right_0012384.jpg,inv,"[""2"", ""PROPA"", ""da""]","[0.184, 0.841, 0.017]"
+14_43,542560,back_right,12417,data\ws6_crops\14_43_542560_back_right_0012417.jpg,inv,"[""RQpa:""]",[0.116]
+14_43,542560,back_right,12429,data\ws6_crops\14_43_542560_back_right_0012429.jpg,inv,[],[]
+14_43,542562,back_right,12474,data\ws6_crops\14_43_542562_back_right_0012474.jpg,inv,"[""8"", ""PROPE"", ""E""]","[0.808, 0.185, 0.006]"
+14_43,542562,back_right,12486,data\ws6_crops\14_43_542562_back_right_0012486.jpg,inv,"[""E"", ""Kal"", ""PROPALL""]","[0.061, 0.004, 0.771]"
+14_43,542562,back_right,12498,data\ws6_crops\14_43_542562_back_right_0012498.jpg,inv,"[""PROP""]",[0.971]
+14_43,542563,back_right,12657,data\ws6_crops\14_43_542563_back_right_0012657.jpg,inv,[],[]
+14_43,542563,back_right,12672,data\ws6_crops\14_43_542563_back_right_0012672.jpg,inv,[],[]
+14_43,542563,back_right,12684,data\ws6_crops\14_43_542563_back_right_0012684.jpg,inv,[],[]
+14_43,542564,back_right,12741,data\ws6_crops\14_43_542564_back_right_0012741.jpg,inv,[],[]
+14_43,542564,back_right,12753,data\ws6_crops\14_43_542564_back_right_0012753.jpg,inv,[],[]
+14_43,542566,back_right,12921,data\ws6_crops\14_43_542566_back_right_0012921.jpg,inv,[],[]
+14_43,542566,back_right,12933,data\ws6_crops\14_43_542566_back_right_0012933.jpg,inv,"[""0"", ""7""]","[0.051, 0.233]"
+14_43,542566,back_right,12948,data\ws6_crops\14_43_542566_back_right_0012948.jpg,inv,[],[]
+14_43,542567,back_right,13005,data\ws6_crops\14_43_542567_back_right_0013005.jpg,inv,[],[]
+14_43,542567,back_right,13017,data\ws6_crops\14_43_542567_back_right_0013017.jpg,inv,"[""A""]",[0.004]
+14_43,542567,back_right,13029,data\ws6_crops\14_43_542567_back_right_0013029.jpg,inv,[],[]
+14_43,542568,back_right,13152,data\ws6_crops\14_43_542568_back_right_0013152.jpg,inv,"[""PROPAAN"", ""Barta"", ""\u20ac15\"""", ""Suskp"", ""2"", ""2""]","[0.865, 0.028, 0.791, 0.017, 0.119, 0.548]"
+14_43,542568,back_right,13167,data\ws6_crops\14_43_542568_back_right_0013167.jpg,inv,"[""5"", ""Beorice"", ""{15"", ""S4385"", ""Co46""]","[0.172, 0.002, 0.431, 0.023, 0.059]"
+14_43,542568,back_right,13182,data\ws6_crops\14_43_542568_back_right_0013182.jpg,inv,"[""8"", ""&""]","[0.138, 0.077]"
+14_43,542569,back_right,13209,data\ws6_crops\14_43_542569_back_right_0013209.jpg,inv,"[""8""]",[0.101]
+14_43,542569,back_right,13230,data\ws6_crops\14_43_542569_back_right_0013230.jpg,inv,"[""R""]",[0.226]
+14_43,542569,back_right,13242,data\ws6_crops\14_43_542569_back_right_0013242.jpg,inv,[],[]
+14_43,542571,back_right,13392,data\ws6_crops\14_43_542571_back_right_0013392.jpg,inv,"[""MAGAZ""]",[0.998]
+14_43,542571,back_right,13404,data\ws6_crops\14_43_542571_back_right_0013404.jpg,inv,"[""K"", ""3"", ""R""]","[0.24, 0.231, 0.133]"
+14_43,542571,back_right,13446,data\ws6_crops\14_43_542571_back_right_0013446.jpg,inv,"[""Cd""]",[0.04]
+14_43,542576,back_right,13833,data\ws6_crops\14_43_542576_back_right_0013833.jpg,inv,"[""Ppopa""]",[0.306]
+14_43,542576,back_right,13845,data\ws6_crops\14_43_542576_back_right_0013845.jpg,inv,"[""PROPAN"", ""NPAAN""]","[0.871, 0.158]"
+14_43,542576,back_right,13860,data\ws6_crops\14_43_542576_back_right_0013860.jpg,inv,"[""PROPAN"", ""4""]","[0.999, 0.533]"
+14_43,542577,back_right,13947,data\ws6_crops\14_43_542577_back_right_0013947.jpg,inv,[],[]
+14_43,542577,back_right,13959,data\ws6_crops\14_43_542577_back_right_0013959.jpg,inv,[],[]
+14_43,542577,back_right,13971,data\ws6_crops\14_43_542577_back_right_0013971.jpg,inv,[],[]
+14_43,542578,back_right,14073,data\ws6_crops\14_43_542578_back_right_0014073.jpg,inv,"[""6"", ""675""]","[0.277, 0.496]"
+14_43,542578,back_right,14088,data\ws6_crops\14_43_542578_back_right_0014088.jpg,inv,[],[]
+14_43,542581,back_right,14310,data\ws6_crops\14_43_542581_back_right_0014310.jpg,inv,[],[]
+14_43,542581,back_right,14322,data\ws6_crops\14_43_542581_back_right_0014322.jpg,inv,[],[]
+14_43,542582,back_right,14418,data\ws6_crops\14_43_542582_back_right_0014418.jpg,inv,"[""2"", ""Un196""]","[0.163, 0.341]"
+14_43,542582,back_right,14445,data\ws6_crops\14_43_542582_back_right_0014445.jpg,inv,[],[]
+14_43,542582,back_right,14460,data\ws6_crops\14_43_542582_back_right_0014460.jpg,inv,"[""2"", ""PPANE""]","[0.141, 0.497]"
+14_43,542583,back_right,14562,data\ws6_crops\14_43_542583_back_right_0014562.jpg,inv,[],[]
+14_43,542583,back_right,14574,data\ws6_crops\14_43_542583_back_right_0014574.jpg,inv,"[""20"", ""8""]","[0.278, 0.285]"
+14_43,542585,back_right,14703,data\ws6_crops\14_43_542585_back_right_0014703.jpg,inv,"[""PRIM""]",[1.0]
+14_43,542585,back_right,14718,data\ws6_crops\14_43_542585_back_right_0014718.jpg,inv,"[""M"", ""PRIMA""]","[0.023, 0.658]"
+14_43,542585,back_right,14730,data\ws6_crops\14_43_542585_back_right_0014730.jpg,inv,"[""3"", ""Pi""]","[0.226, 0.195]"
+14_43,542587,back_right,14904,data\ws6_crops\14_43_542587_back_right_0014904.jpg,inv,"[""R""]",[0.087]
+14_43,542587,back_right,14919,data\ws6_crops\14_43_542587_back_right_0014919.jpg,inv,"[""4""]",[0.482]
+14_43,542588,back_right,15039,data\ws6_crops\14_43_542588_back_right_0015039.jpg,inv,[],[]
+14_43,542588,back_right,15060,data\ws6_crops\14_43_542588_back_right_0015060.jpg,inv,[],[]
+14_43,542588,back_right,15072,data\ws6_crops\14_43_542588_back_right_0015072.jpg,inv,[],[]
+14_43,542589,back_right,15135,data\ws6_crops\14_43_542589_back_right_0015135.jpg,inv,[],[]
+14_43,542589,back_right,15147,data\ws6_crops\14_43_542589_back_right_0015147.jpg,inv,[],[]
+14_43,542589,back_right,15159,data\ws6_crops\14_43_542589_back_right_0015159.jpg,inv,"[""PQ""]",[0.127]
+14_43,542590,back_right,15240,data\ws6_crops\14_43_542590_back_right_0015240.jpg,inv,[],[]
+14_43,542590,back_right,15255,data\ws6_crops\14_43_542590_back_right_0015255.jpg,inv,[],[]
+14_43,542591,back_right,15375,data\ws6_crops\14_43_542591_back_right_0015375.jpg,inv,"[""55"", ""PROPAAN"", ""Balnto z"", ""\u20ac15"", ""Sanege?"", ""8o433k2"", ""pte"", ""2"", ""(""]","[0.729, 0.916, 0.027, 0.94, 0.062, 0.011, 0.117, 0.865, 0.226]"
+14_43,542593,back_right,15555,data\ws6_crops\14_43_542593_back_right_0015555.jpg,inv,[],[]
+14_43,542593,back_right,15567,data\ws6_crops\14_43_542593_back_right_0015567.jpg,inv,"[""Peor""]",[0.227]
+14_43,542594,back_right,15648,data\ws6_crops\14_43_542594_back_right_0015648.jpg,inv,[],[]
+14_43,542594,back_right,15669,data\ws6_crops\14_43_542594_back_right_0015669.jpg,inv,[],[]
+14_43,542594,back_right,15681,data\ws6_crops\14_43_542594_back_right_0015681.jpg,inv,[],[]
+14_43,542595,back_right,15783,data\ws6_crops\14_43_542595_back_right_0015783.jpg,inv,"[""HAGAZ""]",[0.508]
+14_43,542595,back_right,15795,data\ws6_crops\14_43_542595_back_right_0015795.jpg,inv,"[""AGAZ""]",[0.991]
+14_43,542596,back_right,15864,data\ws6_crops\14_43_542596_back_right_0015864.jpg,inv,"[""{"", ""2"", ""PROPAAN"", ""Dolici""]","[0.319, 0.097, 0.985, 0.005]"
+14_43,542596,back_right,15876,data\ws6_crops\14_43_542596_back_right_0015876.jpg,inv,"[""OPA""]",[0.437]
+14_43,542596,back_right,15888,data\ws6_crops\14_43_542596_back_right_0015888.jpg,inv,"[""Propl""]",[0.348]
+14_43,542598,back_right,16047,data\ws6_crops\14_43_542598_back_right_0016047.jpg,inv,[],[]
+14_43,542598,back_right,16062,data\ws6_crops\14_43_542598_back_right_0016062.jpg,inv,[],[]
+14_43,542598,back_right,16074,data\ws6_crops\14_43_542598_back_right_0016074.jpg,inv,"[""PRO""]",[0.776]
+14_43,542599,back_right,16125,data\ws6_crops\14_43_542599_back_right_0016125.jpg,inv,[],[]
+14_43,542599,back_right,16155,data\ws6_crops\14_43_542599_back_right_0016155.jpg,inv,[],[]
+14_43,542599,back_right,16173,data\ws6_crops\14_43_542599_back_right_0016173.jpg,inv,"[""8"", ""2""]","[0.191, 0.838]"
+14_43,542600,back_right,16266,data\ws6_crops\14_43_542600_back_right_0016266.jpg,inv,[],[]
+14_43,542601,back_right,16332,data\ws6_crops\14_43_542601_back_right_0016332.jpg,inv,[],[]
+14_43,542601,back_right,16356,data\ws6_crops\14_43_542601_back_right_0016356.jpg,inv,[],[]
+14_43,542601,back_right,16386,data\ws6_crops\14_43_542601_back_right_0016386.jpg,inv,[],[]
+14_43,542602,back_right,16473,data\ws6_crops\14_43_542602_back_right_0016473.jpg,inv,"[""%"", ""PRO""]","[0.326, 0.963]"
+14_43,542602,back_right,16485,data\ws6_crops\14_43_542602_back_right_0016485.jpg,inv,[],[]
+14_43,542602,back_right,16497,data\ws6_crops\14_43_542602_back_right_0016497.jpg,inv,[],[]
+14_43,542603,back_right,16509,data\ws6_crops\14_43_542603_back_right_0016509.jpg,inv,[],[]
+14_43,542603,back_right,16524,data\ws6_crops\14_43_542603_back_right_0016524.jpg,inv,[],[]
+14_43,542604,back_right,16644,data\ws6_crops\14_43_542604_back_right_0016644.jpg,inv,[],[]
+14_43,542604,back_right,16659,data\ws6_crops\14_43_542604_back_right_0016659.jpg,inv,[],[]
+14_43,542604,back_right,16674,data\ws6_crops\14_43_542604_back_right_0016674.jpg,inv,[],[]
+14_43,542605,back_right,16737,data\ws6_crops\14_43_542605_back_right_0016737.jpg,inv,"[""Pr""]",[0.806]
+14_43,542605,back_right,16749,data\ws6_crops\14_43_542605_back_right_0016749.jpg,inv,"[""TAR"", ""41;"", ""Drin""]","[0.998, 0.711, 0.627]"
+14_43,542605,back_right,16779,data\ws6_crops\14_43_542605_back_right_0016779.jpg,inv,[],[]
+14_43,542606,back_right,16821,data\ws6_crops\14_43_542606_back_right_0016821.jpg,inv,[],[]
+14_43,542606,back_right,16836,data\ws6_crops\14_43_542606_back_right_0016836.jpg,inv,[],[]
+14_43,542606,back_right,16848,data\ws6_crops\14_43_542606_back_right_0016848.jpg,inv,[],[]
+14_43,542512,front,7800,data\ws6_crops\14_43_542512_front_0007800.jpg,inv,"[""LE"", ""IAr\u20ac"", ""3024""]","[0.116, 0.007, 0.154]"
+14_43,542512,front,7821,data\ws6_crops\14_43_542512_front_0007821.jpg,inv,"[""X""]",[0.13]
+14_43,542513,front,7938,data\ws6_crops\14_43_542513_front_0007938.jpg,inv,[],[]
+14_43,542513,front,7953,data\ws6_crops\14_43_542513_front_0007953.jpg,inv,[],[]
+14_43,542513,front,7965,data\ws6_crops\14_43_542513_front_0007965.jpg,inv,[],[]
+14_43,542514,front,7992,data\ws6_crops\14_43_542514_front_0007992.jpg,inv,"[""615"", ""prim""]","[0.391, 0.362]"
+14_43,542514,front,8007,data\ws6_crops\14_43_542514_front_0008007.jpg,inv,"[""615\"""", ""^""]","[0.19, 0.457]"
+14_43,542514,front,8034,data\ws6_crops\14_43_542514_front_0008034.jpg,inv,"[""73eca""]",[0.014]
+14_43,542515,front,8118,data\ws6_crops\14_43_542515_front_0008118.jpg,inv,[],[]
+14_43,542515,front,8130,data\ws6_crops\14_43_542515_front_0008130.jpg,inv,[],[]
+14_43,542517,front,8337,data\ws6_crops\14_43_542517_front_0008337.jpg,inv,[],[]
+14_43,542519,front,8550,data\ws6_crops\14_43_542519_front_0008550.jpg,inv,[],[]
+14_43,542519,front,8562,data\ws6_crops\14_43_542519_front_0008562.jpg,inv,[],[]
+14_43,542519,front,8580,data\ws6_crops\14_43_542519_front_0008580.jpg,inv,[],[]
+14_43,542520,front,8658,data\ws6_crops\14_43_542520_front_0008658.jpg,inv,"[""UN 1965""]",[0.999]
+14_43,542520,front,8676,data\ws6_crops\14_43_542520_front_0008676.jpg,inv,"[""UN 1965""]",[0.919]
+14_43,542521,front,8766,data\ws6_crops\14_43_542521_front_0008766.jpg,inv,"[""62"", ""02c"", ""12 52""]","[0.402, 0.167, 0.154]"
+14_43,542521,front,8778,data\ws6_crops\14_43_542521_front_0008778.jpg,inv,"[""7"", ""123k46""]","[1.0, 0.089]"
+14_43,542521,front,8802,data\ws6_crops\14_43_542521_front_0008802.jpg,inv,[],[]
+14_43,542522,front,8832,data\ws6_crops\14_43_542522_front_0008832.jpg,inv,"[""31"", ""1""]","[0.243, 0.743]"
+14_43,542522,front,8844,data\ws6_crops\14_43_542522_front_0008844.jpg,inv,"[""12k""]",[0.09]
+14_43,542522,front,8856,data\ws6_crops\14_43_542522_front_0008856.jpg,inv,"[""125kg""]",[0.536]
+14_43,542523,front,8925,data\ws6_crops\14_43_542523_front_0008925.jpg,inv,[],[]
+14_43,542523,front,8937,data\ws6_crops\14_43_542523_front_0008937.jpg,inv,[],[]
+14_43,542525,front,9171,data\ws6_crops\14_43_542525_front_0009171.jpg,inv,[],[]
+14_43,542525,front,9192,data\ws6_crops\14_43_542525_front_0009192.jpg,inv,[],[]
+14_43,542525,front,9204,data\ws6_crops\14_43_542525_front_0009204.jpg,inv,[],[]
+14_43,542527,front,9252,data\ws6_crops\14_43_542527_front_0009252.jpg,inv,"[""{1""]",[0.061]
+14_43,542527,front,9270,data\ws6_crops\14_43_542527_front_0009270.jpg,inv,"[""PrLt"", ""815""]","[0.157, 0.367]"
+14_43,542527,front,9285,data\ws6_crops\14_43_542527_front_0009285.jpg,inv,"[""315""]",[0.551]
+14_43,542528,front,9366,data\ws6_crops\14_43_542528_front_0009366.jpg,inv,[],[]
+14_43,542528,front,9396,data\ws6_crops\14_43_542528_front_0009396.jpg,inv,[],[]
+14_43,542529,front,9468,data\ws6_crops\14_43_542529_front_0009468.jpg,inv,"[""J0ste""]",[0.011]
+14_43,542529,front,9480,data\ws6_crops\14_43_542529_front_0009480.jpg,inv,"[""z"", ""105k""]","[0.362, 0.428]"
+14_43,542529,front,9498,data\ws6_crops\14_43_542529_front_0009498.jpg,inv,[],[]
+14_43,542530,front,9582,data\ws6_crops\14_43_542530_front_0009582.jpg,inv,"[""Fe"", ""KG-"", ""2035"", ""P15""]","[0.01, 0.989, 1.0, 0.987]"
+14_43,542536,front,10107,data\ws6_crops\14_43_542536_front_0010107.jpg,inv,[],[]
+14_43,542536,front,10119,data\ws6_crops\14_43_542536_front_0010119.jpg,inv,[],[]
+14_43,542536,front,10131,data\ws6_crops\14_43_542536_front_0010131.jpg,inv,[],[]
+14_43,542538,front,10245,data\ws6_crops\14_43_542538_front_0010245.jpg,inv,[],[]
+14_43,542538,front,10257,data\ws6_crops\14_43_542538_front_0010257.jpg,inv,[],[]
+14_43,542538,front,10269,data\ws6_crops\14_43_542538_front_0010269.jpg,inv,[],[]
+14_43,542539,front,10380,data\ws6_crops\14_43_542539_front_0010380.jpg,inv,[],[]
+14_43,542539,front,10392,data\ws6_crops\14_43_542539_front_0010392.jpg,inv,[],[]
+14_43,542539,front,10404,data\ws6_crops\14_43_542539_front_0010404.jpg,inv,[],[]
+14_43,542540,front,10503,data\ws6_crops\14_43_542540_front_0010503.jpg,inv,"[""Ok""]",[0.761]
+14_43,542540,front,10527,data\ws6_crops\14_43_542540_front_0010527.jpg,inv,"[""4LCK"", ""Az""]","[0.195, 0.696]"
+14_43,542540,front,10539,data\ws6_crops\14_43_542540_front_0010539.jpg,inv,"[""G""]",[0.469]
+14_43,542541,front,10581,data\ws6_crops\14_43_542541_front_0010581.jpg,inv,[],[]
+14_43,542541,front,10593,data\ws6_crops\14_43_542541_front_0010593.jpg,inv,[],[]
+14_43,542543,front,10803,data\ws6_crops\14_43_542543_front_0010803.jpg,inv,[],[]
+14_43,542543,front,10821,data\ws6_crops\14_43_542543_front_0010821.jpg,inv,[],[]
+14_43,542544,front,10914,data\ws6_crops\14_43_542544_front_0010914.jpg,inv,"[""739 Pte"", ""09k""]","[0.24, 0.15]"
+14_43,542544,front,10929,data\ws6_crops\14_43_542544_front_0010929.jpg,inv,"[""\""10,8""]",[0.265]
+14_43,542546,front,11115,data\ws6_crops\14_43_542546_front_0011115.jpg,inv,[],[]
+14_43,542546,front,11127,data\ws6_crops\14_43_542546_front_0011127.jpg,inv,[],[]
+14_43,542547,front,11223,data\ws6_crops\14_43_542547_front_0011223.jpg,inv,"[""LE"", ""m"", ""815"", ""Isy"", ""UN965""]","[0.009, 0.052, 0.425, 0.232, 0.98]"
+14_43,542548,front,11322,data\ws6_crops\14_43_542548_front_0011322.jpg,inv,"[""615""]",[0.809]
+14_43,542548,front,11340,data\ws6_crops\14_43_542548_front_0011340.jpg,inv,"[""3"", ""\u20ac15""]","[0.006, 0.411]"
+14_43,542548,front,11355,data\ws6_crops\14_43_542548_front_0011355.jpg,inv,"[""TPAIN"", ""015""]","[0.257, 0.209]"
+14_43,542549,front,11424,data\ws6_crops\14_43_542549_front_0011424.jpg,inv,[],[]
+14_43,542549,front,11436,data\ws6_crops\14_43_542549_front_0011436.jpg,inv,[],[]
+14_43,542549,front,11451,data\ws6_crops\14_43_542549_front_0011451.jpg,inv,[],[]
+14_43,542550,front,11469,data\ws6_crops\14_43_542550_front_0011469.jpg,inv,[],[]
+14_43,542550,front,11484,data\ws6_crops\14_43_542550_front_0011484.jpg,inv,"[""31"", ""SAZ""]","[0.128, 0.5]"
+14_43,542551,front,11568,data\ws6_crops\14_43_542551_front_0011568.jpg,inv,"[""\u20ac15""]",[0.708]
+14_43,542551,front,11580,data\ws6_crops\14_43_542551_front_0011580.jpg,inv,"[""PRORAAT"", ""\u20ac15""]","[0.043, 0.525]"
+14_43,542551,front,11592,data\ws6_crops\14_43_542551_front_0011592.jpg,inv,"[""PR@PAn"", ""\u20ac15"", ""'Ine""]","[0.1, 0.475, 0.089]"
+14_43,542552,front,11631,data\ws6_crops\14_43_542552_front_0011631.jpg,inv,"[""jua"", ""52"", ""TARE""]","[0.136, 0.563, 0.995]"
+14_43,542552,front,11649,data\ws6_crops\14_43_542552_front_0011649.jpg,inv,"[""A"", ""NiSo5"", ""TARE"", ""87""]","[0.031, 0.24, 0.907, 0.137]"
+14_43,542553,front,11751,data\ws6_crops\14_43_542553_front_0011751.jpg,inv,[],[]
+14_43,542553,front,11763,data\ws6_crops\14_43_542553_front_0011763.jpg,inv,[],[]
+14_43,542554,front,11808,data\ws6_crops\14_43_542554_front_0011808.jpg,inv,"[""215""]",[0.439]
+14_43,542554,front,11820,data\ws6_crops\14_43_542554_front_0011820.jpg,inv,"[""\u20ac15'"", ""BD"", ""Aen""]","[0.485, 0.029, 0.112]"
+14_43,542554,front,11832,data\ws6_crops\14_43_542554_front_0011832.jpg,inv,"[""015"", ""LE""]","[0.388, 0.002]"
+14_43,542556,front,12000,data\ws6_crops\14_43_542556_front_0012000.jpg,inv,[],[]
+14_43,542556,front,12018,data\ws6_crops\14_43_542556_front_0012018.jpg,inv,[],[]
+14_43,542556,front,12030,data\ws6_crops\14_43_542556_front_0012030.jpg,inv,[],[]
+14_43,542558,front,12183,data\ws6_crops\14_43_542558_front_0012183.jpg,inv,"[""O7""]",[0.086]
+14_43,542558,front,12213,data\ws6_crops\14_43_542558_front_0012213.jpg,inv,[],[]
+14_43,542558,front,12234,data\ws6_crops\14_43_542558_front_0012234.jpg,inv,[],[]
+14_43,542559,front,12276,data\ws6_crops\14_43_542559_front_0012276.jpg,inv,"[""I6"", ""4"", ""F"", ""4"", ""KS"", ""14"", ""Va"", ""103"", ""MAbaz"", ""22"", ""Ir-"", ""'aci"", ""78"", ""Va""]","[0.365, 0.206, 0.052, 0.259, 0.349, 0.159, 0.13, 0.18, 0.231, 0.54, 0.055, 0.085, 0.164, 0.202]"
+14_43,542559,front,12288,data\ws6_crops\14_43_542559_front_0012288.jpg,inv,"[""M ?"", ""64"", ""Ko"", ""0"", ""#WMACAZ"", ""IYA"", ""282"", ""n00/"", ""Oux"", ""miesh"", ""A"", ""Trsal"", ""16"", ""08a""]","[0.382, 0.285, 0.509, 0.323, 0.286, 0.037, 0.322, 0.226, 0.018, 0.013, 0.448, 0.046, 0.245, 0.074]"
+14_43,542559,front,12300,data\ws6_crops\14_43_542559_front_0012300.jpg,inv,"[""10 P"", ""Fc"", ""0"", ""\""RIMAGA"", ""Ie"", ""\""U"", ""Jin}"", ""2ord"", ""{mi"", ""#Jec1"", ""663""]","[0.457, 0.206, 0.867, 0.303, 0.013, 0.473, 0.03, 0.048, 0.069, 0.124, 0.145]"
+14_43,542560,front,12372,data\ws6_crops\14_43_542560_front_0012372.jpg,inv,"[""0""]",[0.131]
+14_43,542560,front,12384,data\ws6_crops\14_43_542560_front_0012384.jpg,inv,[],[]
+14_43,542560,front,12396,data\ws6_crops\14_43_542560_front_0012396.jpg,inv,[],[]
+14_43,542561,front,12375,data\ws6_crops\14_43_542561_front_0012375.jpg,inv,[],[]
+14_43,542561,front,12387,data\ws6_crops\14_43_542561_front_0012387.jpg,inv,[],[]
+14_43,542565,front,12774,data\ws6_crops\14_43_542565_front_0012774.jpg,inv,[],[]
+14_43,542565,front,12786,data\ws6_crops\14_43_542565_front_0012786.jpg,inv,[],[]
+14_43,542565,front,12798,data\ws6_crops\14_43_542565_front_0012798.jpg,inv,"[""75,5v""]",[0.295]
+14_43,542567,front,12960,data\ws6_crops\14_43_542567_front_0012960.jpg,inv,[],[]
+14_43,542567,front,12972,data\ws6_crops\14_43_542567_front_0012972.jpg,inv,[],[]
+14_43,542568,front,13101,data\ws6_crops\14_43_542568_front_0013101.jpg,inv,[],[]
+14_43,542568,front,13113,data\ws6_crops\14_43_542568_front_0013113.jpg,inv,[],[]
+14_43,542570,front,13338,data\ws6_crops\14_43_542570_front_0013338.jpg,inv,[],[]
+14_43,542570,front,13356,data\ws6_crops\14_43_542570_front_0013356.jpg,inv,"[""A""]",[0.679]
+14_43,542571,front,13389,data\ws6_crops\14_43_542571_front_0013389.jpg,inv,"[""Oi""]",[0.022]
+14_43,542571,front,13401,data\ws6_crops\14_43_542571_front_0013401.jpg,inv,[],[]
+14_43,542571,front,13413,data\ws6_crops\14_43_542571_front_0013413.jpg,inv,[],[]
+14_43,542572,front,13443,data\ws6_crops\14_43_542572_front_0013443.jpg,inv,"[""0""]",[0.343]
+14_43,542572,front,13464,data\ws6_crops\14_43_542572_front_0013464.jpg,inv,[],[]
+14_43,542575,front,13725,data\ws6_crops\14_43_542575_front_0013725.jpg,inv,"[""16 -"", ""315""]","[0.144, 0.182]"
+14_43,542575,front,13737,data\ws6_crops\14_43_542575_front_0013737.jpg,inv,[],[]
+14_43,542576,front,13791,data\ws6_crops\14_43_542576_front_0013791.jpg,inv,[],[]
+14_43,542576,front,13812,data\ws6_crops\14_43_542576_front_0013812.jpg,inv,"[""26""]",[0.02]
+14_43,542581,front,14304,data\ws6_crops\14_43_542581_front_0014304.jpg,inv,[],[]
+14_43,542581,front,14316,data\ws6_crops\14_43_542581_front_0014316.jpg,inv,[],[]
+14_43,542583,front,14484,data\ws6_crops\14_43_542583_front_0014484.jpg,inv,[],[]
+14_43,542583,front,14508,data\ws6_crops\14_43_542583_front_0014508.jpg,inv,[],[]
+14_43,542585,front,14709,data\ws6_crops\14_43_542585_front_0014709.jpg,inv,"[""3"", ""PRopee"", ""815""]","[0.334, 0.14, 0.295]"
+14_43,542585,front,14721,data\ws6_crops\14_43_542585_front_0014721.jpg,inv,"[""8""]",[0.165]
+14_43,542585,front,14733,data\ws6_crops\14_43_542585_front_0014733.jpg,inv,"[""8""]",[0.155]
+14_43,542586,front,14796,data\ws6_crops\14_43_542586_front_0014796.jpg,inv,[],[]
+14_43,542586,front,14808,data\ws6_crops\14_43_542586_front_0014808.jpg,inv,"[""JSt:"", ""Ton5""]","[0.122, 0.15]"
+14_43,542589,front,15126,data\ws6_crops\14_43_542589_front_0015126.jpg,inv,"[""F8"", ""JN1965""]","[0.186, 0.981]"
+14_43,542589,front,15138,data\ws6_crops\14_43_542589_front_0015138.jpg,inv,"[""8"", ""2"", ""P1sy TT"", ""UN1965""]","[0.853, 0.335, 0.107, 0.928]"
+14_43,542591,front,15321,data\ws6_crops\14_43_542591_front_0015321.jpg,inv,[],[]
+14_43,542591,front,15333,data\ws6_crops\14_43_542591_front_0015333.jpg,inv,[],[]
+14_43,542591,front,15351,data\ws6_crops\14_43_542591_front_0015351.jpg,inv,[],[]
+14_43,542592,front,15426,data\ws6_crops\14_43_542592_front_0015426.jpg,inv,"[""ok""]",[0.046]
+14_43,542592,front,15438,data\ws6_crops\14_43_542592_front_0015438.jpg,inv,[],[]
+14_43,542592,front,15456,data\ws6_crops\14_43_542592_front_0015456.jpg,inv,[],[]
+14_43,542594,front,15591,data\ws6_crops\14_43_542594_front_0015591.jpg,inv,[],[]
+14_43,542594,front,15603,data\ws6_crops\14_43_542594_front_0015603.jpg,inv,[],[]
+14_43,542594,front,15615,data\ws6_crops\14_43_542594_front_0015615.jpg,inv,[],[]
+14_43,542595,front,15690,data\ws6_crops\14_43_542595_front_0015690.jpg,inv,"[""AGAZ""]",[0.998]
+14_43,542595,front,15702,data\ws6_crops\14_43_542595_front_0015702.jpg,inv,[],[]
+14_43,542595,front,15729,data\ws6_crops\14_43_542595_front_0015729.jpg,inv,[],[]
+14_43,542596,front,15795,data\ws6_crops\14_43_542596_front_0015795.jpg,inv,[],[]
+14_43,542596,front,15807,data\ws6_crops\14_43_542596_front_0015807.jpg,inv,[],[]
+14_43,542596,front,15819,data\ws6_crops\14_43_542596_front_0015819.jpg,inv,[],[]
+14_43,542597,front,15918,data\ws6_crops\14_43_542597_front_0015918.jpg,inv,"[""104"", ""~rz""]","[0.103, 0.021]"
+14_43,542597,front,15930,data\ws6_crops\14_43_542597_front_0015930.jpg,inv,"[""v""]",[0.49]
+14_43,542600,front,16215,data\ws6_crops\14_43_542600_front_0016215.jpg,inv,[],[]
+14_43,542600,front,16230,data\ws6_crops\14_43_542600_front_0016230.jpg,inv,[],[]
+14_43,542600,front,16242,data\ws6_crops\14_43_542600_front_0016242.jpg,inv,[],[]
+14_43,542601,front,16335,data\ws6_crops\14_43_542601_front_0016335.jpg,inv,[],[]
+14_43,542601,front,16350,data\ws6_crops\14_43_542601_front_0016350.jpg,inv,[],[]
+14_43,542601,front,16374,data\ws6_crops\14_43_542601_front_0016374.jpg,inv,[],[]
+14_43,542602,front,16398,data\ws6_crops\14_43_542602_front_0016398.jpg,inv,[],[]
+14_43,542602,front,16416,data\ws6_crops\14_43_542602_front_0016416.jpg,inv,"[""2""]",[0.997]
+14_43,542603,front,16530,data\ws6_crops\14_43_542603_front_0016530.jpg,inv,[],[]
+14_43,542603,front,16542,data\ws6_crops\14_43_542603_front_0016542.jpg,inv,"[""15k\""""]",[0.313]
+14_43,542603,front,16557,data\ws6_crops\14_43_542603_front_0016557.jpg,inv,[],[]
+14_43,542604,front,16617,data\ws6_crops\14_43_542604_front_0016617.jpg,inv,[],[]
+14_43,542604,front,16629,data\ws6_crops\14_43_542604_front_0016629.jpg,inv,[],[]
+14_43,542605,front,16719,data\ws6_crops\14_43_542605_front_0016719.jpg,inv,"[""Jees""]",[0.279]
+14_43,542605,front,16737,data\ws6_crops\14_43_542605_front_0016737.jpg,inv,[],[]
+14_43,542605,front,16749,data\ws6_crops\14_43_542605_front_0016749.jpg,inv,[],[]
+14_43,542606,front,16809,data\ws6_crops\14_43_542606_front_0016809.jpg,inv,[],[]
+14_43,542606,front,16821,data\ws6_crops\14_43_542606_front_0016821.jpg,inv,[],[]
+14_43,542606,front,16839,data\ws6_crops\14_43_542606_front_0016839.jpg,inv,"[""A""]",[0.244]
+14_43,542607,front,16914,data\ws6_crops\14_43_542607_front_0016914.jpg,inv,"[""8"", ""0=""]","[0.251, 0.435]"
+14_43,542607,front,16932,data\ws6_crops\14_43_542607_front_0016932.jpg,inv,"[""1M"", ""2439 "", ""PLSY "", ""UN9S5 "", ""1919""]","[0.322, 0.464, 0.547, 0.503, 0.605]"
+14_55,42,back_left,3945,data\ws6_crops\14_55_000042_back_left_0003945.jpg,inv,[],[]
+14_55,42,back_left,3957,data\ws6_crops\14_55_000042_back_left_0003957.jpg,inv,"[""C"", ""816""]","[0.018, 0.265]"
+14_55,42,back_left,3969,data\ws6_crops\14_55_000042_back_left_0003969.jpg,inv,"[""536?"", ""87s""]","[0.108, 0.072]"
+14_55,43,back_left,4056,data\ws6_crops\14_55_000043_back_left_0004056.jpg,inv,"[""PRO"", ""ROPANE""]","[0.923, 0.984]"
+14_55,43,back_left,4071,data\ws6_crops\14_55_000043_back_left_0004071.jpg,inv,"[""Jes"", ""ROPAAN"", ""Jo5"", ""Peas"", ""015\"""", ""Ganeceld"", ""Cov84e""]","[0.003, 0.99, 0.004, 0.005, 0.419, 0.016, 0.004]"
+14_55,43,back_left,4083,data\ws6_crops\14_55_000043_back_left_0004083.jpg,inv,"[""AROne"", ""Deaac"", ""\u20ac15\"""", ""Seener"", ""Cd""]","[0.006, 0.004, 0.573, 0.003, 0.018]"
+14_55,44,back_left,4185,data\ws6_crops\14_55_000044_back_left_0004185.jpg,inv,[],[]
+14_55,45,back_left,4290,data\ws6_crops\14_55_000045_back_left_0004290.jpg,inv,[],[]
+14_55,45,back_left,4311,data\ws6_crops\14_55_000045_back_left_0004311.jpg,inv,"[""Fee""]",[0.033]
+14_55,46,back_left,4347,data\ws6_crops\14_55_000046_back_left_0004347.jpg,inv,[],[]
+14_55,46,back_left,4359,data\ws6_crops\14_55_000046_back_left_0004359.jpg,inv,"[""JPAI""]",[0.143]
+14_55,46,back_left,4371,data\ws6_crops\14_55_000046_back_left_0004371.jpg,inv,"[""35"", ""9"", ""PrOrl"", ""AN""]","[0.245, 0.095, 0.046, 0.902]"
+14_55,47,back_left,4470,data\ws6_crops\14_55_000047_back_left_0004470.jpg,inv,[],[]
+14_55,47,back_left,4482,data\ws6_crops\14_55_000047_back_left_0004482.jpg,inv,[],[]
+14_55,48,back_left,4554,data\ws6_crops\14_55_000048_back_left_0004554.jpg,inv,"[""8"", ""4e""]","[0.606, 0.029]"
+14_55,49,back_left,4617,data\ws6_crops\14_55_000049_back_left_0004617.jpg,inv,[],[]
+14_55,49,back_left,4632,data\ws6_crops\14_55_000049_back_left_0004632.jpg,inv,[],[]
+14_55,50,back_left,4638,data\ws6_crops\14_55_000050_back_left_0004638.jpg,inv,"[""PROPAN""]",[0.973]
+14_55,52,back_left,4791,data\ws6_crops\14_55_000052_back_left_0004791.jpg,inv,"[""PRIMA""]",[0.904]
+14_55,52,back_left,4803,data\ws6_crops\14_55_000052_back_left_0004803.jpg,inv,"[""X"", ""PRiMA""]","[0.164, 0.345]"
+14_55,52,back_left,4827,data\ws6_crops\14_55_000052_back_left_0004827.jpg,inv,[],[]
+14_55,53,back_left,4887,data\ws6_crops\14_55_000053_back_left_0004887.jpg,inv,[],[]
+14_55,53,back_left,4920,data\ws6_crops\14_55_000053_back_left_0004920.jpg,inv,[],[]
+14_55,53,back_left,4932,data\ws6_crops\14_55_000053_back_left_0004932.jpg,inv,[],[]
+14_55,57,back_left,5292,data\ws6_crops\14_55_000057_back_left_0005292.jpg,inv,[],[]
+14_55,57,back_left,5304,data\ws6_crops\14_55_000057_back_left_0005304.jpg,inv,[],[]
+14_55,57,back_left,5316,data\ws6_crops\14_55_000057_back_left_0005316.jpg,inv,[],[]
+14_55,58,back_left,5421,data\ws6_crops\14_55_000058_back_left_0005421.jpg,inv,[],[]
+14_55,58,back_left,5439,data\ws6_crops\14_55_000058_back_left_0005439.jpg,inv,[],[]
+14_55,59,back_left,5496,data\ws6_crops\14_55_000059_back_left_0005496.jpg,inv,[],[]
+14_55,59,back_left,5508,data\ws6_crops\14_55_000059_back_left_0005508.jpg,inv,[],[]
+14_55,59,back_left,5520,data\ws6_crops\14_55_000059_back_left_0005520.jpg,inv,[],[]
+14_55,60,back_left,5598,data\ws6_crops\14_55_000060_back_left_0005598.jpg,inv,[],[]
+14_55,60,back_left,5613,data\ws6_crops\14_55_000060_back_left_0005613.jpg,inv,[],[]
+14_55,60,back_left,5625,data\ws6_crops\14_55_000060_back_left_0005625.jpg,inv,[],[]
+14_55,62,back_left,5754,data\ws6_crops\14_55_000062_back_left_0005754.jpg,inv,[],[]
+14_55,63,back_left,5826,data\ws6_crops\14_55_000063_back_left_0005826.jpg,inv,"[""23"", ""QPAAR""]","[0.309, 0.473]"
+14_55,63,back_left,5844,data\ws6_crops\14_55_000063_back_left_0005844.jpg,inv,"[""65"", ""TOPANE"", ""PROPAR""]","[0.25, 0.673, 0.875]"
+14_55,64,back_left,5913,data\ws6_crops\14_55_000064_back_left_0005913.jpg,inv,[],[]
+14_55,64,back_left,5925,data\ws6_crops\14_55_000064_back_left_0005925.jpg,inv,[],[]
+14_55,64,back_left,5937,data\ws6_crops\14_55_000064_back_left_0005937.jpg,inv,[],[]
+14_55,65,back_left,5928,data\ws6_crops\14_55_000065_back_left_0005928.jpg,inv,"[""MAGAZ""]",[0.729]
+14_55,65,back_left,5940,data\ws6_crops\14_55_000065_back_left_0005940.jpg,inv,"[""R""]",[0.201]
+14_55,65,back_left,5958,data\ws6_crops\14_55_000065_back_left_0005958.jpg,inv,[],[]
+14_55,66,back_left,6003,data\ws6_crops\14_55_000066_back_left_0006003.jpg,inv,"[""8"", ""5"", ""PRIN""]","[0.275, 0.918, 0.983]"
+14_55,66,back_left,6015,data\ws6_crops\14_55_000066_back_left_0006015.jpg,inv,"[""P"", ""T"", ""PRoper"", ""8"", ""Pi y""]","[0.436, 0.838, 0.224, 0.404, 0.166]"
+14_55,66,back_left,6036,data\ws6_crops\14_55_000066_back_left_0006036.jpg,inv,"[""UN"", ""SL"", ""PROPAT"", ""8""]","[1.0, 0.052, 0.965, 0.107]"
+14_55,67,back_left,6159,data\ws6_crops\14_55_000067_back_left_0006159.jpg,inv,[],[]
+14_55,68,back_left,6231,data\ws6_crops\14_55_000068_back_left_0006231.jpg,inv,[],[]
+14_55,68,back_left,6243,data\ws6_crops\14_55_000068_back_left_0006243.jpg,inv,[],[]
+14_55,68,back_left,6255,data\ws6_crops\14_55_000068_back_left_0006255.jpg,inv,[],[]
+14_55,69,back_left,6354,data\ws6_crops\14_55_000069_back_left_0006354.jpg,inv,[],[]
+14_55,69,back_left,6366,data\ws6_crops\14_55_000069_back_left_0006366.jpg,inv,[],[]
+14_55,70,back_left,6435,data\ws6_crops\14_55_000070_back_left_0006435.jpg,inv,[],[]
+14_55,70,back_left,6447,data\ws6_crops\14_55_000070_back_left_0006447.jpg,inv,[],[]
+14_55,70,back_left,6459,data\ws6_crops\14_55_000070_back_left_0006459.jpg,inv,[],[]
+14_55,71,back_left,6489,data\ws6_crops\14_55_000071_back_left_0006489.jpg,inv,[],[]
+14_55,71,back_left,6501,data\ws6_crops\14_55_000071_back_left_0006501.jpg,inv,[],[]
+14_55,71,back_left,6513,data\ws6_crops\14_55_000071_back_left_0006513.jpg,inv,[],[]
+14_55,73,back_left,6624,data\ws6_crops\14_55_000073_back_left_0006624.jpg,inv,"[""""]",[0.0]
+14_55,73,back_left,6639,data\ws6_crops\14_55_000073_back_left_0006639.jpg,inv,"[""AGAZ""]",[0.821]
+14_55,73,back_left,6651,data\ws6_crops\14_55_000073_back_left_0006651.jpg,inv,"[""JAGAZ""]",[0.274]
+14_55,74,back_left,6771,data\ws6_crops\14_55_000074_back_left_0006771.jpg,inv,[],[]
+14_55,74,back_left,6789,data\ws6_crops\14_55_000074_back_left_0006789.jpg,inv,"[""3"", ""KG-2036"", ""10.6""]","[0.275, 0.689, 0.934]"
+14_55,74,back_left,6801,data\ws6_crops\14_55_000074_back_left_0006801.jpg,inv,"[""0"", ""XG-2036""]","[0.201, 0.637]"
+14_55,75,back_left,6804,data\ws6_crops\14_55_000075_back_left_0006804.jpg,inv,[],[]
+14_55,75,back_left,6828,data\ws6_crops\14_55_000075_back_left_0006828.jpg,inv,[],[]
+14_55,75,back_left,6840,data\ws6_crops\14_55_000075_back_left_0006840.jpg,inv,[],[]
+14_55,76,back_left,6873,data\ws6_crops\14_55_000076_back_left_0006873.jpg,inv,"[""PRIn""]",[0.571]
+14_55,76,back_left,6885,data\ws6_crops\14_55_000076_back_left_0006885.jpg,inv,"[""PRIMAC""]",[0.741]
+14_55,76,back_left,6903,data\ws6_crops\14_55_000076_back_left_0006903.jpg,inv,"[""1""]",[0.464]
+14_55,77,back_left,7005,data\ws6_crops\14_55_000077_back_left_0007005.jpg,inv,[],[]
+14_55,77,back_left,7017,data\ws6_crops\14_55_000077_back_left_0007017.jpg,inv,[],[]
+14_55,77,back_left,7032,data\ws6_crops\14_55_000077_back_left_0007032.jpg,inv,"[""K~""]",[0.031]
+14_55,78,back_left,7131,data\ws6_crops\14_55_000078_back_left_0007131.jpg,inv,[],[]
+14_55,78,back_left,7143,data\ws6_crops\14_55_000078_back_left_0007143.jpg,inv,"[""pr""]",[0.338]
+14_55,79,back_left,7173,data\ws6_crops\14_55_000079_back_left_0007173.jpg,inv,[],[]
+14_55,80,back_left,7242,data\ws6_crops\14_55_000080_back_left_0007242.jpg,inv,[],[]
+14_55,80,back_left,7254,data\ws6_crops\14_55_000080_back_left_0007254.jpg,inv,[],[]
+14_55,80,back_left,7278,data\ws6_crops\14_55_000080_back_left_0007278.jpg,inv,[],[]
+14_55,83,back_left,7506,data\ws6_crops\14_55_000083_back_left_0007506.jpg,inv,[],[]
+14_55,83,back_left,7527,data\ws6_crops\14_55_000083_back_left_0007527.jpg,inv,[],[]
+14_55,83,back_left,7542,data\ws6_crops\14_55_000083_back_left_0007542.jpg,inv,[],[]
+14_55,84,back_left,7593,data\ws6_crops\14_55_000084_back_left_0007593.jpg,inv,[],[]
+14_55,84,back_left,7614,data\ws6_crops\14_55_000084_back_left_0007614.jpg,inv,[],[]
+14_55,85,back_left,7674,data\ws6_crops\14_55_000085_back_left_0007674.jpg,inv,"[""J"", ""<"", ""0"", ""33""]","[0.295, 0.279, 0.26, 0.225]"
+14_55,85,back_left,7686,data\ws6_crops\14_55_000085_back_left_0007686.jpg,inv,"[""76"", ""41955""]","[0.327, 0.116]"
+14_55,85,back_left,7728,data\ws6_crops\14_55_000085_back_left_0007728.jpg,inv,"[""KGAZ""]",[0.544]
+14_55,86,back_left,7782,data\ws6_crops\14_55_000086_back_left_0007782.jpg,inv,[],[]
+14_55,86,back_left,7794,data\ws6_crops\14_55_000086_back_left_0007794.jpg,inv,[],[]
+14_55,87,back_left,7881,data\ws6_crops\14_55_000087_back_left_0007881.jpg,inv,"[""N"", ""PRO""]","[0.934, 0.93]"
+14_55,87,back_left,7893,data\ws6_crops\14_55_000087_back_left_0007893.jpg,inv,"[""A""]",[0.726]
+14_55,90,back_left,8157,data\ws6_crops\14_55_000090_back_left_0008157.jpg,inv,[],[]
+14_55,90,back_left,8172,data\ws6_crops\14_55_000090_back_left_0008172.jpg,inv,[],[]
+14_55,90,back_left,8193,data\ws6_crops\14_55_000090_back_left_0008193.jpg,inv,"[""1"", ""07""]","[0.166, 0.76]"
+14_55,91,back_left,8238,data\ws6_crops\14_55_000091_back_left_0008238.jpg,inv,[],[]
+14_55,91,back_left,8250,data\ws6_crops\14_55_000091_back_left_0008250.jpg,inv,[],[]
+14_55,93,back_left,8373,data\ws6_crops\14_55_000093_back_left_0008373.jpg,inv,[],[]
+14_55,93,back_left,8385,data\ws6_crops\14_55_000093_back_left_0008385.jpg,inv,"[""4""]",[0.923]
+14_55,93,back_left,8397,data\ws6_crops\14_55_000093_back_left_0008397.jpg,inv,[],[]
+14_55,94,back_left,8466,data\ws6_crops\14_55_000094_back_left_0008466.jpg,inv,"[""Aa"", ""Buiaan}"", ""Topnan"", ""MENGSEL"", ""'SS""]","[0.004, 0.102, 0.186, 0.471, 0.739]"
+14_55,94,back_left,8481,data\ws6_crops\14_55_000094_back_left_0008481.jpg,inv,"[""6"", ""1"", ""VEXSsEL"", ""7SS1"", "".6""]","[0.456, 0.1, 0.045, 0.057, 0.626]"
+14_55,95,back_left,8586,data\ws6_crops\14_55_000095_back_left_0008586.jpg,inv,[],[]
+14_55,95,back_left,8604,data\ws6_crops\14_55_000095_back_left_0008604.jpg,inv,[],[]
+14_55,96,back_left,8643,data\ws6_crops\14_55_000096_back_left_0008643.jpg,inv,[],[]
+14_55,96,back_left,8658,data\ws6_crops\14_55_000096_back_left_0008658.jpg,inv,[],[]
+14_55,96,back_left,8670,data\ws6_crops\14_55_000096_back_left_0008670.jpg,inv,"[""3ru""]",[0.051]
+14_55,97,back_left,8748,data\ws6_crops\14_55_000097_back_left_0008748.jpg,inv,[],[]
+14_55,97,back_left,8766,data\ws6_crops\14_55_000097_back_left_0008766.jpg,inv,[],[]
+14_55,98,back_left,8838,data\ws6_crops\14_55_000098_back_left_0008838.jpg,inv,[],[]
+14_55,98,back_left,8850,data\ws6_crops\14_55_000098_back_left_0008850.jpg,inv,[],[]
+14_55,98,back_left,8862,data\ws6_crops\14_55_000098_back_left_0008862.jpg,inv,[],[]
+14_55,99,back_left,8940,data\ws6_crops\14_55_000099_back_left_0008940.jpg,inv,[],[]
+14_55,99,back_left,8952,data\ws6_crops\14_55_000099_back_left_0008952.jpg,inv,[],[]
+14_55,99,back_left,8967,data\ws6_crops\14_55_000099_back_left_0008967.jpg,inv,[],[]
+14_55,100,back_left,9039,data\ws6_crops\14_55_000100_back_left_0009039.jpg,inv,"[""546-"", ""4""]","[0.863, 0.125]"
+14_55,100,back_left,9051,data\ws6_crops\14_55_000100_back_left_0009051.jpg,inv,[],[]
+14_55,102,back_left,9144,data\ws6_crops\14_55_000102_back_left_0009144.jpg,inv,"[""PRIM""]",[0.995]
+14_55,102,back_left,9159,data\ws6_crops\14_55_000102_back_left_0009159.jpg,inv,"[""Qa""]",[0.005]
+14_55,102,back_left,9198,data\ws6_crops\14_55_000102_back_left_0009198.jpg,inv,"[""464z"", ""Cir{""]","[0.221, 0.046]"
+14_55,103,back_left,9270,data\ws6_crops\14_55_000103_back_left_0009270.jpg,inv,[],[]
+14_55,103,back_left,9282,data\ws6_crops\14_55_000103_back_left_0009282.jpg,inv,[],[]
+14_55,104,back_left,9369,data\ws6_crops\14_55_000104_back_left_0009369.jpg,inv,"[""24"", ""4n""]","[0.292, 0.107]"
+14_55,104,back_left,9387,data\ws6_crops\14_55_000104_back_left_0009387.jpg,inv,[],[]
+14_55,104,back_left,9402,data\ws6_crops\14_55_000104_back_left_0009402.jpg,inv,[],[]
+14_55,105,back_left,9444,data\ws6_crops\14_55_000105_back_left_0009444.jpg,inv,[],[]
+14_55,105,back_left,9459,data\ws6_crops\14_55_000105_back_left_0009459.jpg,inv,"[""RRIMA""]",[0.863]
+14_55,105,back_left,9474,data\ws6_crops\14_55_000105_back_left_0009474.jpg,inv,"[""RIMAGA"", ""J""]","[0.496, 0.085]"
+14_55,106,back_left,9513,data\ws6_crops\14_55_000106_back_left_0009513.jpg,inv,"[""4""]",[0.049]
+14_55,106,back_left,9525,data\ws6_crops\14_55_000106_back_left_0009525.jpg,inv,"[""AGAZ""]",[0.974]
+14_55,106,back_left,9537,data\ws6_crops\14_55_000106_back_left_0009537.jpg,inv,"[""0""]",[0.202]
+14_55,108,back_left,9735,data\ws6_crops\14_55_000108_back_left_0009735.jpg,inv,[],[]
+14_55,108,back_left,9750,data\ws6_crops\14_55_000108_back_left_0009750.jpg,inv,[],[]
+14_55,108,back_left,9762,data\ws6_crops\14_55_000108_back_left_0009762.jpg,inv,[],[]
+14_55,109,back_left,9855,data\ws6_crops\14_55_000109_back_left_0009855.jpg,inv,"[""AN""]",[0.984]
+14_55,110,back_left,9921,data\ws6_crops\14_55_000110_back_left_0009921.jpg,inv,[],[]
+14_55,110,back_left,9939,data\ws6_crops\14_55_000110_back_left_0009939.jpg,inv,"[""0""]",[0.085]
+14_55,111,back_left,9918,data\ws6_crops\14_55_000111_back_left_0009918.jpg,inv,[],[]
+14_55,111,back_left,9930,data\ws6_crops\14_55_000111_back_left_0009930.jpg,inv,[],[]
+14_55,111,back_left,9942,data\ws6_crops\14_55_000111_back_left_0009942.jpg,inv,[],[]
+14_55,112,back_left,9957,data\ws6_crops\14_55_000112_back_left_0009957.jpg,inv,[],[]
+14_55,112,back_left,9969,data\ws6_crops\14_55_000112_back_left_0009969.jpg,inv,[],[]
+14_55,112,back_left,9996,data\ws6_crops\14_55_000112_back_left_0009996.jpg,inv,[],[]
+14_55,43,back_right,4023,data\ws6_crops\14_55_000043_back_right_0004023.jpg,inv,"[""Ga"", ""\u20ac15\"""", ""4c3l?"", ""I8""]","[0.15, 0.224, 0.01, 0.006]"
+14_55,45,back_right,4239,data\ws6_crops\14_55_000045_back_right_0004239.jpg,inv,[],[]
+14_55,45,back_right,4251,data\ws6_crops\14_55_000045_back_right_0004251.jpg,inv,[],[]
+14_55,47,back_right,4419,data\ws6_crops\14_55_000047_back_right_0004419.jpg,inv,[],[]
+14_55,47,back_right,4431,data\ws6_crops\14_55_000047_back_right_0004431.jpg,inv,"[""2""]",[0.911]
+14_55,47,back_right,4452,data\ws6_crops\14_55_000047_back_right_0004452.jpg,inv,"[""Iz""]",[0.209]
+14_55,49,back_right,4566,data\ws6_crops\14_55_000049_back_right_0004566.jpg,inv,[],[]
+14_55,49,back_right,4578,data\ws6_crops\14_55_000049_back_right_0004578.jpg,inv,[],[]
+14_55,51,back_right,4692,data\ws6_crops\14_55_000051_back_right_0004692.jpg,inv,"[""RIMAGA""]",[0.74]
+14_55,51,back_right,4704,data\ws6_crops\14_55_000051_back_right_0004704.jpg,inv,"[""RIMAGAZ""]",[0.979]
+14_55,52,back_right,4758,data\ws6_crops\14_55_000052_back_right_0004758.jpg,inv,[],[]
+14_55,52,back_right,4773,data\ws6_crops\14_55_000052_back_right_0004773.jpg,inv,[],[]
+14_55,52,back_right,4785,data\ws6_crops\14_55_000052_back_right_0004785.jpg,inv,[],[]
+14_55,53,back_right,4860,data\ws6_crops\14_55_000053_back_right_0004860.jpg,inv,[],[]
+14_55,53,back_right,4878,data\ws6_crops\14_55_000053_back_right_0004878.jpg,inv,[],[]
+14_55,57,back_right,5301,data\ws6_crops\14_55_000057_back_right_0005301.jpg,inv,[],[]
+14_55,57,back_right,5313,data\ws6_crops\14_55_000057_back_right_0005313.jpg,inv,[],[]
+14_55,57,back_right,5334,data\ws6_crops\14_55_000057_back_right_0005334.jpg,inv,[],[]
+14_55,58,back_right,5376,data\ws6_crops\14_55_000058_back_right_0005376.jpg,inv,[],[]
+14_55,58,back_right,5391,data\ws6_crops\14_55_000058_back_right_0005391.jpg,inv,[],[]
+14_55,59,back_right,5457,data\ws6_crops\14_55_000059_back_right_0005457.jpg,inv,[],[]
+14_55,59,back_right,5469,data\ws6_crops\14_55_000059_back_right_0005469.jpg,inv,[],[]
+14_55,59,back_right,5481,data\ws6_crops\14_55_000059_back_right_0005481.jpg,inv,[],[]
+14_55,60,back_right,5541,data\ws6_crops\14_55_000060_back_right_0005541.jpg,inv,[],[]
+14_55,60,back_right,5586,data\ws6_crops\14_55_000060_back_right_0005586.jpg,inv,"[""KG-2037"", ""p15y"", ""10.5""]","[0.751, 0.452, 0.722]"
+14_55,60,back_right,5598,data\ws6_crops\14_55_000060_back_right_0005598.jpg,inv,"[""K6-2037"", ""P1sy"", ""18.5""]","[0.613, 0.352, 0.124]"
+14_55,64,back_right,5859,data\ws6_crops\14_55_000064_back_right_0005859.jpg,inv,[],[]
+14_55,64,back_right,5871,data\ws6_crops\14_55_000064_back_right_0005871.jpg,inv,[],[]
+14_55,66,back_right,5970,data\ws6_crops\14_55_000066_back_right_0005970.jpg,inv,"[""1"", ""0""]","[0.086, 0.648]"
+14_55,66,back_right,5985,data\ws6_crops\14_55_000066_back_right_0005985.jpg,inv,"[""9"", ""Uw""]","[0.141, 0.104]"
+14_55,66,back_right,6003,data\ws6_crops\14_55_000066_back_right_0006003.jpg,inv,"[""2"", ""9""]","[0.704, 0.08]"
+14_55,68,back_right,6228,data\ws6_crops\14_55_000068_back_right_0006228.jpg,inv,[],[]
+14_55,68,back_right,6240,data\ws6_crops\14_55_000068_back_right_0006240.jpg,inv,[],[]
+14_55,69,back_right,6315,data\ws6_crops\14_55_000069_back_right_0006315.jpg,inv,[],[]
+14_55,69,back_right,6333,data\ws6_crops\14_55_000069_back_right_0006333.jpg,inv,[],[]
+14_55,70,back_right,6399,data\ws6_crops\14_55_000070_back_right_0006399.jpg,inv,[],[]
+14_55,70,back_right,6411,data\ws6_crops\14_55_000070_back_right_0006411.jpg,inv,[],[]
+14_55,70,back_right,6426,data\ws6_crops\14_55_000070_back_right_0006426.jpg,inv,[],[]
+14_55,74,back_right,6708,data\ws6_crops\14_55_000074_back_right_0006708.jpg,inv,[],[]
+14_55,74,back_right,6729,data\ws6_crops\14_55_000074_back_right_0006729.jpg,inv,[],[]
+14_55,74,back_right,6750,data\ws6_crops\14_55_000074_back_right_0006750.jpg,inv,"[""10,"", ""6 Kc-2036""]","[0.718, 0.365]"
+14_55,75,back_right,6780,data\ws6_crops\14_55_000075_back_right_0006780.jpg,inv,[],[]
+14_55,75,back_right,6795,data\ws6_crops\14_55_000075_back_right_0006795.jpg,inv,[],[]
+14_55,75,back_right,6810,data\ws6_crops\14_55_000075_back_right_0006810.jpg,inv,[],[]
+14_55,77,back_right,6981,data\ws6_crops\14_55_000077_back_right_0006981.jpg,inv,[],[]
+14_55,77,back_right,6999,data\ws6_crops\14_55_000077_back_right_0006999.jpg,inv,[],[]
+14_55,77,back_right,7011,data\ws6_crops\14_55_000077_back_right_0007011.jpg,inv,[],[]
+14_55,80,back_right,7191,data\ws6_crops\14_55_000080_back_right_0007191.jpg,inv,[],[]
+14_55,80,back_right,7212,data\ws6_crops\14_55_000080_back_right_0007212.jpg,inv,[],[]
+14_55,80,back_right,7224,data\ws6_crops\14_55_000080_back_right_0007224.jpg,inv,[],[]
+14_55,81,back_right,7323,data\ws6_crops\14_55_000081_back_right_0007323.jpg,inv,[],[]
+14_55,81,back_right,7335,data\ws6_crops\14_55_000081_back_right_0007335.jpg,inv,"[""L"", ""34"", ""SsbinO""]","[0.008, 0.31, 0.037]"
+14_55,83,back_right,7452,data\ws6_crops\14_55_000083_back_right_0007452.jpg,inv,[],[]
+14_55,83,back_right,7482,data\ws6_crops\14_55_000083_back_right_0007482.jpg,inv,[],[]
+14_55,83,back_right,7500,data\ws6_crops\14_55_000083_back_right_0007500.jpg,inv,[],[]
+14_55,85,back_right,7659,data\ws6_crops\14_55_000085_back_right_0007659.jpg,inv,"[""224""]",[0.373]
+14_55,85,back_right,7671,data\ws6_crops\14_55_000085_back_right_0007671.jpg,inv,"[""32237"", ""1"", ""HAG""]","[0.895, 0.613, 0.074]"
+14_55,85,back_right,7692,data\ws6_crops\14_55_000085_back_right_0007692.jpg,inv,"[""RIMAGAZ""]",[0.887]
+14_55,88,back_right,7929,data\ws6_crops\14_55_000088_back_right_0007929.jpg,inv,[],[]
+14_55,88,back_right,7944,data\ws6_crops\14_55_000088_back_right_0007944.jpg,inv,[],[]
+14_55,89,back_right,8025,data\ws6_crops\14_55_000089_back_right_0008025.jpg,inv,[],[]
+14_55,89,back_right,8037,data\ws6_crops\14_55_000089_back_right_0008037.jpg,inv,"[""GAZ""]",[0.997]
+14_55,89,back_right,8049,data\ws6_crops\14_55_000089_back_right_0008049.jpg,inv,"[""~RIMAGAZ""]",[0.814]
+14_55,90,back_right,8103,data\ws6_crops\14_55_000090_back_right_0008103.jpg,inv,[],[]
+14_55,90,back_right,8115,data\ws6_crops\14_55_000090_back_right_0008115.jpg,inv,"[""0""]",[0.09]
+14_55,92,back_right,8277,data\ws6_crops\14_55_000092_back_right_0008277.jpg,inv,[],[]
+14_55,92,back_right,8313,data\ws6_crops\14_55_000092_back_right_0008313.jpg,inv,[],[]
+14_55,92,back_right,8325,data\ws6_crops\14_55_000092_back_right_0008325.jpg,inv,[],[]
+14_55,100,back_right,8982,data\ws6_crops\14_55_000100_back_right_0008982.jpg,inv,[],[]
+14_55,100,back_right,8994,data\ws6_crops\14_55_000100_back_right_0008994.jpg,inv,[],[]
+14_55,102,back_right,9135,data\ws6_crops\14_55_000102_back_right_0009135.jpg,inv,"[""PR2""]",[0.469]
+14_55,102,back_right,9147,data\ws6_crops\14_55_000102_back_right_0009147.jpg,inv,"[""24""]",[0.427]
+14_55,102,back_right,9159,data\ws6_crops\14_55_000102_back_right_0009159.jpg,inv,"[""UN"", ""289"", ""PISY""]","[0.983, 0.167, 0.532]"
+14_55,103,back_right,9243,data\ws6_crops\14_55_000103_back_right_0009243.jpg,inv,[],[]
+14_55,103,back_right,9255,data\ws6_crops\14_55_000103_back_right_0009255.jpg,inv,[],[]
+14_55,111,back_right,9900,data\ws6_crops\14_55_000111_back_right_0009900.jpg,inv,[],[]
+14_55,41,front,3846,data\ws6_crops\14_55_000041_front_0003846.jpg,inv,[],[]
+14_55,44,front,4110,data\ws6_crops\14_55_000044_front_0004110.jpg,inv,[],[]
+14_55,44,front,4122,data\ws6_crops\14_55_000044_front_0004122.jpg,inv,[],[]
+14_55,44,front,4140,data\ws6_crops\14_55_000044_front_0004140.jpg,inv,[],[]
+14_55,45,front,4185,data\ws6_crops\14_55_000045_front_0004185.jpg,inv,[],[]
+14_55,45,front,4197,data\ws6_crops\14_55_000045_front_0004197.jpg,inv,[],[]
+14_55,45,front,4209,data\ws6_crops\14_55_000045_front_0004209.jpg,inv,[],[]
+14_55,46,front,4326,data\ws6_crops\14_55_000046_front_0004326.jpg,inv,[],[]
+14_55,46,front,4347,data\ws6_crops\14_55_000046_front_0004347.jpg,inv,[],[]
+14_55,46,front,4359,data\ws6_crops\14_55_000046_front_0004359.jpg,inv,[],[]
+14_55,47,front,4437,data\ws6_crops\14_55_000047_front_0004437.jpg,inv,[],[]
+14_55,47,front,4449,data\ws6_crops\14_55_000047_front_0004449.jpg,inv,[],[]
+14_55,47,front,4464,data\ws6_crops\14_55_000047_front_0004464.jpg,inv,[],[]
+14_55,48,front,4473,data\ws6_crops\14_55_000048_front_0004473.jpg,inv,[],[]
+14_55,48,front,4488,data\ws6_crops\14_55_000048_front_0004488.jpg,inv,[],[]
+14_55,48,front,4500,data\ws6_crops\14_55_000048_front_0004500.jpg,inv,[],[]
+14_55,49,front,4557,data\ws6_crops\14_55_000049_front_0004557.jpg,inv,[],[]
+14_55,49,front,4575,data\ws6_crops\14_55_000049_front_0004575.jpg,inv,[],[]
+14_55,49,front,4587,data\ws6_crops\14_55_000049_front_0004587.jpg,inv,[],[]
+14_55,51,front,4665,data\ws6_crops\14_55_000051_front_0004665.jpg,inv,"[""A 0167"", ""Phalr"", ""Ex"", ""09"", ""7017"", ""2025""]","[0.628, 0.177, 0.049, 0.226, 0.443, 0.695]"
+14_55,51,front,4677,data\ws6_crops\14_55_000051_front_0004677.jpg,inv,"[""JoNcu"", ""E""]","[0.003, 0.101]"
+14_55,52,front,4812,data\ws6_crops\14_55_000052_front_0004812.jpg,inv,"[""10 &"", ""10"", ""#RIMAGAZ"", ""cuf"", ""404"", ""24"", ""201704"", ""Fuh"", ""Verh"", ""1281"", ""Oesal"", ""16"", ""03y""]","[0.593, 0.124, 0.242, 0.102, 0.184, 0.143, 0.181, 0.018, 0.024, 0.035, 0.005, 0.584, 0.069]"
+14_55,52,front,4824,data\ws6_crops\14_55_000052_front_0004824.jpg,inv,"[""10 8"", ""4"", ""A"", ""6"", ""26"", ""~rimaGa"", ""9676"", ""14a"", ""Ec"", ""34x"", ""20,449"", ""94"", ""7651"", ""TecaL""]","[0.523, 0.931, 0.012, 0.499, 0.149, 0.223, 0.198, 0.122, 0.016, 0.009, 0.108, 0.021, 0.092, 0.016]"
+14_55,57,front,5274,data\ws6_crops\14_55_000057_front_0005274.jpg,inv,"[""1F""]",[0.882]
+14_55,57,front,5289,data\ws6_crops\14_55_000057_front_0005289.jpg,inv,"[""1F""]",[0.749]
+14_55,61,front,5607,data\ws6_crops\14_55_000061_front_0005607.jpg,inv,"[""KG 4"", ""406"", ""Aaee""]","[0.43, 0.176, 0.001]"
+14_55,61,front,5622,data\ws6_crops\14_55_000061_front_0005622.jpg,inv,"[""16"", ""Gnises""]","[0.204, 0.17]"
+14_55,63,front,5769,data\ws6_crops\14_55_000063_front_0005769.jpg,inv,[],[]
+14_55,63,front,5787,data\ws6_crops\14_55_000063_front_0005787.jpg,inv,[],[]
+14_55,64,front,5880,data\ws6_crops\14_55_000064_front_0005880.jpg,inv,[],[]
+14_55,65,front,5916,data\ws6_crops\14_55_000065_front_0005916.jpg,inv,[],[]
+14_55,65,front,5928,data\ws6_crops\14_55_000065_front_0005928.jpg,inv,[],[]
+14_55,65,front,5946,data\ws6_crops\14_55_000065_front_0005946.jpg,inv,[],[]
+14_55,66,front,5988,data\ws6_crops\14_55_000066_front_0005988.jpg,inv,"[""2032"", ""F"", ""4c""]","[0.59, 0.024, 0.052]"
+14_55,66,front,6003,data\ws6_crops\14_55_000066_front_0006003.jpg,inv,"[""10,8""]",[0.227]
+14_55,66,front,6015,data\ws6_crops\14_55_000066_front_0006015.jpg,inv,"[""10""]",[0.98]
+14_55,70,front,6369,data\ws6_crops\14_55_000070_front_0006369.jpg,inv,[],[]
+14_55,70,front,6384,data\ws6_crops\14_55_000070_front_0006384.jpg,inv,[],[]
+14_55,70,front,6396,data\ws6_crops\14_55_000070_front_0006396.jpg,inv,"[""c65""]",[0.112]
+14_55,73,front,6642,data\ws6_crops\14_55_000073_front_0006642.jpg,inv,[],[]
+14_55,73,front,6654,data\ws6_crops\14_55_000073_front_0006654.jpg,inv,[],[]
+14_55,76,front,6894,data\ws6_crops\14_55_000076_front_0006894.jpg,inv,"[""45""]",[0.27]
+14_55,78,front,7071,data\ws6_crops\14_55_000078_front_0007071.jpg,inv,"[""3"", ""UA"", ""KG-2032"", ""Pisv-T""]","[0.038, 0.404, 0.779, 0.373]"
+14_55,78,front,7083,data\ws6_crops\14_55_000078_front_0007083.jpg,inv,"[""2"", ""p""]","[0.891, 0.382]"
+14_55,79,front,7122,data\ws6_crops\14_55_000079_front_0007122.jpg,inv,"[""YD"", ""Un1965""]","[0.012, 0.867]"
+14_55,79,front,7134,data\ws6_crops\14_55_000079_front_0007134.jpg,inv,"[""F5y-Tr"", ""Un19""]","[0.149, 0.913]"
+14_55,80,front,7179,data\ws6_crops\14_55_000080_front_0007179.jpg,inv,[],[]
+14_55,80,front,7197,data\ws6_crops\14_55_000080_front_0007197.jpg,inv,"[""ES""]",[0.353]
+14_55,81,front,7314,data\ws6_crops\14_55_000081_front_0007314.jpg,inv,[],[]
+14_55,83,front,7479,data\ws6_crops\14_55_000083_front_0007479.jpg,inv,[],[]
+14_55,83,front,7491,data\ws6_crops\14_55_000083_front_0007491.jpg,inv,[],[]
+14_55,83,front,7509,data\ws6_crops\14_55_000083_front_0007509.jpg,inv,[],[]
+14_55,85,front,7659,data\ws6_crops\14_55_000085_front_0007659.jpg,inv,[],[]
+14_55,85,front,7674,data\ws6_crops\14_55_000085_front_0007674.jpg,inv,"[""425k""]",[0.106]
+14_55,85,front,7686,data\ws6_crops\14_55_000085_front_0007686.jpg,inv,"[""K"", ""425""]","[0.042, 0.608]"
+14_55,86,front,7740,data\ws6_crops\14_55_000086_front_0007740.jpg,inv,"[""4""]",[0.925]
+14_55,86,front,7755,data\ws6_crops\14_55_000086_front_0007755.jpg,inv,"[""450"", ""V"", ""91\""""]","[0.311, 0.127, 0.136]"
+14_55,87,front,7809,data\ws6_crops\14_55_000087_front_0007809.jpg,inv,[],[]
+14_55,87,front,7827,data\ws6_crops\14_55_000087_front_0007827.jpg,inv,[],[]
+14_55,88,front,7908,data\ws6_crops\14_55_000088_front_0007908.jpg,inv,"[""PRI/ |""]",[0.09]
+14_55,88,front,7926,data\ws6_crops\14_55_000088_front_0007926.jpg,inv,"[""2035"", ""Uon""]","[0.348, 0.001]"
+14_55,89,front,8010,data\ws6_crops\14_55_000089_front_0008010.jpg,inv,[],[]
+14_55,89,front,8037,data\ws6_crops\14_55_000089_front_0008037.jpg,inv,[],[]
+14_55,89,front,8049,data\ws6_crops\14_55_000089_front_0008049.jpg,inv,[],[]
+14_55,90,front,8106,data\ws6_crops\14_55_000090_front_0008106.jpg,inv,"[""\""7"", ""UN1965""]","[0.014, 0.965]"
+14_55,90,front,8118,data\ws6_crops\14_55_000090_front_0008118.jpg,inv,"[""ToY-n"", ""UNT""]","[0.055, 0.868]"
+14_55,97,front,8727,data\ws6_crops\14_55_000097_front_0008727.jpg,inv,"[""62""]",[0.57]
+14_55,97,front,8739,data\ws6_crops\14_55_000097_front_0008739.jpg,inv,[],[]
+14_55,98,front,8811,data\ws6_crops\14_55_000098_front_0008811.jpg,inv,"[""10.8 KG-203""]",[0.81]
+14_55,98,front,8823,data\ws6_crops\14_55_000098_front_0008823.jpg,inv,"[""Ve"", ""10.8_KC"", ""965"", ""FA""]","[0.06, 0.847, 1.0, 0.243]"
+14_55,99,front,8904,data\ws6_crops\14_55_000099_front_0008904.jpg,inv,[],[]
+14_55,99,front,8916,data\ws6_crops\14_55_000099_front_0008916.jpg,inv,[],[]
+14_55,99,front,8940,data\ws6_crops\14_55_000099_front_0008940.jpg,inv,[],[]
+14_55,101,front,9063,data\ws6_crops\14_55_000101_front_0009063.jpg,inv,"[""5"", ""U 19"", ""P15v""]","[0.756, 0.33, 0.709]"
+14_55,102,front,9147,data\ws6_crops\14_55_000102_front_0009147.jpg,inv,[],[]
+14_55,102,front,9159,data\ws6_crops\14_55_000102_front_0009159.jpg,inv,[],[]
+14_55,102,front,9171,data\ws6_crops\14_55_000102_front_0009171.jpg,inv,[],[]
+14_55,104,front,9330,data\ws6_crops\14_55_000104_front_0009330.jpg,inv,[],[]
+14_55,104,front,9348,data\ws6_crops\14_55_000104_front_0009348.jpg,inv,[],[]
+14_55,104,front,9366,data\ws6_crops\14_55_000104_front_0009366.jpg,inv,[],[]
+14_55,106,front,9528,data\ws6_crops\14_55_000106_front_0009528.jpg,inv,"[""5"", ""Ptr-T"", ""Un1965""]","[0.121, 0.116, 0.579]"
+14_55,106,front,9540,data\ws6_crops\14_55_000106_front_0009540.jpg,inv,"[""8"", ""Paby-T"", ""UN19651""]","[0.554, 0.092, 0.558]"
+14_55,107,front,9618,data\ws6_crops\14_55_000107_front_0009618.jpg,inv,[],[]
+14_55,107,front,9630,data\ws6_crops\14_55_000107_front_0009630.jpg,inv,[],[]
+14_55,108,front,9702,data\ws6_crops\14_55_000108_front_0009702.jpg,inv,[],[]
+14_55,108,front,9714,data\ws6_crops\14_55_000108_front_0009714.jpg,inv,[],[]
+14_55,108,front,9729,data\ws6_crops\14_55_000108_front_0009729.jpg,inv,[],[]
+14_55,109,front,9795,data\ws6_crops\14_55_000109_front_0009795.jpg,inv,[],[]
+14_55,109,front,9825,data\ws6_crops\14_55_000109_front_0009825.jpg,inv,[],[]
+14_55,109,front,9837,data\ws6_crops\14_55_000109_front_0009837.jpg,inv,[],[]
+14_55,111,front,9888,data\ws6_crops\14_55_000111_front_0009888.jpg,inv,"[""70 (n"", ""4"", ""PP""]","[0.057, 0.065, 0.059]"
+14_55,111,front,9900,data\ws6_crops\14_55_000111_front_0009900.jpg,inv,"[""1"", ""93"", ""KG""]","[0.355, 0.16, 0.758]"
+14_55,112,front,9957,data\ws6_crops\14_55_000112_front_0009957.jpg,inv,[],[]

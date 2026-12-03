@@ -1,0 +1,140 @@
+{
+ "notebook": "ws6_2_ocr_on_videos",
+ "sessions": [
+  "14_43",
+  "14_55"
+ ],
+ "config": {
+  "k_per_cam": 3,
+  "min_frame_gap": 12,
+  "band_black": [
+   0.35,
+   0.75
+  ],
+  "band_cyan": [
+   0.05,
+   0.75
+  ],
+  "variants": [
+   "inv"
+  ],
+  "long_side": 1200,
+  "min_scores": [
+   0.5,
+   0.5
+  ],
+  "tol_kg": [
+   0.15,
+   0.5
+  ],
+  "ocr_engine": "easyocr"
+ },
+ "per_session": {
+  "14_43": {
+   "n_bottles_in_video": 168,
+   "bottles_with_crops": 161,
+   "crops_total": 763,
+   "crops_per_camera": {
+    "back_left": 200,
+    "back_right": 307,
+    "front": 256
+   },
+   "vs_lector_ground_truth": {
+    "tare_n_gt": 158,
+    "tare_n_read": 3,
+    "tare_read_rate": 0.019,
+    "tare_correct_within_0.15kg_of_all": 0.019,
+    "tare_correct_within_0.5kg_of_all": 0.019,
+    "tare_correct_within_0.15kg_of_read": 1.0,
+    "tare_rmse_g_on_read": 0.0,
+    "tare_mae_g_on_read": 0.0,
+    "tare_bias_g_on_read": 0.0,
+    "year_n_gt": 128,
+    "year_n_read": 3,
+    "year_read_rate": 0.023,
+    "year_exact_of_all": 0.023,
+    "year_exact_of_read": 1.0,
+    "year_within_1_of_read": 1.0
+   },
+   "vs_operator_tare": {
+    "tare_n_gt": 147,
+    "tare_n_read": 2,
+    "tare_read_rate": 0.014,
+    "tare_correct_within_0.15kg_of_all": 0.014,
+    "tare_correct_within_0.5kg_of_all": 0.014,
+    "tare_correct_within_0.15kg_of_read": 1.0,
+    "tare_rmse_g_on_read": 0.0,
+    "tare_mae_g_on_read": 0.0,
+    "tare_bias_g_on_read": 0.0,
+    "year_n_gt": 128,
+    "year_n_read": 3,
+    "year_read_rate": 0.023,
+    "year_exact_of_all": 0.023,
+    "year_exact_of_read": 1.0,
+    "year_within_1_of_read": 1.0
+   },
+   "by_variant": {
+    "inv": {
+     "tare_read_rate": 0.019,
+     "tare_correct_within_0.15kg_of_all": 0.019,
+     "tare_rmse_g_on_read": 0.0,
+     "year_read_rate": 0.023,
+     "year_exact_of_all": 0.023
+    }
+   }
+  },
+  "14_55": {
+   "n_bottles_in_video": 112,
+   "bottles_with_crops": 107,
+   "crops_total": 495,
+   "crops_per_camera": {
+    "back_left": 215,
+    "back_right": 125,
+    "front": 155
+   },
+   "vs_lector_ground_truth": {
+    "tare_n_gt": 100,
+    "tare_n_read": 6,
+    "tare_read_rate": 0.06,
+    "tare_correct_within_0.15kg_of_all": 0.06,
+    "tare_correct_within_0.5kg_of_all": 0.06,
+    "tare_correct_within_0.15kg_of_read": 1.0,
+    "tare_rmse_g_on_read": 0.0,
+    "tare_mae_g_on_read": 0.0,
+    "tare_bias_g_on_read": 0.0,
+    "year_n_gt": 68,
+    "year_n_read": 4,
+    "year_read_rate": 0.059,
+    "year_exact_of_all": 0.059,
+    "year_exact_of_read": 1.0,
+    "year_within_1_of_read": 1.0
+   },
+   "vs_operator_tare": {
+    "tare_n_gt": 94,
+    "tare_n_read": 5,
+    "tare_read_rate": 0.053,
+    "tare_correct_within_0.15kg_of_all": 0.053,
+    "tare_correct_within_0.5kg_of_all": 0.053,
+    "tare_correct_within_0.15kg_of_read": 1.0,
+    "tare_rmse_g_on_read": 0.0,
+    "tare_mae_g_on_read": 0.0,
+    "tare_bias_g_on_read": 0.0,
+    "year_n_gt": 68,
+    "year_n_read": 4,
+    "year_read_rate": 0.059,
+    "year_exact_of_all": 0.059,
+    "year_exact_of_read": 1.0,
+    "year_within_1_of_read": 1.0
+   },
+   "by_variant": {
+    "inv": {
+     "tare_read_rate": 0.06,
+     "tare_correct_within_0.15kg_of_all": 0.06,
+     "tare_rmse_g_on_read": 0.0,
+     "year_read_rate": 0.059,
+     "year_exact_of_all": 0.059
+    }
+   }
+  }
+ }
+}
