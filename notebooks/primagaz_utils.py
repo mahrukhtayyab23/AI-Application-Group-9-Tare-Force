@@ -271,8 +271,8 @@ def align(excel_t, event_t, tol=2.0) -> dict:
 TARE_RANGE = (9.0, 18.0)          # kg, plausible tare of a P10 / P11 / P18 bottle
 YEAR_RANGE = (2025, 2045)         # re-certification year (the ground truth goes up to 2039)
 STICKER_NET = (10.5, 12.5)        # net weight printed on the hazard sticker: weaker evidence
-_TR = str.maketrans({"O": "0", "I": "1", "L": "1", "|": "1", "S": "5", "B": "8", "Z": "2", "Q": "0"})
-_NUM = r"[0-9OILSBZQ|]"
+_TR = str.maketrans({"O": "0", "I": "1", "L": "1", "|": "1", "S": "5", "B": "8", "Q": "0"})
+_NUM = r"[0-9OILSBQ|]"
 _RE_TARE_KG = re.compile(rf"({_NUM}{{2}})[.,]({_NUM}{{1,2}})K[G6O]")
 _RE_BARE = re.compile(rf"({_NUM}{{2}})[.,]({_NUM}{{1,2}})")
 _RE_YEAR_KG = re.compile(r"K[G6O][^0-9]{0,3}(20[2-4]\d)(?!\d)")
@@ -479,15 +479,17 @@ def bottle_table(parsed: pd.DataFrame, gt: pd.DataFrame, variants=None,
         yc = [c for lst in g["year_c"] for c in lst]
         tv, ts, tsh = vote_tare(tc)
         yv, ys, ysh = vote_year(yc)
+        # how many different crops read the winning tare
+        agree = g[g["tare_c"].map(lambda lst: tv is not None and any(abs(c[0] - tv) <= 0.06 for c in lst))]
+        n_agree = int(agree[["cam", "frame_idx"]].drop_duplicates().shape[0])
         rows.append(dict(Sequence=int(seq), n_crops=int(g[["cam", "frame_idx"]].drop_duplicates().shape[0]),
                          tare=tv if (tv is not None and ts >= min_tare_score) else np.nan,
-                         tare_score=ts, tare_share=tsh,
+                         tare_score=ts, tare_share=tsh, tare_n_agree=n_agree,
                          year=yv if (yv is not None and ys >= min_year_score) else np.nan,
                          year_score=ys, year_share=ysh))
-    bt = pd.DataFrame(rows, columns=["Sequence", "n_crops", "tare", "tare_score", "tare_share",
+    bt = pd.DataFrame(rows, columns=["Sequence", "n_crops", "tare", "tare_score", "tare_share", "tare_n_agree",
                                      "year", "year_score", "year_share"])
     return gt.merge(bt, on="Sequence", how="left")
-
 
 # ----------------------------------------------------------------------------
 # scoring
@@ -790,18 +792,15 @@ def to_kg(col) -> pd.Series:
 
 
 def decide(ai_class, ai_tare, ai_year, year_rule="only_read_expired",
-           tare_score=None, tare_share=None, min_tare_score=0.0, min_tare_share=0.0):
-    """One bottle -> 'push' / 'fill'.
-    Push when: classifier says NOK; no tare read; the tare evidence is too weak (tare_score < min_tare_score, e.g. only
-    one crop read it) or the crops disagree (tare_share < min_tare_share, e.g. 10.6 and 15.6 both read); or a year is READ
-    and < 2025. An unreadable year alone is NOT a push reason (operators fill those, WS8 feedback);
-    year_rule='must_read' (= 'unknown_is_push', the old behaviour) also pushes every bottle whose year is not read:
-    the strict "only fill what we can fully read" policy. A wrong tare = possible dangerous overfill (weight x3), so the
-    tare gates are tuned on 14_43 + 14_55, never on the test recording."""
+           tare_score=None, tare_share=None, min_tare_score=0.0, min_tare_share=0.0,
+           n_agree=None, min_agree=1):
+    """One bottle -> 'push' / 'fill'."""
     if ai_class == "nok":
         return "push"
     if ai_tare is None or pd.isna(ai_tare):
         return "push"
+    if n_agree is not None and not pd.isna(n_agree) and n_agree < min_agree:
+        return "push"                                  # one crop alone is not enough
     if tare_score is not None and not pd.isna(tare_score) and tare_score < min_tare_score:
         return "push"
     if tare_share is not None and not pd.isna(tare_share) and tare_share < min_tare_share:
@@ -809,9 +808,8 @@ def decide(ai_class, ai_tare, ai_year, year_rule="only_read_expired",
     if ai_year is not None and not pd.isna(ai_year) and ai_year < 2025:
         return "push"
     if year_rule in ("unknown_is_push", "must_read") and (ai_year is None or pd.isna(ai_year)):
-        return "push"                                  # strict policy: fill only with a readable, valid year
+        return "push"
     return "fill"
-
 
 def ws8_metrics(df: pd.DataFrame) -> dict:
     """df in the lector's format: tarra, PR_tarra, AI_tarra, AI_push_or_fill, PR_push_or_fill.
