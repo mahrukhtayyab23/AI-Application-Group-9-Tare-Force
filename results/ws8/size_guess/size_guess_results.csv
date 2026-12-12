@@ -1,0 +1,3 @@
+threshold_kg,session,fill_tare_small,fill_tare_large,bottles,filled,F3,F3_always_push,dangerous_overfills,operator_pushes,operator_pushes_filled,nok_filled,expired_year_filled
+13.0,14_43,10.4,13.1,168,130,0.385,0.513,0,16,9,2,4
+13.0,14_55,10.4,13.1,112,87,0.493,0.568,1,13,6,2,2

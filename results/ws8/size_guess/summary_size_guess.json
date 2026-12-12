@@ -1,0 +1,42 @@
+{
+ "notebook": "ws8_3_size_guess",
+ "sessions": [
+  "14_43",
+  "14_55"
+ ],
+ "nok_prob": 0.1,
+ "threshold_kg": 13.0,
+ "results": [
+  {
+   "threshold_kg": 13.0,
+   "session": "14_43",
+   "fill_tare_small": 10.4,
+   "fill_tare_large": 13.1,
+   "bottles": 168,
+   "filled": 130,
+   "F3": 0.385,
+   "F3_always_push": 0.513,
+   "dangerous_overfills": 0,
+   "operator_pushes": 16,
+   "operator_pushes_filled": 9,
+   "nok_filled": 2,
+   "expired_year_filled": 4
+  },
+  {
+   "threshold_kg": 13.0,
+   "session": "14_55",
+   "fill_tare_small": 10.4,
+   "fill_tare_large": 13.1,
+   "bottles": 112,
+   "filled": 87,
+   "F3": 0.493,
+   "F3_always_push": 0.568,
+   "dangerous_overfills": 1,
+   "operator_pushes": 13,
+   "operator_pushes_filled": 6,
+   "nok_filled": 2,
+   "expired_year_filled": 2
+  }
+ ],
+ "verdict": "rejected: unsafe"
+}
