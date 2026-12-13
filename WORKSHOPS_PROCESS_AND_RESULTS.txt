@@ -259,4 +259,3 @@ Open points
     tare is still found on only about 15% of bottles (issue #3).
   - The classifier is weak on video crops; it should be retrained on video crops (issue #5).
   - 9 of 120 bottles on 13_32 are not matched, and one bottle on 13_44 was matched two rows off (issue #6).
-  - The WS4 detector split is uneven.
