@@ -180,11 +180,31 @@ Classifier on 13_32 video crops: AUROC 0.86, 2 of 3 NOK found, 27 of 111 called 
 
 What-if: with perfect OCR the program would push 51 bottles (F3 0.467), but 4 of the 11 operator pushes would be filled. With perfect OCR and classifier: 36 pushes, F3 0.370. So reading more is not enough; the operator also pushes for reasons we do not check.
 
+## Extra: top camera on 13_32 (`notebooks/ws9_final_test/ws9_2_top_camera.ipynb`)
+
+Made after the final test and not part of the WS9 report. The same rules as `ws9_1`, but the tare and year are read from the top camera. From above the bottle is a circle: a Hough circle search finds it, the passings are matched with the logfile by order and colour, and EasyOCR reads crops of the bottle top with turned text allowed. The OK/NOK check still uses the side cameras. Choices made on 13_15 and 13_44, 13_32 run once.
+
+| Notebook | Input | Output |
+|---|---|---|
+| `ws9_2_top_camera` | top videos and logfiles of 13_15, 13_44, 13_32, side camera results of `ws8_1` and `ws9_1` | `data/ws9_top/` (not pushed), `results/ws9/top_camera/` with `summary_top_camera.json`, `top_results_13_32.xlsx`, `demo_top_13_32.mp4` |
+
+| 13_32 | Side cameras (`ws9_1`) | Top camera |
+|---|---|---|
+| Bottles matched | 111 of 120 | 110 of 120 |
+| Tares read (correct) | 2 (2) | 14 (13) |
+| Years read (correct) | 2 (2) | 14 (13) |
+| Bottles filled (correct) | 1 (1) | 4 (3) |
+| Operator pushes filled | 0 | 1 |
+| Dangerous overfills / NOK filled | 0 / 0 | 0 / 0 |
+| Push F3 (always push 0.502) | 0.505 | 0.465 |
+
+The top camera reads about 7 times more tares. One bottle the operator pushed was filled: its tare and year were read correctly and the classifier and the lector both said OK, so it was pushed for a reason we do not check (for example rust or damage). Better reading also needs a better condition check (#5). A tare-like number is still found on only about 15% of bottles, because the text runs round the bottle and is partly hidden by the collar.
+
 ## Known issues
 
 | Issue | Problem |
 |---|---|
-| [#3](https://github.com/mahrukhtayyab23/AI-Application-Group-9-Tare-Force/issues/3) | The stamped tare and year are rarely readable from the side cameras, so almost every bottle is pushed. The top camera is not tested yet. |
+| [#3](https://github.com/mahrukhtayyab23/AI-Application-Group-9-Tare-Force/issues/3) | The stamped tare and year are rarely readable from the side cameras, so almost every bottle is pushed. A first test of the top camera is in `ws9_2_top_camera`. |
 | [#5](https://github.com/mahrukhtayyab23/AI-Application-Group-9-Tare-Force/issues/5) | The classifier calls too many OK bottles NOK on video images (27 of 111 on 13_32). |
 | [#6](https://github.com/mahrukhtayyab23/AI-Application-Group-9-Tare-Force/issues/6) | Some bottles are not matched to their logfile row (9 of 120 on 13_32). |
 

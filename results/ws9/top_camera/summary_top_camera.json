@@ -1,0 +1,419 @@
+{
+ "notebook": "ws9_2_top_camera",
+ "dev_sessions": [
+  "13_15",
+  "13_44"
+ ],
+ "test_session": "13_32",
+ "rules": {
+  "agg": "mean",
+  "k": 0,
+  "prob": 0.1,
+  "min_score": 1.5,
+  "min_share": 0.0,
+  "min_agree": 2
+ },
+ "year_rule": "must_read",
+ "variants": [
+  "raw"
+ ],
+ "variant_choice": [
+  {
+   "variants": "raw",
+   "13_15 tare_n_read": 9,
+   "13_15 tare_correct_within_0.15kg_of_all": 0.091,
+   "13_15 tare_correct_within_0.15kg_of_read": 1.0,
+   "13_15 tare_mae_g_on_read": 0.0,
+   "13_15 year_n_read": 12,
+   "13_15 year_exact_of_all": 0.158,
+   "13_15 year_exact_of_read": 1.0,
+   "13_44 tare_n_read": 16,
+   "13_44 tare_correct_within_0.15kg_of_all": 0.107,
+   "13_44 tare_correct_within_0.15kg_of_read": 1.0,
+   "13_44 tare_mae_g_on_read": 0.0,
+   "13_44 year_n_read": 25,
+   "13_44 year_exact_of_all": 0.203,
+   "13_44 year_exact_of_read": 1.0,
+   "score_tare": 0.198,
+   "score_year": 0.361
+  },
+  {
+   "variants": "raw",
+   "13_15 tare_n_read": 9,
+   "13_15 tare_correct_within_0.15kg_of_all": 0.091,
+   "13_15 tare_correct_within_0.15kg_of_read": 1.0,
+   "13_15 tare_mae_g_on_read": 0.0,
+   "13_15 year_n_read": 12,
+   "13_15 year_exact_of_all": 0.158,
+   "13_15 year_exact_of_read": 1.0,
+   "13_44 tare_n_read": 16,
+   "13_44 tare_correct_within_0.15kg_of_all": 0.107,
+   "13_44 tare_correct_within_0.15kg_of_read": 1.0,
+   "13_44 tare_mae_g_on_read": 0.0,
+   "13_44 year_n_read": 25,
+   "13_44 year_exact_of_all": 0.203,
+   "13_44 year_exact_of_read": 1.0,
+   "score_tare": 0.198,
+   "score_year": 0.361
+  }
+ ],
+ "bottle_ids": {
+  "13_15": {
+   "fused_bottles": 103,
+   "bottles_in_xlsx_video": 105,
+   "ids_assigned": 96,
+   "id_coverage": 0.914,
+   "extra_events": 7,
+   "cyan_in_xlsx": 23,
+   "cyan_matched_to_cyan": 23,
+   "heldout_check": {
+    "real": {
+     "hidden_colour_accuracy": 0.976,
+     "hidden_cyan_recall": 1.0
+    },
+    "shuffled_colours_baseline": {
+     "hidden_colour_accuracy": 0.597,
+     "hidden_cyan_recall": 0.276
+    }
+   }
+  },
+  "13_44": {
+   "fused_bottles": 156,
+   "bottles_in_xlsx_video": 156,
+   "ids_assigned": 156,
+   "id_coverage": 1.0,
+   "extra_events": 0,
+   "cyan_in_xlsx": 19,
+   "cyan_matched_to_cyan": 19,
+   "heldout_check": {
+    "real": {
+     "hidden_colour_accuracy": 1.0,
+     "hidden_cyan_recall": 1.0
+    },
+    "shuffled_colours_baseline": {
+     "hidden_colour_accuracy": 0.781,
+     "hidden_cyan_recall": 0.208
+    }
+   }
+  },
+  "13_32": {
+   "fused_bottles": 112,
+   "bottles_in_xlsx_video": 120,
+   "ids_assigned": 110,
+   "id_coverage": 0.917,
+   "extra_events": 2,
+   "cyan_in_xlsx": 27,
+   "cyan_matched_to_cyan": 27,
+   "heldout_check": {
+    "real": {
+     "hidden_colour_accuracy": 0.966,
+     "hidden_cyan_recall": 1.0
+    },
+    "shuffled_colours_baseline": {
+     "hidden_colour_accuracy": 0.571,
+     "hidden_cyan_recall": 0.405
+    }
+   }
+  }
+ },
+ "ocr_13_44": {
+  "side cameras": {
+   "tare_n_gt": 150,
+   "tare_n_read": 4,
+   "tare_read_rate": 0.027,
+   "tare_correct_within_0.15kg_of_all": 0.007,
+   "tare_correct_within_0.5kg_of_all": 0.013,
+   "tare_correct_within_0.15kg_of_read": 0.25,
+   "tare_rmse_g_on_read": 2551.0,
+   "tare_mae_g_on_read": 1550.0,
+   "tare_bias_g_on_read": -1050.0,
+   "year_n_gt": 123,
+   "year_n_read": 3,
+   "year_read_rate": 0.024,
+   "year_exact_of_all": 0.016,
+   "year_exact_of_read": 0.667,
+   "year_within_1_of_read": 0.667,
+   "bottles_in_video": 156,
+   "bottles_with_crops": 153,
+   "crops": 689,
+   "crops_per_camera": {
+    "back_left": 311,
+    "back_right": 207,
+    "front": 171
+   }
+  },
+  "top camera": {
+   "tare_n_gt": 150,
+   "tare_n_read": 16,
+   "tare_read_rate": 0.107,
+   "tare_correct_within_0.15kg_of_all": 0.107,
+   "tare_correct_within_0.5kg_of_all": 0.107,
+   "tare_correct_within_0.15kg_of_read": 1.0,
+   "tare_rmse_g_on_read": 0.0,
+   "tare_mae_g_on_read": 0.0,
+   "tare_bias_g_on_read": 0.0,
+   "year_n_gt": 123,
+   "year_n_read": 25,
+   "year_read_rate": 0.203,
+   "year_exact_of_all": 0.203,
+   "year_exact_of_read": 1.0,
+   "year_within_1_of_read": 1.0,
+   "bottles_in_video": 156,
+   "bottles_with_crops": 156,
+   "crops": 624,
+   "crops_per_camera": {
+    "top": 624
+   }
+  },
+  "side + top": {
+   "tare_n_gt": 150,
+   "tare_n_read": 19,
+   "tare_read_rate": 0.127,
+   "tare_correct_within_0.15kg_of_all": 0.107,
+   "tare_correct_within_0.5kg_of_all": 0.113,
+   "tare_correct_within_0.15kg_of_read": 0.842,
+   "tare_rmse_g_on_read": 1171.0,
+   "tare_mae_g_on_read": 326.0,
+   "tare_bias_g_on_read": -221.0,
+   "year_n_gt": 123,
+   "year_n_read": 27,
+   "year_read_rate": 0.22,
+   "year_exact_of_all": 0.211,
+   "year_exact_of_read": 0.963,
+   "year_within_1_of_read": 0.963,
+   "bottles_in_video": 156,
+   "bottles_with_crops": 156,
+   "crops": 1313,
+   "crops_per_camera": {
+    "back_left": 311,
+    "back_right": 207,
+    "front": 171,
+    "top": 624
+   }
+  }
+ },
+ "metrics_13_44": {
+  "side cameras": {
+   "bottles": 156,
+   "net_gas_rmsdev_g_on_filled": null,
+   "filled_bottles_with_reference": 0,
+   "dangerous_overfills": 0,
+   "dangerous_overfill_pct": 0.0,
+   "filled_without_tare": 0,
+   "operator_pushes": 7,
+   "ai_pushes": 156,
+   "ai_fills": 0,
+   "push_recall": 1.0,
+   "push_precision": 0.045,
+   "F3": 0.32,
+   "F3_always_push_baseline": 0.32,
+   "F3_gain_over_baseline": 0.0,
+   "tare_reads": 4,
+   "tare_rmse_g": 2551.0,
+   "tare_bias_g": -1050.0,
+   "tare_reads_within_500g": 2,
+   "missed_pushes": 0,
+   "nok_filled": 0,
+   "correct_fills": 0,
+   "filled_with_tare_and_year": 0
+  },
+  "top camera": {
+   "bottles": 156,
+   "net_gas_rmsdev_g_on_filled": 0.0,
+   "filled_bottles_with_reference": 5,
+   "dangerous_overfills": 0,
+   "dangerous_overfill_pct": 0.0,
+   "filled_without_tare": 0,
+   "operator_pushes": 7,
+   "ai_pushes": 151,
+   "ai_fills": 5,
+   "push_recall": 1.0,
+   "push_precision": 0.046,
+   "F3": 0.327,
+   "F3_always_push_baseline": 0.32,
+   "F3_gain_over_baseline": 0.007,
+   "tare_reads": 16,
+   "tare_rmse_g": 0.0,
+   "tare_bias_g": 0.0,
+   "tare_reads_within_500g": 16,
+   "missed_pushes": 0,
+   "nok_filled": 0,
+   "correct_fills": 5,
+   "filled_with_tare_and_year": 5
+  },
+  "side + top": {
+   "bottles": 156,
+   "net_gas_rmsdev_g_on_filled": 0.0,
+   "filled_bottles_with_reference": 5,
+   "dangerous_overfills": 0,
+   "dangerous_overfill_pct": 0.0,
+   "filled_without_tare": 0,
+   "operator_pushes": 7,
+   "ai_pushes": 151,
+   "ai_fills": 5,
+   "push_recall": 1.0,
+   "push_precision": 0.046,
+   "F3": 0.327,
+   "F3_always_push_baseline": 0.32,
+   "F3_gain_over_baseline": 0.007,
+   "tare_reads": 19,
+   "tare_rmse_g": 1171.0,
+   "tare_bias_g": -221.0,
+   "tare_reads_within_500g": 17,
+   "missed_pushes": 0,
+   "nok_filled": 0,
+   "correct_fills": 5,
+   "filled_with_tare_and_year": 5
+  }
+ },
+ "ocr_13_32": {
+  "side cameras": {
+   "tare_n_gt": 116,
+   "tare_n_read": 2,
+   "tare_read_rate": 0.017,
+   "tare_correct_within_0.15kg_of_all": 0.017,
+   "tare_correct_within_0.5kg_of_all": 0.017,
+   "tare_correct_within_0.15kg_of_read": 1.0,
+   "tare_rmse_g_on_read": 0.0,
+   "tare_mae_g_on_read": 0.0,
+   "tare_bias_g_on_read": 0.0,
+   "year_n_gt": 90,
+   "year_n_read": 2,
+   "year_read_rate": 0.022,
+   "year_exact_of_all": 0.022,
+   "year_exact_of_read": 1.0,
+   "year_within_1_of_read": 1.0,
+   "bottles_in_video": 120,
+   "bottles_with_crops": 111,
+   "crops": 505,
+   "crops_per_camera": {
+    "back_left": 161,
+    "back_right": 219,
+    "front": 125
+   }
+  },
+  "top camera": {
+   "tare_n_gt": 116,
+   "tare_n_read": 14,
+   "tare_read_rate": 0.121,
+   "tare_correct_within_0.15kg_of_all": 0.112,
+   "tare_correct_within_0.5kg_of_all": 0.121,
+   "tare_correct_within_0.15kg_of_read": 0.929,
+   "tare_rmse_g_on_read": 55.0,
+   "tare_mae_g_on_read": 18.0,
+   "tare_bias_g_on_read": -11.0,
+   "year_n_gt": 90,
+   "year_n_read": 14,
+   "year_read_rate": 0.156,
+   "year_exact_of_all": 0.144,
+   "year_exact_of_read": 0.929,
+   "year_within_1_of_read": 0.929,
+   "bottles_in_video": 120,
+   "bottles_with_crops": 110,
+   "crops": 433,
+   "crops_per_camera": {
+    "top": 433
+   }
+  },
+  "side + top": {
+   "tare_n_gt": 116,
+   "tare_n_read": 15,
+   "tare_read_rate": 0.129,
+   "tare_correct_within_0.15kg_of_all": 0.121,
+   "tare_correct_within_0.5kg_of_all": 0.129,
+   "tare_correct_within_0.15kg_of_read": 0.933,
+   "tare_rmse_g_on_read": 53.0,
+   "tare_mae_g_on_read": 17.0,
+   "tare_bias_g_on_read": -10.0,
+   "year_n_gt": 90,
+   "year_n_read": 15,
+   "year_read_rate": 0.167,
+   "year_exact_of_all": 0.156,
+   "year_exact_of_read": 0.933,
+   "year_within_1_of_read": 0.933,
+   "bottles_in_video": 120,
+   "bottles_with_crops": 117,
+   "crops": 938,
+   "crops_per_camera": {
+    "back_left": 161,
+    "back_right": 219,
+    "front": 125,
+    "top": 433
+   }
+  }
+ },
+ "metrics_13_32": {
+  "side cameras": {
+   "bottles": 120,
+   "net_gas_rmsdev_g_on_filled": 0.0,
+   "filled_bottles_with_reference": 1,
+   "dangerous_overfills": 0,
+   "dangerous_overfill_pct": 0.0,
+   "filled_without_tare": 0,
+   "operator_pushes": 11,
+   "ai_pushes": 119,
+   "ai_fills": 1,
+   "push_recall": 1.0,
+   "push_precision": 0.092,
+   "F3": 0.505,
+   "F3_always_push_baseline": 0.502,
+   "F3_gain_over_baseline": 0.002,
+   "tare_reads": 2,
+   "tare_rmse_g": 0.0,
+   "tare_bias_g": 0.0,
+   "tare_reads_within_500g": 2,
+   "missed_pushes": 0,
+   "nok_filled": 0,
+   "correct_fills": 1,
+   "filled_with_tare_and_year": 1
+  },
+  "top camera": {
+   "bottles": 120,
+   "net_gas_rmsdev_g_on_filled": 25.0,
+   "filled_bottles_with_reference": 4,
+   "dangerous_overfills": 0,
+   "dangerous_overfill_pct": 0.0,
+   "filled_without_tare": 0,
+   "operator_pushes": 11,
+   "ai_pushes": 116,
+   "ai_fills": 4,
+   "push_recall": 0.909,
+   "push_precision": 0.086,
+   "F3": 0.465,
+   "F3_always_push_baseline": 0.502,
+   "F3_gain_over_baseline": -0.037,
+   "tare_reads": 14,
+   "tare_rmse_g": 55.0,
+   "tare_bias_g": -11.0,
+   "tare_reads_within_500g": 14,
+   "missed_pushes": 1,
+   "nok_filled": 0,
+   "correct_fills": 3,
+   "filled_with_tare_and_year": 4
+  },
+  "side + top": {
+   "bottles": 120,
+   "net_gas_rmsdev_g_on_filled": 22.0,
+   "filled_bottles_with_reference": 5,
+   "dangerous_overfills": 0,
+   "dangerous_overfill_pct": 0.0,
+   "filled_without_tare": 0,
+   "operator_pushes": 11,
+   "ai_pushes": 115,
+   "ai_fills": 5,
+   "push_recall": 0.909,
+   "push_precision": 0.087,
+   "F3": 0.467,
+   "F3_always_push_baseline": 0.502,
+   "F3_gain_over_baseline": -0.035,
+   "tare_reads": 15,
+   "tare_rmse_g": 53.0,
+   "tare_bias_g": -10.0,
+   "tare_reads_within_500g": 15,
+   "missed_pushes": 1,
+   "nok_filled": 0,
+   "correct_fills": 4,
+   "filled_with_tare_and_year": 5
+  }
+ }
+}

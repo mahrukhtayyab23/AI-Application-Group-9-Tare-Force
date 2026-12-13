@@ -36,7 +36,8 @@ def find_session_file(session: str, kind: str, root: Path | None = None, cam: st
     """Video or ground-truth file of a recording, tolerant to the naming of the test set:
     13_44_front_cropped.mp4 / 13_32_test_front_cropped.mp4, 13_44_ground_truth_ai_app.xlsx / 13_32_test_ground_truth_ai_applications.xlsx"""
     root = Path(root or get_root())
-    pats = ([f"{session}_{cam}_cropped.mp4", f"{session}_test_{cam}_cropped.mp4"] if kind == "video"
+    pats = ([f"{session}_{cam}_cropped.mp4", f"{session}_test_{cam}_cropped.mp4", f"{session}_{cam}_cropped.MP4",
+             f"{session}_{cam}.MP4", f"{session}_{cam}.mp4"] if kind == "video"
             else [f"{session}_ground_truth_ai_app.xlsx", f"{session}_test_ground_truth_ai_applications.xlsx",
                   f"{session}_ground_truth_ai_applications.xlsx", f"{session}_test_ground_truth_ai_app.xlsx"])
     for name in pats:
@@ -1015,8 +1016,9 @@ def cut_ocr_crops(session: str, root: Path, bottle_map_csv: Path, track_dir: Pat
 
 
 def ocr_crops(manifest: pd.DataFrame, root: Path, ocr_csv: Path, variants=("inv",), long_side=1200,
-              cam_order=("back_left", "back_right", "front"), save_every=10) -> pd.DataFrame:
-    """EasyOCR on every crop and variant. Resumable: rows already in ocr_csv are skipped."""
+              cam_order=("back_left", "back_right", "front"), save_every=10, rotation_info=None) -> pd.DataFrame:
+    """EasyOCR on every crop and variant. Resumable: rows already in ocr_csv are skipped.
+    rotation_info, e.g. [90, 180, 270], also reads text that is turned (top camera)."""
     import easyocr, torch, gc
     from tqdm.auto import tqdm
     ocr_csv = Path(ocr_csv)
@@ -1034,7 +1036,7 @@ def ocr_crops(manifest: pd.DataFrame, root: Path, ocr_csv: Path, variants=("inv"
             for v, vimg in make_variants(img, variants, long_side).items():
                 if (r.crop_path, v) in done:
                     continue
-                res = reader.readtext(vimg, detail=1, paragraph=False)
+                res = reader.readtext(vimg, detail=1, paragraph=False, rotation_info=rotation_info)
                 rows.append(dict(session=r.session, Sequence=int(r.Sequence), cam=r.cam, frame_idx=int(r.frame_idx),
                                  crop_path=r.crop_path, variant=v, raw=json.dumps([t for _, t, _ in res]),
                                  confs=json.dumps([round(float(c), 3) for _, _, c in res])))
@@ -1208,3 +1210,192 @@ def ws8_video_labels(results: pd.DataFrame) -> dict:
         tare = f" tare {_fmt(r.AI_tarra)}" if not pd.isna(r.AI_tarra) else ""
         out[int(r.Sequence)] = (f"id {int(r.Sequence)}\nAI {ai}{tare} | op {op}", col)
     return out
+
+
+# ----------------------------------------------------------------------------
+# WS9: top camera (13_44, 13_32)
+# ----------------------------------------------------------------------------
+CAM_DIRECTION["top"] = +1
+
+
+def find_bottles_top(video: Path, out_csv: Path, stride=3, scale=0.25, r_min=380, r_max=470, t_range=None) -> pd.DataFrame:
+    """Bottles seen from above: the top of the bottle is a circle. Hough circles on a small grey frame, the strongest
+    circle with a radius between r_min and r_max (px, full size) per frame. h, s, v are taken inside the circle
+    (cyan pixels when at least 15% of the circle is cyan). Same columns as track_video. Cached in out_csv."""
+    if Path(out_csv).exists() and t_range is None:
+        return pd.read_csv(out_csv)
+    cap = cv2.VideoCapture(str(video))
+    fps = cap.get(cv2.CAP_PROP_FPS) or 23.0
+    n = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+    f0, f1 = (0, n) if t_range is None else (int(t_range[0] * fps), min(n, int(t_range[1] * fps)))
+    cap.set(cv2.CAP_PROP_POS_FRAMES, f0)
+    rows, idx = [], f0
+    while idx < f1 and cap.grab():
+        if idx % stride == 0:
+            ok, frame = cap.retrieve()
+            if ok:
+                small = cv2.resize(frame, None, fx=scale, fy=scale, interpolation=cv2.INTER_AREA)
+                g = cv2.medianBlur(cv2.cvtColor(small, cv2.COLOR_BGR2GRAY), 5)
+                c = cv2.HoughCircles(g, cv2.HOUGH_GRADIENT, dp=1.5, minDist=150, param1=100, param2=40,
+                                     minRadius=int(r_min * scale), maxRadius=int(r_max * scale))
+                if c is not None:
+                    x, y, r = (c[0][0] / scale)
+                    H, W = frame.shape[:2]
+                    box = [max(0, x - r), max(0, y - r), min(W - 1, x + r), min(H - 1, y + r)]
+                    feat = box_features(frame, box, (0.0, 1.0))
+                    hsv = cv2.cvtColor(small, cv2.COLOR_BGR2HSV)
+                    mask = np.zeros(small.shape[:2], np.uint8)
+                    cv2.circle(mask, (int(x * scale), int(y * scale)), int(0.95 * r * scale), 255, -1)
+                    px = hsv[mask > 0]
+                    cy = (px[:, 0] >= 70) & (px[:, 0] <= 100) & (px[:, 1] >= 80)
+                    body = px[cy] if cy.mean() >= 0.15 else px
+                    feat.update(h=float(np.median(body[:, 0])), s=float(np.median(body[:, 1])),
+                                v=float(np.median(body[:, 2])), cyan_frac=float(cy.mean()))
+                    rows.append({**feat, "frame_idx": idx, "t": idx / fps, "track_id": 0, "conf": 1.0, "r": float(r)})
+        idx += 1
+    cap.release()
+    df = pd.DataFrame(rows)
+    if t_range is None:
+        Path(out_csv).parent.mkdir(parents=True, exist_ok=True)
+        df.to_csv(out_csv, index=False)
+    return df
+
+
+def top_bottle_ids(session: str, root: Path, out_dir: Path, track_dir: Path, min_span=300, check_reps=5):
+    """Bottle IDs from the top camera alone: link the circles into chains, one event per passing bottle, align the
+    order and black/cyan colour with the logfile. Writes <out_dir>/top_bottle_map_<s>.csv and top_bottle_gt_<s>.csv."""
+    out_dir = Path(out_dir); out_dir.mkdir(parents=True, exist_ok=True)
+    xlsx = find_session_file(session, "gt", root)
+    video = find_session_file(session, "video", root, "top")
+    tr = find_bottles_top(video, Path(track_dir) / f"{session}_top_circles.csv")
+    gt = load_gt(xlsx, session)
+    f, linked, rep = identify_bottles({"top": tr}, gt, ref="top", min_span=min_span, check_reps=check_reps)
+    linked["top"].to_csv(Path(track_dir) / f"{session}_top_chains.csv", index=False)
+    seq_of = gt.dropna(subset=["bottle_no"]).set_index("bottle_no")["Sequence"].to_dict()
+    f["Sequence"] = f.bottle_no.map(seq_of)
+    m = f[f.bottle_no >= 1]
+    bm = pd.DataFrame(dict(session=session, Sequence=m.Sequence.astype(int), bottle_no=m.bottle_no.astype(int), cam="top",
+                           chains=m.chains_top, cyan_pred=m.cyan.astype(bool)))
+    bm.to_csv(out_dir / f"top_bottle_map_{session}.csv", index=False)
+    gt["in_video"] = gt.bottle_no >= 1
+    gt["identified"] = gt.bottle_no.isin(m.bottle_no)
+    gt["col_pred"] = gt.bottle_no.map(m.set_index("bottle_no").cyan.map({True: "cyan", False: "black"}))
+    gt.to_csv(out_dir / f"top_bottle_gt_{session}.csv", index=False)
+    return gt, bm, rep
+
+
+def cut_top_crops(session: str, root: Path, bottle_map_csv: Path, track_dir: Path, crop_dir: Path, k=4, min_gap=6,
+                  x_band=(0.15, 0.85), grow=(1.25, 1.55)) -> pd.DataFrame:
+    """Up to k crops per bottle from the top camera, from frames where the bottle is well inside the image. The crop
+    is the collar circle grown left/up by grow[0]*r and right/down by grow[1]*r, so the stamped shoulder is inside."""
+    root, crop_dir = Path(root), Path(crop_dir)
+    crop_dir.mkdir(parents=True, exist_ok=True)
+    bm = pd.read_csv(bottle_map_csv)
+    trk = pd.read_csv(Path(track_dir) / f"{session}_top_chains.csv")
+    cap = cv2.VideoCapture(str(find_session_file(session, "video", root, "top")))
+    W, H = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    need = {}
+    for r in bm.itertuples():
+        g = trk[trk.chain.isin([int(x) for x in str(r.chains).split(",")])].copy()
+        g = g[(g.cx > x_band[0] * W) & (g.cx < x_band[1] * W)]
+        if g.empty:
+            continue
+        g["q"] = g.sharp
+        chosen = []
+        for c in g.sort_values("q", ascending=False).itertuples():
+            if all(abs(c.frame_idx - o.frame_idx) >= min_gap for o in chosen):
+                chosen.append(c)
+            if len(chosen) == k:
+                break
+        for c in chosen:
+            need.setdefault(int(c.frame_idx), []).append(dict(Sequence=int(r.Sequence), cx=c.cx, cy=c.cy, r=c.r))
+    rows, i, last = [], (min(need) if need else 0), (max(need) if need else -1)
+    cap.set(cv2.CAP_PROP_POS_FRAMES, i)
+    while i <= last and cap.grab():
+        if i in need:
+            ok, frame = cap.retrieve()
+            for w in need[i] if ok else []:
+                xa, ya = int(max(0, w["cx"] - grow[0] * w["r"])), int(max(0, w["cy"] - grow[0] * w["r"]))
+                xb, yb = int(min(W, w["cx"] + grow[1] * w["r"])), int(min(H, w["cy"] + grow[1] * w["r"]))
+                p = crop_dir / f"{session}_{w['Sequence']:06d}_top_{i:07d}.jpg"
+                cv2.imwrite(str(p), frame[ya:yb, xa:xb], [cv2.IMWRITE_JPEG_QUALITY, 95])
+                rows.append(dict(session=session, Sequence=w["Sequence"], cam="top", frame_idx=i, crop_path=p.relative_to(root).as_posix()))
+        i += 1
+    cap.release()
+    return pd.DataFrame(rows)
+
+
+def top_video_labels(results: pd.DataFrame) -> dict:
+    """{Sequence: (text, colour)} for the top camera demo: AI decision, tare and year read, operator decision."""
+    out = {}
+    for r in results.itertuples():
+        ai, pr = r.AI_push_or_fill, r.PR_push_or_fill
+        col = (0, 200, 0) if ai == "fill" and pr == "fill" else (0, 0, 255) if ai == "fill" else (0, 165, 255)
+        tare = "-" if pd.isna(r.AI_tarra) else f"{r.AI_tarra:.1f}"
+        year = "-" if pd.isna(r.AI_year) else f"{int(r.AI_year)}"
+        out[int(r.Sequence)] = (f"{r.Sequence} AI {ai} ({tare} kg, {year}) op {pr}", col)
+    return out
+
+
+def render_top_video(session: str, root: Path, bottle_map_csv: Path, track_dir: Path, labels: dict, out_path: Path,
+                     start_s=60.0, dur_s=45.0, width=960, title="", crf=30):
+    """Demo mp4 of the top camera: the circle of every bottle with its label."""
+    import shutil, subprocess
+    root, out_path = Path(root), Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    bm = pd.read_csv(bottle_map_csv)
+    seq_of = {int(c): int(r.Sequence) for r in bm.itertuples() for c in str(r.chains).split(",")}
+    trk = pd.read_csv(Path(track_dir) / f"{session}_top_chains.csv")
+    cap = cv2.VideoCapture(str(find_session_file(session, "video", root, "top")))
+    fps = cap.get(cv2.CAP_PROP_FPS) or 23.0
+    W, H = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    sc = width / W
+    size = (width, int(H * sc) // 2 * 2)
+    f0, f1 = int(start_s * fps), int((start_s + dur_s) * fps)
+    trk = trk[(trk.frame_idx >= f0 - 3) & (trk.frame_idx <= f1 + 3)]
+    by_frame = {f: g for f, g in trk.groupby("frame_idx")}
+    keys = np.array(sorted(by_frame))
+    ff = shutil.which("ffmpeg")
+    if ff is None:
+        try:
+            import imageio_ffmpeg
+            ff = imageio_ffmpeg.get_ffmpeg_exe()
+        except ImportError:
+            ff = None
+    if ff:
+        proc = subprocess.Popen([ff, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{size[0]}x{size[1]}",
+                                 "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
+                                 "-pix_fmt", "yuv420p", str(out_path)], stdin=subprocess.PIPE)
+        write = lambda im: proc.stdin.write(im.tobytes())
+    else:
+        vw = cv2.VideoWriter(str(out_path), cv2.VideoWriter_fourcc(*"mp4v"), fps, size)
+        write = vw.write
+    cap.set(cv2.CAP_PROP_POS_FRAMES, f0)
+    for i in range(f0, f1):
+        ok, fr = cap.read()
+        if not ok:
+            break
+        im = cv2.resize(fr, size, interpolation=cv2.INTER_AREA)
+        if len(keys):
+            k = keys[np.argmin(np.abs(keys - i))]
+            if abs(k - i) <= 3:
+                for r in by_frame[k].itertuples():
+                    seq = seq_of.get(int(r.chain))
+                    c = (int(r.cx * sc), int(r.cy * sc))
+                    if seq is None or seq not in labels:
+                        cv2.circle(im, c, int(r.r * sc), (160, 160, 160), 1, cv2.LINE_AA)
+                        continue
+                    text, col = labels[seq]
+                    cv2.circle(im, c, int(r.r * sc), col, 2, cv2.LINE_AA)
+                    org = (max(5, c[0] - int(r.r * sc)), max(20, c[1] - int(r.r * sc) - 8))
+                    cv2.putText(im, text, org, cv2.FONT_HERSHEY_SIMPLEX, 0.55, (0, 0, 0), 4, cv2.LINE_AA)
+                    cv2.putText(im, text, org, cv2.FONT_HERSHEY_SIMPLEX, 0.55, col, 1, cv2.LINE_AA)
+        if title:
+            cv2.putText(im, title, (10, size[1] - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2, cv2.LINE_AA)
+        write(im)
+    cap.release()
+    if ff:
+        proc.stdin.close(); proc.wait()
+    else:
+        vw.release()
+    return out_path
